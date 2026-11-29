@@ -1,0 +1,39 @@
+
+== 1973–2026 ==
+Bas                             10.4 % | maxDD  -23.8 % | 2000–03  -20.5 % | 2007–09  -20.8 % | aktier 65.6 %
+V1 prisbekräftelse (10 mån)     10.7 % | maxDD  -23.8 % | 2000–03  -16.2 % | 2007–09  -11.4 % | aktier 62.6 %
+V2 läkning 0,75                 10.7 % | maxDD  -23.8 % | 2000–03  -18.3 % | 2007–09  -20.8 % | aktier 63.6 %
+V3 värderingskanal              10.5 % | maxDD  -23.8 % | 2000–03   -6.7 % | 2007–09  -20.8 % | aktier 63.1 %
+V1 med 8 mån                    10.7 % | maxDD  -23.8 % | 2000–03  -18.5 % | 2007–09  -12.1 % | aktier 62.9 %
+V1 med 12 mån                   10.7 % | maxDD  -23.8 % | 2000–03  -16.2 % | 2007–09  -11.4 % | aktier 62.6 %
+S&P 500                         10.9 % | maxDD  -50.9 %
+60/40                            9.3 % | maxDD  -28.9 %
+
+== 1957–1972 ==
+Bas                              6.6 % | maxDD  -22.8 % | aktier 68.8 %
+V1 prisbekräftelse (10 mån)      7.9 % | maxDD  -15.3 % | aktier 64.5 %
+V2 läkning 0,75                  6.6 % | maxDD  -15.6 % | aktier 64.5 %
+V3 värderingskanal               7.2 % | maxDD  -22.8 % | aktier 68.3 %
+V1 med 8 mån                     7.9 % | maxDD  -15.3 % | aktier 64.5 %
+V1 med 12 mån                    7.9 % | maxDD  -15.3 % | aktier 64.5 %
+S&P 500                          9.5 % | maxDD  -25.3 %
+60/40                            7.3 % | maxDD  -17.0 %
+
+== Knivseggen (1973–2026) ==
+läkning 0,375    bas 9.4 % / -45.4 % | V1 10.5 % / -23.8 %
+stack 4          bas 11.5 % / -44.1 % | V1 11.7 % / -44.1 %
+
+== 300 slumpade kombinationer ==
+maxDD bevarad/förbättrad med V1: 100.0 %
+maxDD 5 %-percentil: bas -49.1 % | V1 -47.7 %
+maxDD median: bas -26.1 % | V1 -25.1 %
+årsavkastning median: bas 10.9 % | V1 11.3 %
+
+== Beslutskriterier för V1 ==
+a: uppfyllt
+b: uppfyllt
+c: uppfyllt
+d: EJ uppfyllt
+e: uppfyllt
+f: uppfyllt
+Slutsats: V1 uppfyller inte alla kriterier – föreslås inte till produktion
