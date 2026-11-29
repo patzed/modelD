@@ -1,0 +1,60 @@
+Kontroll Shiller-TR vs backtestens S&P 1973–2022: 10.3 % vs 10.2 % per år
+
+== Bas 1973–2026 (dagens data) ==
+Modell D                           D  10.4 % | maxDD  -23.8 %
+S&P 500                               10.9 % | maxDD  -50.9 %
+60/40                                  9.3 % | maxDD  -28.9 %
+
+== Test 1: före urvalet 1957-07–1972-12 ==
+Modell D                           D   6.6 % | maxDD  -22.8 %
+S&P 500                                9.5 % | maxDD  -25.3 %
+60/40                                  7.3 % | maxDD  -17.0 %
+  andel månader med aktier 68.8 %, hävstång 1,5 74.7 %
+
+== Test 2: en gräns i taget (1973–2026), bas D 10.4 % / -23.8 % ==
+  capePct = 70                     D  10.5 % | maxDD  -23.8 %
+  capePct = 90                     D  10.2 % | maxDD  -23.8 %
+  infl = 1.125                     D  10.4 % | maxDD  -23.8 %
+  infl = 1.875                     D  11.3 % | maxDD  -23.8 %
+  tb = 0.563                       D  10.4 % | maxDD  -23.8 %
+  tb = 0.938                       D  10.4 % | maxDD  -23.8 %
+  lr = 0.563                       D  10.4 % | maxDD  -23.8 %
+  lr = 0.938                       D  11.1 % | maxDD  -23.8 %
+  stackN = 2                       D  10.3 % | maxDD  -23.8 %
+  stackN = 4                       D  11.5 % | maxDD  -44.1 %
+  crack = 0.3                      D  10.3 % | maxDD  -23.8 %
+  crack = 0.5                      D  11.5 % | maxDD  -23.8 %
+  heal = 0.375                     D   9.4 % | maxDD  -45.4 %
+  heal = 0.625                     D  10.9 % | maxDD  -23.8 %
+  healPart = 0.15                  D  10.8 % | maxDD  -23.8 %
+  healPart = 0.25                  D  10.5 % | maxDD  -23.8 %
+  cut = 0.75                       D  10.1 % | maxDD  -23.8 %
+  cut = 1.25                       D  10.5 % | maxDD  -23.8 %
+  bondInfl = 1.125                 D  10.3 % | maxDD  -23.8 %
+  bondInfl = 1.875                 D  10.3 % | maxDD  -23.8 %
+  bondReal = 0.75                  D  10.4 % | maxDD  -23.8 %
+  bondReal = 1.25                  D  10.5 % | maxDD  -23.8 %
+  goldRR = 1.5                     D  10.4 % | maxDD  -23.8 %
+  goldRR = 2.5                     D  10.4 % | maxDD  -23.8 %
+  credHair = 0.375                 D  10.4 % | maxDD  -23.8 %
+  credHair = 0.625                 D  10.4 % | maxDD  -23.8 %
+  lev = 1.25                       D  10.0 % | maxDD  -19.8 %
+  lev = 1.75                       D  10.8 % | maxDD  -27.7 %
+  capeYrs = 20                     D  10.4 % | maxDD  -23.8 %
+  capeYrs = 40                     D  10.5 % | maxDD  -23.8 %
+
+== Test 3: 1000 slumpade kombinationer (±25 %) ==
+  årsavkastning: 5 % 9.4 | median 11.0 | 95 % 13.2  (bas 10.4)
+  maxnedgång:    5 % -49.7 | median -26.0 | 95 % -18.5  (bas -23.8)
+  andel som slår 60/40 i avkastning: 96.2 %; med lägre maxnedgång än 60/40: 70.3 %; båda: 66.9 %
+  andel som slår S&P i avkastning: 54.3 %
+  andel där basen är bättre än varianten (avkastning): 30.3 %
+
+== Test 4: utan kris-perioder (1973–2026) ==
+  utan 1973–1982     D 10.5 % | S&P 12.0 % | 60/40 9.9 %
+  utan 2000–2009     D 11.2 % | S&P 13.8 % | 60/40 10.9 %
+  utan båda          D 11.5 % | S&P 16.1 % | 60/40 12.2 %
+
+== Test 5: kostnader ==
+  växling 0,30 %                   D  10.0 % | maxDD  -23.8 %
+  lån T-bill+2 pp                    D  10.0 % | maxDD  -23.9 %
