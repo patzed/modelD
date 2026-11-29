@@ -26,3 +26,6 @@ e. Bland de 300 dragningarna förbättras eller bevaras maxnedgången i minst 75
 f. Med 8 och 12 månader uppfylls a och b också.
 
 V2 och V3 är kontroller och kan inte föreslås till produktion utifrån detta test.
+
+## Tillägg 2026-11-29: kortare medelvärden (utforskande, efter huvudresultatet)
+Längderna 2–9 månader testas efter att V1 (10 månader) och 8/12 har setts. Testet är därför utforskande: det visar hur känslig regeln är för längden, och resultatet får inte användas för att välja den längd som gav bäst historiskt utfall. Samma mått som ovan, plus antal byten in i/ut ur aktier; 100 slumpade kombinationer per längd (seed 7).
