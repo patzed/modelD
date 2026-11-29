@@ -10,7 +10,7 @@ Testar om en optionsbaserad stresskanal minskar drawdown i kriser när den lägg
 Signal vid stängning t, handel vid stängning t+1, 10 bp per växling, kassa i T-bill. Återinträde: minst 20 dagar ute (huvudregel), med R0 och R2 som känslighetsvarianter. Godkänt kräver alla fyra kriterierna i rapporten.
 
 ## Köra
-- **GitHub:** Actions → "Skew-backtest (manuell)" → Run workflow. Rapporten finns under artefakten `skew-backtest`.
+- **GitHub:** Actions → "Skew-backtest (manuell)" → Run workflow. Rapporten finns under artefakten `skew-backtest`. Är `data/riskwatch.csv` committad används den automatiskt som baslinje.
 - **Lokalt:** `node research/skew/backtest.mjs` (Node 18+). Skriver `out/rapport.md` och `out/signaler.csv`.
 - **Egen data:** lägg `data/<NAMN>.csv` med kolumnerna `date,value` (NAMN = SPX, SKEW, VIX, VXV, BAA10Y, DTB3). Lokala filer går före nedladdning. `--offline` hämtar inget.
 - **Riskwatch-baslinje:** `--baseline riskwatch.csv` med kolumnerna `date,alarm` (0/1). Utan den används en proxy (kredit: BAA10Y-ökning ≥ 0,50 p.e. på 63 dagar; värdering: CAPE ≥ 30 med 3 månaders eftersläpning + prisvaghet). Proxyn saknar funding-kanalen.

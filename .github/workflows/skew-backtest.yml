@@ -16,7 +16,13 @@ jobs:
         with:
           node-version: 22
       - name: Kör backtest
-        run: node research/skew/backtest.mjs
+        # Finns research/skew/data/riskwatch.csv (date,alarm) används Riskwatch egna larm som baslinje, annars proxyn.
+        run: |
+          if [ -f research/skew/data/riskwatch.csv ]; then
+            node research/skew/backtest.mjs --baseline research/skew/data/riskwatch.csv
+          else
+            node research/skew/backtest.mjs
+          fi
       - name: Ladda upp rapport och signaler
         uses: actions/upload-artifact@v4
         with:
