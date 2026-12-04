@@ -33,24 +33,47 @@ async function fred(id, daily = false) {
   if (Object.keys(out).length < 50) throw new Error(`FRED ${id}: för lite data`);
   return out;
 }
-// CAPE: multpl månadstabell; faller tillbaka på senast sparade (data/cape.json) om sidan inte går att läsa
+// CAPE, i tur och ordning: multpl månadstabell, Shillers egen PE10-serie, senast sparade (data/cape.json).
+// Båda källorna är samma underliggande Shiller-data; de skiljer sig i snitt 0,009 % över 922 gemensamma månader.
+const capeRimlig = (o) => { const v = Object.values(o);
+  return v.length >= 400 && v.every((x) => typeof x === 'number' && isFinite(x) && x > 2 && x < 80); };
+
+async function capeMultpl() {
+  const html = await get('https://www.multpl.com/shiller-pe/table/by-month'); const out = {};
+  const re = /<td[^>]*>\s*([A-Z][a-z]{2}) \d{1,2}, (\d{4})\s*<\/td>\s*<td[^>]*>([\s\S]*?)<\/td>/g; let x;
+  while ((x = re.exec(html))) {
+    const n = x[3].replace(/<[^>]+>|&#x?[0-9a-f]+;|&[a-z]+;/gi, ' ').match(/-?\d+(\.\d+)?/);
+    if (n && MON[x[1]]) { const k = `${x[2]}-${MON[x[1]]}`; if (!(k in out)) out[k] = +n[0]; }
+  }
+  if (!capeRimlig(out)) throw new Error('kunde inte läsa tabellen');
+  return out;
+}
+
+// Reserv: Shillers Ie-data som underhållen CSV (kolumnen PE10 = CAPE), samma serie som multpl bygger på.
+async function capeShiller() {
+  const rows = (await get('https://raw.githubusercontent.com/datasets/s-and-p-500/main/data/data.csv')).trim().split(/\r?\n/);
+  const head = rows[0].split(','), iD = head.indexOf('Date'), iP = head.indexOf('PE10');
+  if (iD < 0 || iP < 0) throw new Error('oväntade kolumner');
+  const out = {};
+  for (const l of rows.slice(1)) { const c = l.split(','), v = +c[iP];
+    if (c[iD] && c[iP] && isFinite(v) && v > 0) out[c[iD].slice(0, 7)] = v; }
+  if (!capeRimlig(out)) throw new Error('för lite eller orimlig data');
+  return out;
+}
+
 async function cape() {
   const store = path.join(ROOT, 'data', 'cape.json');
   let saved = {}; try { saved = JSON.parse(fs.readFileSync(store)); } catch {}
-  try {
-    const html = await get('https://www.multpl.com/shiller-pe/table/by-month'); const out = {};
-    const re = /<td[^>]*>\s*([A-Z][a-z]{2}) \d{1,2}, (\d{4})\s*<\/td>\s*<td[^>]*>([\s\S]*?)<\/td>/g; let x;
-    while ((x = re.exec(html))) {
-      const n = x[3].replace(/<[^>]+>|&#x?[0-9a-f]+;|&[a-z]+;/gi, ' ').match(/-?\d+(\.\d+)?/);
-      if (n && MON[x[1]]) { const k = `${x[2]}-${MON[x[1]]}`; if (!(k in out)) out[k] = +n[0]; }
-    }
-    if (Object.keys(out).length < 400) throw new Error('kunde inte läsa tabellen');
-    fs.mkdirSync(path.dirname(store), { recursive: true }); fs.writeFileSync(store, JSON.stringify(out));
-    return { CAPE: out, capeSource: 'multpl.com' };
-  } catch (e) {
-    if (Object.keys(saved).length < 400) throw new Error('CAPE: ' + e.message);
-    return { CAPE: saved, capeSource: `sparad kopia (multpl gick inte att läsa: ${e.message})` };
+  const fel = [];
+  for (const [namn, hämta] of [['multpl.com', capeMultpl], ['Shillers PE10-serie', capeShiller]]) {
+    try {
+      const out = await hämta();
+      fs.mkdirSync(path.dirname(store), { recursive: true }); fs.writeFileSync(store, JSON.stringify(out));
+      return { CAPE: out, capeSource: fel.length ? `${namn} (reserv; ${fel.join('; ')})` : namn };
+    } catch (e) { fel.push(`${namn} gick inte att läsa: ${e.message}`); }
   }
+  if (!capeRimlig(saved)) throw new Error('CAPE: ' + fel.join('; '));
+  return { CAPE: saved, capeSource: `sparad kopia (${fel.join('; ')})` };
 }
 
 process.on("unhandledRejection", (e) => { console.error("FEL:", e?.message || e); process.exit(1); });
