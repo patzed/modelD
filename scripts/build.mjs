@@ -2,6 +2,7 @@
 // Körs av GitHub Actions varje kväll. Inga hemligheter behövs (FRED_API_KEY valfri).
 import fs from 'fs';
 import path from 'path';
+import zlib from 'zlib';
 import { buildModel, add, months, ASSETS, NAMES } from '../lib/model.js';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -125,33 +126,105 @@ async function breadth() {
       ddRatio: ratio[n] / Math.max(...ratio.slice(-252)) - 1, ddSPY: ddFrom(SPY), ddRSP: ddFrom(RSP) };
   } catch (e) { return { error: e.message }; }
 }
+// Innehavsfiler: varje källa ger [{ t: ticker, w: vikt i procent }] och datum; den första som går att tolka används.
+const BROWSER = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36', Accept: 'text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,*/*;q=0.8', 'Accept-Language': 'en-US,en;q=0.9' };
+async function getBuf(url, headers = BROWSER) {
+  let last;
+  for (let i = 0; i < 3; i++) {
+    try {
+      const r = await fetch(url, { headers, redirect: 'follow' });
+      const buf = Buffer.from(await r.arrayBuffer());
+      if (r.ok) return { buf, type: r.headers.get('content-type') || '' };
+      last = new Error(`HTTP ${r.status}`); if (r.status < 500) break;
+    } catch (e) { last = e; }
+    await new Promise((res) => setTimeout(res, 3000 * (i + 1)));
+  }
+  throw last;
+}
+const snippet = (buf, type) => `${type || 'okänd typ'}, ${buf.length} byte, början: ${JSON.stringify(buf.subarray(0, 160).toString('latin1').replace(/\s+/g, ' '))}`;
+const isoDate = (y, mon, d) => (MON[mon] ? `${y}-${MON[mon]}-${String(d).padStart(2, '0')}` : null);
+async function ivvHoldings() {
+  const { buf, type } = await getBuf('https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf/1467271812596.ajax?fileType=csv&fileName=IVV_holdings&dataType=fund');
+  const lines = buf.toString('utf8').replace(/^﻿/, '').split(/\r?\n/);
+  const hi = lines.findIndex((l) => /^"?Ticker"?,/.test(l) && /Weight/.test(l));
+  if (hi < 0) throw new Error(`hittar inte kolumnrubrikerna (${snippet(buf, type)})`);
+  const H = csvRow(lines[hi]), iT = H.indexOf('Ticker'), iW = H.findIndex((h) => /^Weight/.test(h)), iA = H.indexOf('Asset Class');
+  const m = (lines.slice(0, hi).find((l) => /as of/i.test(l)) || '').match(/([A-Z][a-z]{2})\s+(\d{1,2}),\s*(\d{4})/);
+  const rows = [];
+  for (const l of lines.slice(hi + 1)) {
+    const c = csvRow(l); if (c.length < H.length - 2 || (iA >= 0 && c[iA] !== 'Equity')) continue;
+    rows.push({ t: c[iT], w: parseFloat(c[iW].replace(/,/g, '')) });
+  }
+  return { source: 'iShares IVV (innehav)', asOf: m ? isoDate(m[3], m[1], m[2]) : null, rows };
+}
+// Minimal xlsx-läsare (zip + XML) utan beroenden
+function unzip(buf) {
+  let e = buf.length - 22; while (e >= 0 && buf.readUInt32LE(e) !== 0x06054b50) e--;
+  if (e < 0) throw new Error('inte en zip-fil');
+  const n = buf.readUInt16LE(e + 10); let p = buf.readUInt32LE(e + 16); const out = {};
+  for (let i = 0; i < n; i++) {
+    const method = buf.readUInt16LE(p + 10), csize = buf.readUInt32LE(p + 20), nl = buf.readUInt16LE(p + 28), xl = buf.readUInt16LE(p + 30), cl = buf.readUInt16LE(p + 32), off = buf.readUInt32LE(p + 42);
+    const name = buf.subarray(p + 46, p + 46 + nl).toString('utf8');
+    const ds = off + 30 + buf.readUInt16LE(off + 26) + buf.readUInt16LE(off + 28), data = buf.subarray(ds, ds + csize);
+    out[name] = method === 8 ? zlib.inflateRawSync(data) : data; p += 46 + nl + xl + cl;
+  }
+  return out;
+}
+const xmlText = (s) => s.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&');
+function xlsxRows(buf) {
+  const z = unzip(buf), ss = [];
+  const sst = z['xl/sharedStrings.xml']?.toString('utf8') || '';
+  for (const m of sst.matchAll(/<si>([\s\S]*?)<\/si>/g)) ss.push([...m[1].matchAll(/<t[^>]*>([\s\S]*?)<\/t>/g)].map((x) => xmlText(x[1])).join(''));
+  const sheet = Object.keys(z).filter((k) => /^xl\/worksheets\/sheet\d+\.xml$/.test(k)).sort()[0];
+  if (!sheet) throw new Error('inget kalkylblad');
+  const col = (r) => r.replace(/\d+/g, '').split('').reduce((a, ch) => a * 26 + ch.charCodeAt(0) - 64, 0) - 1;
+  return [...z[sheet].toString('utf8').matchAll(/<row[^>]*>([\s\S]*?)<\/row>/g)].map((row) => {
+    const cells = [];
+    for (const c of row[1].matchAll(/<c ([^>]*?)(?:\/>|>([\s\S]*?)<\/c>)/g)) {
+      const r = (c[1].match(/r="([A-Z]+\d+)"/) || [])[1], t = (c[1].match(/t="(\w+)"/) || [])[1], body = c[2] || '';
+      const v = (body.match(/<v>([\s\S]*?)<\/v>/) || [])[1];
+      const val = t === 's' ? ss[+v] : t === 'inlineStr' ? xmlText((body.match(/<is>([\s\S]*?)<\/is>/) || ['', ''])[1]) : v != null ? xmlText(v) : '';
+      cells[r ? col(r) : cells.length] = (val ?? '').trim();
+    }
+    return Array.from(cells, (x) => x ?? '');
+  });
+}
+async function spyHoldings() {
+  const { buf, type } = await getBuf('https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/holdings-daily-us-en-spy.xlsx');
+  let rows; try { rows = xlsxRows(buf); } catch (e) { throw new Error(`${e.message} (${snippet(buf, type)})`); }
+  const hi = rows.findIndex((r) => r.includes('Ticker') && r.some((x) => /^Weight/.test(x)));
+  if (hi < 0) throw new Error(`hittar inte kolumnrubrikerna (${rows.length} rader)`);
+  const iT = rows[hi].indexOf('Ticker'), iW = rows[hi].findIndex((x) => /^Weight/.test(x));
+  const m = rows.slice(0, hi).flat().join(' ').match(/(\d{1,2})-([A-Z][a-z]{2})-(\d{4})/);
+  const out = rows.slice(hi + 1).filter((r) => r[iT] && r[iT] !== '-' && !/^CASH|^US DOLLAR/i.test(r[iT])).map((r) => ({ t: r[iT], w: parseFloat(String(r[iW]).replace(/,/g, '')) }));
+  return { source: 'State Street SPY (innehav)', asOf: m ? isoDate(m[3], m[2], m[1]) : null, rows: out };
+}
 async function concentration() {
   const histF = path.join(ROOT, 'data', 'concentration.csv');
-  const readHist = () => { try { return fs.readFileSync(histF, 'utf8').trim().split('\n').slice(1).map((l) => l.split(',')).map(([date, top10, ai]) => ({ date, top10: +top10, ai: +ai })); } catch { return []; } };
-  try {
-    const txt = await get('https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf/1467271812596.ajax?fileType=csv&fileName=IVV_holdings&dataType=fund');
-    const lines = txt.replace(/^﻿/, '').split(/\r?\n/);
-    const hi = lines.findIndex((l) => /^"?Ticker"?,/.test(l) && /Weight/.test(l));
-    if (hi < 0) throw new Error('hittar inte kolumnrubrikerna');
-    const H = csvRow(lines[hi]), iT = H.indexOf('Ticker'), iW = H.findIndex((h) => /^Weight/.test(h)), iA = H.indexOf('Asset Class');
-    const asOfLine = lines.slice(0, hi).find((l) => /as of/i.test(l)) || '';
-    const asOfM = asOfLine.match(/"?([A-Z][a-z]{2})\s+(\d{1,2}),\s*(\d{4})/);
-    const asOf = asOfM && MON[asOfM[1]] ? `${asOfM[3]}-${MON[asOfM[1]]}-${asOfM[2].padStart(2, '0')}` : new Date().toISOString().slice(0, 10);
-    const co = {}; let total = 0, ai = 0;
-    for (const l of lines.slice(hi + 1)) {
-      const c = csvRow(l); if (c.length < H.length - 2 || (iA >= 0 && c[iA] !== 'Equity')) continue;
-      const t = c[iT].toUpperCase(), w = parseFloat(c[iW].replace(/,/g, '')); if (!t || isNaN(w)) continue;
-      total += w; if (AI_BASKET.includes(t)) ai += w;
-      const key = SAME_CO[t] || t; co[key] = (co[key] || 0) + w;
-    }
-    if (total < 90 || total > 101 || Object.keys(co).length < 400) throw new Error(`orimlig innehavsfil (summa ${total.toFixed(1)} %, ${Object.keys(co).length} bolag)`);
-    const top = Object.entries(co).sort((a, b) => b[1] - a[1]).slice(0, 10);
-    const top10 = top.reduce((a, [, w]) => a + w, 0) / 100, aiW = ai / 100;
-    const hist = readHist().filter((h) => h.date !== asOf);
-    hist.push({ date: asOf, top10, ai: aiW }); hist.sort((a, b) => a.date.localeCompare(b.date));
-    fs.writeFileSync(histF, 'datum,topp10,ai_korg\n' + hist.map((h) => [h.date, h.top10.toFixed(4), h.ai.toFixed(4)].join(',')).join('\n') + '\n');
-    return { source: 'iShares IVV (innehav)', asOf, top10, ai: aiW, top: top.map(([t, w]) => [t, w / 100]), basket: AI_BASKET, history: hist.slice(-400) };
-  } catch (e) { const h = readHist(); return { error: e.message, basket: AI_BASKET, ...(h.length ? { stale: h[h.length - 1], history: h.slice(-400) } : {}) }; }
+  const readHist = () => { try { return fs.readFileSync(histF, 'utf8').trim().split('\n').slice(1).map((l) => l.split(',')).map(([date, top10, ai, source]) => ({ date, top10: +top10, ai: +ai, source })); } catch { return []; } };
+  const errors = [];
+  for (const [name, src] of [['iShares IVV', ivvHoldings], ['SSGA SPY', spyHoldings]]) {
+    try {
+      const { source, asOf: a, rows } = await src(), asOf = a || new Date().toISOString().slice(0, 10);
+      const co = {}; let total = 0, ai = 0;
+      for (const { t: t0, w } of rows) {
+        const t = String(t0).toUpperCase().trim(); if (!t || isNaN(w)) continue;
+        total += w; if (AI_BASKET.includes(t)) ai += w;
+        const key = SAME_CO[t] || t; co[key] = (co[key] || 0) + w;
+      }
+      if (total < 90 || total > 101 || Object.keys(co).length < 400) throw new Error(`orimlig innehavsfil (summa ${total.toFixed(1)} %, ${Object.keys(co).length} bolag)`);
+      const top = Object.entries(co).sort((x, y) => y[1] - x[1]).slice(0, 10);
+      const top10 = top.reduce((s, [, w]) => s + w, 0) / 100, aiW = ai / 100;
+      const hist = readHist().filter((h) => h.date !== asOf);
+      hist.push({ date: asOf, top10, ai: aiW, source: name }); hist.sort((x, y) => x.date.localeCompare(y.date));
+      fs.writeFileSync(histF, 'datum,topp10,ai_korg,källa\n' + hist.map((h) => [h.date, h.top10.toFixed(4), h.ai.toFixed(4), h.source || ''].join(',')).join('\n') + '\n');
+      if (errors.length) console.error('Koncentration:', errors.join(' | '));
+      return { source, asOf, top10, ai: aiW, top: top.map(([t, w]) => [t, w / 100]), basket: AI_BASKET, history: hist.slice(-400), ...(errors.length ? { note: errors.join(' | ') } : {}) };
+    } catch (e) { errors.push(`${name}: ${e.message}`); }
+  }
+  console.error('Koncentration:', errors.join(' | '));
+  const h = readHist();
+  return { error: errors.map((x) => x.replace(/ \(.*$/, '')).join('; '), basket: AI_BASKET, ...(h.length ? { stale: h[h.length - 1], history: h.slice(-400) } : {}) };
 }
 async function funding() {
   try {
