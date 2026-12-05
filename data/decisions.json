@@ -8,5 +8,15 @@
     "phase": "Spricka",
     "decidedOn": "2026-11-24",
     "dataMonth": "2026-10"
+  },
+  "2026-12": {
+    "w": {
+      "CASH": 0.5,
+      "GOLD": 0.5
+    },
+    "lev": 1,
+    "phase": "Spricka",
+    "decidedOn": "2026-12-05",
+    "dataMonth": "2026-11"
   }
 }
