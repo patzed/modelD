@@ -1,0 +1,66 @@
+name: Kontrollera bygget
+
+# Bygger sidan på varje pull request mot main, utan att publicera eller skriva
+# något till repot. Fångar byggfel innan de slår på main, där daily.yml annars
+# upptäcker dem först efter sammanslagningen.
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  bygg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Bygg (utan att publicera)
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: node scripts/build.mjs
+
+      - name: Kontrollera att sidan blev komplett
+        run: |
+          for f in dist/index.html dist/signal.json dist/spx.json dist/sw.js dist/manifest.webmanifest; do
+            test -s "$f" || { echo "Saknas eller tom: $f"; exit 1; }
+          done
+          node --input-type=module -e '
+            import fs from "fs";
+            const d = JSON.parse(fs.readFileSync("dist/signal.json", "utf8"));
+            const fel = [];
+            const m = /^\d{4}-\d{2}$/;
+            if (!m.test(d.decisionFor ?? "")) fel.push(`decisionFor: ${d.decisionFor}`);
+            if (!m.test(d.dataMonth ?? "")) fel.push(`dataMonth: ${d.dataMonth}`);
+            if (d.decisionFor <= d.dataMonth) fel.push("beslutet gäller inte månaden efter datamånaden");
+            const w = Object.values(d.now?.w ?? {});
+            if (!w.length) fel.push("ingen allokering");
+            const s = w.reduce((a, b) => a + b, 0);
+            if (Math.abs(s - 1) > 1e-6) fel.push(`vikterna summerar till ${s}`);
+            if (!(d.now?.lev >= 1)) fel.push(`hävstång: ${d.now?.lev}`);
+            if (!(d.history?.length > 12)) fel.push(`historik: ${d.history?.length} månader`);
+            if (!Array.isArray(d.results)) fel.push("results saknas");
+            if (fel.length) { console.error("Fel i signal.json:\n  " + fel.join("\n  ")); process.exit(1); }
+            console.log(`OK: data ${d.dataMonth}, beslut ${d.decisionFor}, ` +
+              Object.entries(d.now.w).map(([a, v]) => `${a} ${Math.round(v * 100)} %`).join(" + ") +
+              ` ×${d.now.lev}  |  CAPE: ${(d.notes ?? []).find((x) => x.includes("CAPE")) ?? "okänd källa"}`);
+          '
+
+      - name: Varna om CAPE föll tillbaka på den sparade kopian
+        run: |
+          node --input-type=module -e '
+            import fs from "fs";
+            const n = (JSON.parse(fs.readFileSync("dist/signal.json", "utf8")).notes ?? []).join(" ");
+            if (n.includes("CAPE: sparad kopia")) {
+              console.log("::warning::Både multpl och reservkällan för CAPE misslyckades; den sparade kopian används.");
+            }
+          '
