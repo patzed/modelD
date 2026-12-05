@@ -97,6 +97,71 @@ async function spxTR() {
     return out;
   } catch (e) { console.error('S&P 500 TR:', e.message); return {}; }
 }
+// --- Riskindikatorer: visas bara på sidan och påverkar inte besluten. Om en källa inte går att läsa visas det i stället. ---
+// AI-korgen är låst 2026-12-05: de bolag i S&P 500 som räknas som direkt AI-/datacenterberoende (hårdvara och hyperscalers).
+const AI_BASKET = ['NVDA', 'AVGO', 'MU', 'AMD', 'INTC', 'AMAT', 'LRCX', 'ANET', 'DELL', 'MSFT', 'AMZN', 'GOOGL', 'GOOG', 'META', 'ORCL', 'PLTR'];
+const SAME_CO = { GOOG: 'GOOGL', 'BRK.B': 'BRK', 'BRKB': 'BRK', FOXA: 'FOX', NWSA: 'NWS' };
+async function yahooAdj(sym) {
+  const j = JSON.parse(await get(`https://query1.finance.yahoo.com/v8/finance/chart/${sym}?range=2y&interval=1d`));
+  const r = j.chart.result[0], q = (r.indicators.adjclose?.[0]?.adjclose) || r.indicators.quote[0].close, out = {};
+  r.timestamp.forEach((t, i) => { if (q[i] != null) out[new Date(t * 1000).toISOString().slice(0, 10)] = q[i]; });
+  if (Object.keys(out).length < 260) throw new Error(`${sym}: för lite data`);
+  return out;
+}
+function csvRow(line) {
+  const out = []; let cur = '', q = false;
+  for (const ch of line) { if (ch === '"') q = !q; else if (ch === ',' && !q) { out.push(cur); cur = ''; } else cur += ch; }
+  out.push(cur); return out.map((s) => s.trim());
+}
+async function breadth() {
+  try {
+    const [RSP, SPY] = await Promise.all([yahooAdj('RSP'), yahooAdj('SPY')]);
+    const d = Object.keys(SPY).filter((x) => x in RSP).sort(), ratio = d.map((x) => RSP[x] / SPY[x]), n = d.length - 1;
+    const back = (arr, k) => arr[Math.max(0, n - k)];
+    const ma200 = ratio.slice(-200).reduce((a, b) => a + b, 0) / Math.min(200, ratio.length);
+    const ddFrom = (o) => { const v = d.slice(-252).map((x) => o[x]); return v[v.length - 1] / Math.max(...v) - 1; };
+    return { source: 'Yahoo (RSP och SPY, justerat för utdelningar)', last: d[n],
+      ch63: ratio[n] / back(ratio, 63) - 1, ch252: ratio[n] / back(ratio, 252) - 1, vsMa200: ratio[n] / ma200 - 1,
+      ddRatio: ratio[n] / Math.max(...ratio.slice(-252)) - 1, ddSPY: ddFrom(SPY), ddRSP: ddFrom(RSP) };
+  } catch (e) { return { error: e.message }; }
+}
+async function concentration() {
+  const histF = path.join(ROOT, 'data', 'concentration.csv');
+  const readHist = () => { try { return fs.readFileSync(histF, 'utf8').trim().split('\n').slice(1).map((l) => l.split(',')).map(([date, top10, ai]) => ({ date, top10: +top10, ai: +ai })); } catch { return []; } };
+  try {
+    const txt = await get('https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf/1467271812596.ajax?fileType=csv&fileName=IVV_holdings&dataType=fund');
+    const lines = txt.replace(/^﻿/, '').split(/\r?\n/);
+    const hi = lines.findIndex((l) => /^"?Ticker"?,/.test(l) && /Weight/.test(l));
+    if (hi < 0) throw new Error('hittar inte kolumnrubrikerna');
+    const H = csvRow(lines[hi]), iT = H.indexOf('Ticker'), iW = H.findIndex((h) => /^Weight/.test(h)), iA = H.indexOf('Asset Class');
+    const asOfLine = lines.slice(0, hi).find((l) => /as of/i.test(l)) || '';
+    const asOfM = asOfLine.match(/"?([A-Z][a-z]{2})\s+(\d{1,2}),\s*(\d{4})/);
+    const asOf = asOfM && MON[asOfM[1]] ? `${asOfM[3]}-${MON[asOfM[1]]}-${asOfM[2].padStart(2, '0')}` : new Date().toISOString().slice(0, 10);
+    const co = {}; let total = 0, ai = 0;
+    for (const l of lines.slice(hi + 1)) {
+      const c = csvRow(l); if (c.length < H.length - 2 || (iA >= 0 && c[iA] !== 'Equity')) continue;
+      const t = c[iT].toUpperCase(), w = parseFloat(c[iW].replace(/,/g, '')); if (!t || isNaN(w)) continue;
+      total += w; if (AI_BASKET.includes(t)) ai += w;
+      const key = SAME_CO[t] || t; co[key] = (co[key] || 0) + w;
+    }
+    if (total < 90 || total > 101 || Object.keys(co).length < 400) throw new Error(`orimlig innehavsfil (summa ${total.toFixed(1)} %, ${Object.keys(co).length} bolag)`);
+    const top = Object.entries(co).sort((a, b) => b[1] - a[1]).slice(0, 10);
+    const top10 = top.reduce((a, [, w]) => a + w, 0) / 100, aiW = ai / 100;
+    const hist = readHist().filter((h) => h.date !== asOf);
+    hist.push({ date: asOf, top10, ai: aiW }); hist.sort((a, b) => a.date.localeCompare(b.date));
+    fs.writeFileSync(histF, 'datum,topp10,ai_korg\n' + hist.map((h) => [h.date, h.top10.toFixed(4), h.ai.toFixed(4)].join(',')).join('\n') + '\n');
+    return { source: 'iShares IVV (innehav)', asOf, top10, ai: aiW, top: top.map(([t, w]) => [t, w / 100]), basket: AI_BASKET, history: hist.slice(-400) };
+  } catch (e) { const h = readHist(); return { error: e.message, basket: AI_BASKET, ...(h.length ? { stale: h[h.length - 1], history: h.slice(-400) } : {}) }; }
+}
+async function funding() {
+  try {
+    const [IG, HY] = await Promise.all([fred('BAMLC0A0CM', true), fred('BAMLH0A0HYM2', true)]);
+    const one = (o) => { const d = Object.keys(o).sort(), v = d.map((x) => o[x]), n = v.length - 1;
+      return { last: d[n], value: v[n], ch63: v[n] - v[Math.max(0, n - 63)], min252: Math.min(...v.slice(-252)), pctile: v.filter((x) => x <= v[n]).length / v.length, years: (d.length / 252) }; };
+    return { source: 'FRED (ICE BofA, optionsjusterade spreadar)', IG: one(IG), HY: one(HY) };
+  } catch (e) { return { error: e.message }; }
+}
+const indP = Promise.all([breadth(), concentration(), funding()]).then(([b, c, f]) => ({ breadth: b, concentration: c, funding: f }));
 const goldP = gold(), trP = spxTR();
 const [LR, TB, SP, CPI, BAA10Y, DGS10, DTB3, SPX, capeR] = await Promise.all([
   fred('GS10'), fred('TB3MS'), fred('BAA10YM'), fred('CPIAUCNS'),
@@ -177,7 +242,8 @@ fs.writeFileSync(path.join(ROOT, 'data', 'results.csv'), 'månad,innehav,hävst�
 const trInfo = trDays.length ? `S&P 500 totalavkastning (Yahoo ^SP500TR): senast ${trDays[trDays.length - 1]}.` : 'S&P 500 totalavkastning kunde inte hämtas; pris + 0,1 %/mån används.';
 const goldInfo = Object.keys(GOLD).length ? `Guld (Världsbanken): ${Object.keys(GOLD).length} månader, senast ${Object.keys(GOLD).sort().pop()}.` : 'Guld: prisserien kunde inte hämtas.';
 const latestData = { spread: Object.keys(BAA10Y).sort().pop(), rates: Object.keys(DGS10).sort().pop(), spx: Object.keys(SPX).sort().pop() };
-const signal = { latestData, trInfo, goldInfo, results, resultsStart: START, generated: new Date().toISOString(), decisionFor: now.month, dataMonth: k, names: NAMES, assets: ASSETS, now, history, nowcast,
+const indicators = await indP;
+const signal = { latestData, trInfo, indicators, goldInfo, results, resultsStart: START, generated: new Date().toISOString(), decisionFor: now.month, dataMonth: k, names: NAMES, assets: ASSETS, now, history, nowcast,
   notes: ['Beslutet gäller hela nästa månad. Byt innehav första handelsdagen.', 'Hävstång 1,5× innebär lån till ungefär kortränta + 1 procentenhet.',
     `Dagsdata från FRED (BAA10Y, DGS10, DTB3); ${nowcast?.tradingDays ?? 0} handelsdagar i månaden hittills. CAPE: ${capeSource}${capeNote}.`,
     cpiLatest < k ? `KPI för ${k} är inte publicerad än; ${cpiLatest} används.` : 'KPI är uppdaterad.'] };

@@ -36,6 +36,10 @@
   svg { width:100%; height:auto; display:block; }
   .legend { display:flex; gap:14px; flex-wrap:wrap; font-size:.85rem; color:var(--mut); margin-top:6px; }
   .legend i { display:inline-block; width:14px; height:3px; vertical-align:middle; margin-right:5px; border-radius:2px; }
+  #stats { font-size:.82rem; }
+  #stats th, #stats td { padding:6px 3px; }
+  #stats th.n { text-align:right; white-space:nowrap; font-size:.75rem; }
+  #stats td.n { width:1%; padding-left:5px; }
   .err { color:var(--no); }
   .upd { display:inline-block; margin:4px 0 6px; padding:3px 10px; border-radius:99px; font-weight:700; color:var(--ok); background:color-mix(in srgb,var(--ok) 14%,transparent); }
   details summary { cursor:pointer; font-weight:600; }
@@ -84,6 +88,9 @@
 
   <h2>Fas och obalanser</h2>
   <div class="card" id="phase"></div>
+
+  <h2>Riskindikatorer: koncentration och finansiering</h2>
+  <div class="card" id="ind"><span class="small">Laddar …</span></div>
 
   <h2>Senaste 24 månaderna</h2>
   <div class="card hist" id="hist"></div>
@@ -186,6 +193,52 @@ function renderResults(d) {
     <p class="small">Verkliga utfall med låsta beslut, efter 0,1 % kostnad per byte och lånekostnad vid hävstång. Stat och kredit räknas från FRED:s räntor (som i backtesten), guld från Världsbankens månadsmedel, S&amp;P 500 med utdelningar (totalavkastningsindex); saknas det används pris + 0,1 % per månad, markerat med *, och månaden räknas om automatiskt när de verkliga utdelningarna finns.</p>`;
 }
 
+function renderInd(d) {
+  const I = d.indicators;
+  if (!I) { $('ind').innerHTML = '<span class="small">Visas när live-data finns.</span>'; return; }
+  const sc = (v, d=1) => `<b class="${v>=0?'posv':'neg'}">${spct(v, d)}</b>`;
+  const bp = (v) => `${v>0?'+':''}${Math.round(v*100)} bp`;
+  const failed = (src, e) => `<p class="small err">${src} kunde inte hämtas (${e}).</p>`;
+  let h = `<p class="small"><b>Visas bara.</b> Indikatorerna påverkar inte beslutet och har inga testade gränsvärden. De ska följa AI-koncentrationen i S&amp;P 500 (värderingskanalen) och finansieringsläget, som modellens Baa-spread kan fånga sent.</p>`;
+
+  const C = I.concentration;
+  h += `<div class="eqrow"><div class="eqt">Koncentration i S&amp;P 500</div>`;
+  const cv = C && !C.error ? C : C?.stale ? { ...C.stale, asOf: C.stale.date } : null;
+  if (cv) {
+    h += `<ul class="flags"><li>10 största bolagen: <b>${pct(cv.top10,1)}</b> av indexet</li>
+      <li>AI-korgen (direkt AI-/datacenterberoende): <b>${pct(cv.ai,1)}</b></li></ul>`;
+    const hs = (C.history||[]).filter(x=>x.date < cv.asOf);
+    const ref = hs.filter(x=>x.date <= new Date(Date.parse(cv.asOf)-90*864e5).toISOString().slice(0,10)).pop();
+    const pe = (v) => `${v>0?'+':''}${num(v*100,1)} procentenheter`;
+    h += ref ? `<div class="small">Förändring sedan ${fd(ref.date)}: topp 10 ${pe(cv.top10-ref.top10)}, AI-korgen ${pe(cv.ai-ref.ai)}.</div>`
+             : `<div class="small">Historik byggs upp från ${fd((C.history?.[0]||cv).date || cv.asOf)}; förändring visas när det finns minst tre månader.</div>`;
+    if (C.top) h += `<details class="small"><summary>De tio största</summary>${C.top.map(([t,w])=>`${t} ${pct(w,1)}`).join(' · ')}<br>GOOGL och GOOG räknas som ett bolag.</details>`;
+    h += `<div class="small">AI-korgen: ${(C.basket||[]).join(', ')}. Korgen låstes 5 dec. 2026 och ändras inte i efterhand. Källa: ${C.source||'iShares IVV'}, innehav per ${fd(cv.asOf)}.</div>`;
+    if (C.error) h += failed('Innehavsfilen', C.error + '; senast sparade värden visas');
+  } else h += failed('Innehavsfilen', C?.error || 'okänt fel');
+  h += `</div>`;
+
+  const B = I.breadth;
+  h += `<div class="eqrow"><div class="eqt">Bredd: likaviktat mot börsvärdesviktat</div>`;
+  if (B && !B.error) {
+    h += `<ul class="flags"><li>Kvoten RSP/SPY senaste 3 månaderna ${sc(B.ch63)}, senaste 12 månaderna ${sc(B.ch252)}</li>
+      <li>Kvoten mot sitt 200-dagars medelvärde ${sc(B.vsMa200)}; mot årshögsta ${sc(B.ddRatio)}</li>
+      <li>Avstånd från 52-veckorshögsta: SPY ${sc(B.ddSPY)}, RSP ${sc(B.ddRSP)}</li></ul>
+      <div class="small">Fallande kvot betyder att de största bolagen bär indexet och att uppgången är smal. Om SPY faller mer än RSP leds nedgången av de stora bolagen. Källa: ${B.source}, senast ${fd(B.last)}.</div>`;
+  } else h += failed('RSP/SPY', B?.error || 'okänt fel');
+  h += `</div>`;
+
+  const F = I.funding;
+  h += `<div class="eqrow"><div class="eqt">Finansiering: företagsobligationer</div>`;
+  if (F && !F.error) {
+    const row = (lab, x) => `<li>${lab}: <b>${num(x.value,2)} %</b>, ${bp(x.ch63)} på 3 månader, ${bp(x.value-x.min252)} över årets lägsta. Högre än ${pct(x.pctile)} av dagarna sedan ${Math.round(x.years)} år.</li>`;
+    h += `<ul class="flags">${row('Investment grade (IG)', F.IG)}${row('High yield (HY)', F.HY)}</ul>
+      <div class="small">Breda index, inte bara tech. Någon fri daglig spreadserie för hyperscalers eller IG-tech finns inte, så det här är den närmaste tillgängliga signalen. FRED visar bara de senaste ungefär tre åren av ICE-serierna. Källa: ${F.source}, senast ${fd(F.IG.last)}.</div>`;
+  } else h += failed('Spreadserierna', F?.error || 'okänt fel');
+  h += `</div>`;
+  $('ind').innerHTML = h;
+}
+
 async function renderEq(d) {
   const { s: spx, live } = await spxP;
   let bt = null; try { bt = await btP; } catch {}
@@ -270,6 +323,7 @@ try {
 } catch (e) { D = { ...FALLBACK, error: e.message }; render(D, false); }
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
 renderResults(D);
+try { renderInd(D); } catch (e) { $('ind').innerHTML = `<span class="err">Indikatorerna kunde inte visas (${e.message}).</span>`; }
 renderEq(D).catch(e => { $('eq').innerHTML = `<span class="err">Exitkortet kunde inte visas (${e.message}).</span>`; });
 </script>
 </body>
