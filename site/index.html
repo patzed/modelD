@@ -41,6 +41,7 @@
   #stats th.n { text-align:right; white-space:nowrap; font-size:.75rem; }
   #stats td.n { width:1%; padding-left:5px; }
   .err { color:var(--no); }
+  .stale { color:var(--no); font-weight:600; border:1px solid var(--no); border-radius:6px; padding:5px 8px; margin-bottom:5px; }
   .upd { display:inline-block; margin:4px 0 6px; padding:3px 10px; border-radius:99px; font-weight:700; color:var(--ok); background:color-mix(in srgb,var(--ok) 14%,transparent); }
   details summary { cursor:pointer; font-weight:600; }
   .small { font-size:.85rem; color:var(--mut); }
@@ -131,23 +132,33 @@ const fd = (s) => new Date(s+'T12:00:00').toLocaleDateString('sv-SE',{day:'numer
 const prevMonth = (m) => { let y=+m.slice(0,4), mo=+m.slice(5)-1; if(!mo){y--;mo=12;} return `${y}-${String(mo).padStart(2,'0')}`; };
 const $ = (id) => document.getElementById(id);
 
-// Senast kända signal (beräknad 2026-11-24), visas om live-hämtningen misslyckas
-const FALLBACK = { decisionFor:'2026-11', dataMonth:'2026-10', now:{ w:{CREDIT:.5,BOND:.5}, lev:1.5, phase:'Spricka', rank:['CREDIT','BOND','CASH','GOLD'],
-  er:{EQ:2.46,BOND:1.39,CREDIT:2.35,GOLD:0,CASH:0.31}, flag:{EQ:true,BOND:false,CREDIT:false,GOLD:false,CASH:false}, why:{}, stack:{}, healAt:1.4 }, history:[], notes:[] };
-// Senast kända indexnivåer (FRED SP500), visas om spx.json inte kan läsas
-const SPX_FALLBACK = { ath:{date:'2026-10-06',level:7818.93}, last:{date:'2026-11-23',level:7237.17},
-  events:[{type:'exit',month:'2025-05',date:'2025-04-30',level:5569.06,athThen:{date:'2025-02-19',level:6144.15},note:'Beräknat i efterhand: Modell D byggdes 24 nov. 2026, så inga faktiska affärer ligger bakom.'}] };
+// Reservdata, skrivs in av bygget vid varje körning. Visas om live-hämtningen misslyckas.
+// Skrevs tidigare för hand och blev veckogammal utan att någon märkte det.
+const FALLBACK = __FALLBACK__;
+const SPX_FALLBACK = __SPX_FALLBACK__;
+const BUILD = '__BUILD__';
+// Äldre data än så räknas som inaktuell och varnas för, även när den lästes utan fel
+// (service workern kan servera en sparad kopia som ser giltig ut).
+const STALE_H = 36;
 
 const btP = fetch('lib/backtest.json').then(r=>r.json());
 const spxP = fetch('spx.json',{cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(s=>({s,live:true})).catch(()=>({s:SPX_FALLBACK,live:false}));
 
 function render(d, live) {
   const n = d.now;
+  const när = (s) => new Date(s).toLocaleString('sv-SE',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+  const timmar = d.generated ? (Date.now() - new Date(d.generated).getTime()) / 36e5 : Infinity;
+  const gammal = timmar > STALE_H;
   $('status').innerHTML = live
-    ? `<div class="upd">✓ Uppdaterad ${new Date(d.generated).toLocaleString('sv-SE',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}</div>
+    ? `<div class="${gammal?'stale':'upd'}">${gammal
+        ? `⚠ Visar sparad kopia från ${när(d.generated)} (${Math.floor(timmar/24)} dygn gammal). Sidan har inte nått servern.`
+        : `✓ Uppdaterad ${när(d.generated)}`}</div>
+       ${gammal ? '<div class="small">Ladda om sidan. Står det kvar: rensa appens lagring under Appinfo → Lagring, eller installera om från webbläsaren.</div>' : ''}
        <div>Senaste marknadsdata: <b>${d.latestData ? fd([d.latestData.spread, d.latestData.spx].sort()[1]) : '–'}</b> (FRED) · Nästa uppdatering: i natt efter 23.30</div>
        <div>Beslut för <b>${mname(d.decisionFor)}</b>, baserat på månadsdata till och med ${mname(d.dataMonth)}.</div>`
-    : `<span class="err">Data kunde inte läsas (${d.error||'okänt fel'}). Visar senast kända signal för ${mname(d.decisionFor)}.</span>`;
+    : `<div class="stale">⚠ Data kunde inte läsas (${d.error||'okänt fel'}).</div>
+       <div class="small">Visar den kopia som sparades när sidan byggdes${d.generated?` ${när(d.generated)}`:''}. Den kan vara inaktuell — kontrollera mot repot innan du agerar på den.</div>
+       <div>Sparat beslut: <b>${mname(d.decisionFor)}</b>.</div>`;
   $('alloc').innerHTML = Object.entries(n.w).map(([a,w]) => `<div class="pos"><div class="pct">${pct(w*n.lev)}</div><div class="nm">${NAMES[a]}</div></div>`).join('');
   $('levbox').innerHTML = n.lev > 1
     ? `<div class="lev">Hävstång 1,5×. Av eget kapital ligger ${pct(n.w[Object.keys(n.w)[0]])} i vardera tillgången, plus lån på 50 % av kapitalet. Utan hävstång (variant B) blir det 50/50.</div>`

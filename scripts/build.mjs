@@ -345,6 +345,19 @@ for (const f of fs.readdirSync(path.join(ROOT, 'site'))) fs.cpSync(path.join(ROO
 fs.copyFileSync(path.join(ROOT, 'lib', 'backtest.json'), path.join(OUT, 'lib', 'backtest.json'));
 fs.writeFileSync(path.join(OUT, 'signal.json'), JSON.stringify(signal));
 fs.writeFileSync(path.join(OUT, 'spx.json'), JSON.stringify(spx, null, 2));
+
+// Skriv in byggstämpel och färsk reservdata i sidan och i service workern.
+// Stämpeln byter cachenamn vid varje publicering, så gamla kopior rensas i stället för att bli kvar.
+const stamp = signal.generated.replace(/\D/g, '').slice(0, 14);
+const subst = (f, map) => {
+  let s = fs.readFileSync(f, 'utf8');
+  for (const [k, v] of Object.entries(map)) s = s.split(k).join(v);
+  const kvar = s.match(/__[A-Z_]{3,}__/);
+  if (kvar) throw new Error(`${path.basename(f)}: platshållaren ${kvar[0]} ersattes inte`);
+  fs.writeFileSync(f, s);
+};
+subst(path.join(OUT, 'index.html'), { __FALLBACK__: JSON.stringify(signal), __SPX_FALLBACK__: JSON.stringify(spx), __BUILD__: stamp });
+subst(path.join(OUT, 'sw.js'), { __BUILD__: stamp });
 // daglig logg i repot (historik över varje dags beslut och prognos)
 const logF = path.join(ROOT, 'data', 'log.csv');
 if (!fs.existsSync(logF)) fs.writeFileSync(logF, 'datum,datamånad,beslut_för,beslut,hävstång,prognos_för,prognos,prognos_hävstång,baa10y,sp500\n');
