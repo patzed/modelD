@@ -326,16 +326,42 @@ async function chart() {
 }
 
 chart().catch(()=>{});
-let D;
-try {
-  const r = await fetch('signal.json', {cache:'no-store'}); const d = await r.json();
-  if (!r.ok || d.error) throw new Error(d.error || r.status);
-  render(d, true); D = d;
-} catch (e) { D = { ...FALLBACK, error: e.message }; render(D, false); }
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
-renderResults(D);
-try { renderInd(D); } catch (e) { $('ind').innerHTML = `<span class="err">Indikatorerna kunde inte visas (${e.message}).</span>`; }
-renderEq(D).catch(e => { $('eq').innerHTML = `<span class="err">Exitkortet kunde inte visas (${e.message}).</span>`; });
+
+// Hämtar signalen och ritar om sidan.
+// Kördes tidigare bara en gång, vid laddning. En flik som låg öppen i bakgrunden och bara
+// återställdes ur webbläsarens frysta flikläge gjorde då aldrig ett nytt nätanrop, och kunde
+// visa veckogammal data hur länge som helst (appen satt kvar på 26 nov 2026).
+let D, laddar = false, senast = 0;
+async function load() {
+  if (laddar || Date.now() - senast < 30e3) return;
+  laddar = true;
+  try {
+    const r = await fetch('signal.json', { cache: 'no-store' }); const d = await r.json();
+    if (!r.ok || d.error) throw new Error(d.error || r.status);
+    render(d, true); D = d;
+  } catch (e) { D = { ...FALLBACK, error: e.message }; render(D, false); }
+  laddar = false; senast = Date.now();
+  renderResults(D);
+  try { renderInd(D); } catch (e) { $('ind').innerHTML = `<span class="err">Indikatorerna kunde inte visas (${e.message}).</span>`; }
+  renderEq(D).catch(e => { $('eq').innerHTML = `<span class="err">Exitkortet kunde inte visas (${e.message}).</span>`; });
+}
+await load();
+
+// En flik som väcks ur bakgrunden, eller återställs ur bfcache, hämtar om sig själv.
+document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
+window.addEventListener('pageshow', (e) => { if (e.persisted) load(); });
+
+// Service workern: hämta alltid skriptet från nätet, leta efter ny version när sidan blir synlig,
+// och ladda om när en ny version tar över, så en öppen sida inte blir kvar på gammal kod.
+if ('serviceWorker' in navigator) {
+  const fanns = !!navigator.serviceWorker.controller; let laddatOm = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (fanns && !laddatOm) { laddatOm = true; location.reload(); }
+  });
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((reg) => {
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) reg.update().catch(() => {}); });
+  }).catch(() => {});
+}
 </script>
 </body>
 </html>
