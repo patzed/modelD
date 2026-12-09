@@ -1,0 +1,51 @@
+KONTROLL: fasavvikelser H mot model.js 0, allokeringsavvikelser mot backtest.json 21 av 646, största relativa nivåavvikelse 29.927 %
+
+=== DOMPERIOD: 1973-01 – 2024-12 (624 mån) ===
+S&P 500: CAGR 10.72 %, worst36 -40.9 %, es12 -27.4 %
+H  : CAGR  10.97 %  worst36  -11.7 %  es12  -14.0 %   krascher: 1973–74 -10.7, 1987 -23.8, 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V1 : CAGR  10.85 %  worst36  -15.5 %  es12  -14.0 %   krascher: 1973–74 -15.2, 1987 -23.8, 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V2 : CAGR  11.81 %  worst36  -15.5 %  es12  -13.6 %   krascher: 1973–74 -15.2, 1987 -23.8, 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V1 mot H: ΔCAGR -0.12 pp/år (90 % intervall -0.81; +0.45), p 0.5990, Δworst36 -3.8 pp, Δes12 +0.0 pp, största krasch-försämring +4.4 pp
+V2 mot H: ΔCAGR +0.84 pp/år (90 % intervall -0.12; +1.81), p 0.0764, Δworst36 -3.8 pp, Δes12 +0.5 pp, största krasch-försämring +4.4 pp
+DOM V2: stöds ej  (Holm-gräns 0.025, p 0.0764, skydd bryts)
+DOM V1: stöds ej  (Holm-gräns 0.05, p 0.5990, skydd bryts)
+
+=== Robusthet (tillägg 1): 1980-01 – 2024-12 (540 mån) ===
+S&P 500: CAGR 11.95 %, worst36 -40.9 %, es12 -26.5 %
+H  : CAGR  11.16 %  worst36   -6.7 %  es12  -11.7 %   krascher: 1987 -23.8, 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V1 : CAGR  11.30 %  worst36   -6.7 %  es12  -11.7 %   krascher: 1987 -23.8, 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V2 : CAGR  12.30 %  worst36   -6.7 %  es12  -11.1 %   krascher: 1987 -23.8, 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V1 mot H: ΔCAGR +0.14 pp/år (90 % intervall -0.52; +0.69), p 0.3346, Δworst36 +0.0 pp, Δes12 +0.0 pp, största krasch-försämring +0.0 pp
+V2 mot H: ΔCAGR +1.14 pp/år (90 % intervall +0.10; +2.21), p 0.0310, Δworst36 +0.0 pp, Δes12 +0.6 pp, största krasch-försämring +0.0 pp
+DOM V2: oavgjort  (Holm-gräns 0.025, p 0.0310, skydd håller)
+DOM V1: oavgjort  (Holm-gräns 0.05, p 0.3346, skydd håller)
+
+=== Delperiod: 1973-01 – 1997-12 (300 mån) ===
+S&P 500: CAGR 12.80 %, worst36 -15.2 %, es12 -21.0 %
+H  : CAGR  11.42 %  worst36  -11.7 %  es12  -16.2 %   krascher: 1973–74 -10.7, 1987 -23.8
+V1 : CAGR  11.33 %  worst36  -15.5 %  es12  -16.2 %   krascher: 1973–74 -15.2, 1987 -23.8
+V2 : CAGR  13.27 %  worst36  -15.5 %  es12  -15.4 %   krascher: 1973–74 -15.2, 1987 -23.8
+V1 mot H: ΔCAGR -0.09 pp/år (90 % intervall -1.05; +0.73), p 0.5456, Δworst36 -3.8 pp, Δes12 +0.0 pp, största krasch-försämring +4.4 pp
+V2 mot H: ΔCAGR +1.85 pp/år (90 % intervall +0.24; +3.62), p 0.0310, Δworst36 -3.8 pp, Δes12 +0.8 pp, största krasch-försämring +4.4 pp
+
+=== Delperiod: 1998-01 – 2024-12 (324 mån) ===
+S&P 500: CAGR 8.82 %, worst36 -40.9 %, es12 -31.4 %
+H  : CAGR  10.56 %  worst36   -6.7 %  es12  -12.1 %   krascher: 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V1 : CAGR  10.40 %  worst36   -6.7 %  es12  -12.1 %   krascher: 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V2 : CAGR  10.48 %  worst36   -6.7 %  es12  -12.1 %   krascher: 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V1 mot H: ΔCAGR -0.16 pp/år (90 % intervall -1.14; +0.63), p 0.5642, Δworst36 +0.0 pp, Δes12 +0.0 pp, största krasch-försämring +0.0 pp
+V2 mot H: ΔCAGR -0.08 pp/år (90 % intervall -1.08; +0.77), p 0.5208, Δworst36 +0.0 pp, Δes12 +0.0 pp, största krasch-försämring +0.0 pp
+
+=== Efterhand, ingen dom: 2025-01 – 2026-10 (22 mån) ===
+S&P 500: CAGR 16.20 %, worst36 nan %, es12 12.1 %
+H  : CAGR  -4.19 %  worst36    nan %  es12   -8.2 % 
+V1 : CAGR  -3.66 %  worst36    nan %  es12   -7.3 % 
+V2 : CAGR   3.75 %  worst36    nan %  es12    1.5 % 
+V1 mot H: ΔCAGR +0.53 pp/år (90 % intervall +0.00; +1.11), p 0.2564, Δworst36 +nan pp, Δes12 +0.9 pp
+V2 mot H: ΔCAGR +7.94 pp/år (90 % intervall +4.78; +11.54), p 0.0000, Δworst36 +nan pp, Δes12 +9.7 pp
+H: mån i Spricka 1973–2024 194, episoder 21, mån med aktievikt 420 av 624
+V1: mån i Spricka 1973–2024 144, episoder 26, mån med aktievikt 442 av 624
+V2: mån i Spricka 1973–2024 118, episoder 25, mån med aktievikt 468 av 624
+H aktier tillbaka efter maj 2025: aldrig  antal mån med aktier 2025-05– 2026-10 : 0
+V1 aktier tillbaka efter maj 2025: 2026-06  antal mån med aktier 2025-05– 2026-10 : 5
+V2 aktier tillbaka efter maj 2025: 2025-07  antal mån med aktier 2025-05– 2026-10 : 16
