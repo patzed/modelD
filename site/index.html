@@ -252,13 +252,16 @@ function renderInd(d) {
 
 async function renderEq(d) {
   const { s: spx, live } = await spxP;
-  let bt = null; try { bt = await btP; } catch {}
   const n = d.now, nc = d.nowcast, A = spx.ath, L = spx.last;
   const isIn = !(n.flag?.EQ) && ('EQ' in (n.w||{}));
   const barW = (v) => Math.max(0, Math.min(100, v / A.level * 100)).toFixed(2);
   const vsAth = (v) => `<b class="neg">${pct(v / A.level - 1, 2)}</b> mot ATH`;
   const ev = (spx.events||[]).slice().reverse();
   const last = ev[0];
+  const START = d.resultsStart || '2026-12';
+  // Basnivå för avkastning: beslutets egen nivå om det togs efter start, annars nivån vid start.
+  const baseOf = (e) => e.month >= START ? { date: e.date, level: e.level, fromStart: false }
+    : (spx.start ? { date: spx.start.date, level: spx.start.level, fromStart: true } : null);
 
   let html = `<div class="eqhead"><span class="t">S&amp;P 500</span><span class="small">Modell D handlar bara S&amp;P 500</span></div>
     <div class="eqstate ${isIn?'in':'out'}">${isIn ? 'INNE – aktier ingår i allokeringen' : 'EXIT – utanför aktier'}${!isIn && last?.type==='exit' ? ` sedan ${mname(last.month)}` : ''}</div>`;
@@ -267,19 +270,24 @@ async function renderEq(d) {
     html += `<div class="small">Prognos för ${mname(nc.decisionFor)}: ${nextIn===isIn ? (isIn?'fortsatt inne':'fortsatt ute') : (nextIn?'<b>återinträde väntas</b>':'<b>exit väntas</b>')}.</div>`;
   }
   html += `<div class="eqbox"><div class="eqt" style="font-weight:700;font-size:1.05rem">Indexnivå mot ATH</div>
-    <div class="small">ATH vid stängning: ${num(A.level,2)} (${fd(A.date)}). Full stapel = 100 % av ATH${ev.some(e=>e.athThen)?'; gult streck = ATH när beslutet togs':''}. I beslutsstaplarna visar fältet mellan beslutsnivån och senaste stängningen (${fd(L.date)}) utfallet: <b class="lossv">rött</b> om beslutet har inneburit förlust, <b class="posv">grönt</b> annars.</div>`;
+    <div class="small">ATH vid stängning: ${num(A.level,2)} (${fd(A.date)}). Full stapel = 100 % av ATH${ev.some(e=>e.athThen)?'; gult streck = ATH när beslutet togs':''}. I beslutsstaplarna visar fältet mellan beslutsnivån (för beslut före ${mname(START)}: nivån vid uppföljningsstarten) och senaste stängningen (${fd(L.date)}) utfallet: <b class="lossv">rött</b> om beslutet har inneburit förlust, <b class="posv">grönt</b> annars.</div>`;
 
   for (const e of ev) {
     const lab = e.type === 'exit' ? 'Exitbeslut' : 'Återinträde';
     const thenTxt = e.athThen && e.athThen.date !== A.date
       ? `<div class="small">${pct(e.level / e.athThen.level - 1, 2)} mot dåvarande ATH ${num(e.athThen.level,2)} (${fd(e.athThen.date)})</div>` : '';
     const mark = e.athThen && e.athThen.date !== A.date ? `<i style="left:calc(${barW(e.athThen.level)}% - 1px)"></i>` : '';
-    // Utfall mot senaste stängning: exit förlorar om index har stigit, återinträde förlorar om index har fallit
-    const up = L.level >= e.level, loss = e.type === 'exit' ? up : !up;
-    const sLo = +barW(Math.min(e.level, L.level)), sHi = +barW(Math.max(e.level, L.level));
-    const seg = sHi > sLo ? `<span class="seg ${loss?'loss':'gain'}" style="left:${sLo}%;width:${(sHi-sLo).toFixed(2)}%"></span>` : '';
-    const what = e.type === 'exit' ? (up ? 'uppgång som missats' : 'nedgång som undvikits') : (up ? 'uppgång som fångats' : 'nedgång sedan inträdet');
-    const outcome = `<div class="small">Mot stängningen ${fd(L.date)} (${num(L.level,2)}): <b class="${loss?'lossv':'posv'}">${spct(L.level / e.level - 1)}</b>, ${what} – ${loss?'förlust':'vinst'} för beslutet</div>`;
+    // Utfall mot senaste stängning: exit förlorar om index har stigit, återinträde förlorar om index har fallit.
+    // Avkastning räknas aldrig från före uppföljningsstarten (1 dec. 2026): äldre beslut mäts från startnivån.
+    const b = baseOf(e);
+    let seg = '', outcome = '';
+    if (b) {
+      const up = L.level >= b.level, loss = e.type === 'exit' ? up : !up;
+      const sLo = +barW(Math.min(b.level, L.level)), sHi = +barW(Math.max(b.level, L.level));
+      seg = sHi > sLo ? `<span class="seg ${loss?'loss':'gain'}" style="left:${sLo}%;width:${(sHi-sLo).toFixed(2)}%"></span>` : '';
+      const what = e.type === 'exit' ? (up ? 'uppgång som missats' : 'nedgång som undvikits') : (up ? 'uppgång som fångats' : 'nedgång sedan inträdet');
+      outcome = `<div class="small">${b.fromStart ? `Från uppföljningsstarten (stängning ${fd(b.date)}, ${num(b.level,2)}) till` : 'Mot'} stängningen ${fd(L.date)} (${num(L.level,2)}): <b class="${loss?'lossv':'posv'}">${spct(L.level / b.level - 1)}</b>, ${what} – ${loss?'förlust':'vinst'} för beslutet</div>`;
+    } else outcome = `<div class="small">Utfallet räknas från uppföljningsstarten ${mname(START)}.</div>`;
     html += `<div class="eqrow"><div class="eqt">${lab} · ${fd(e.date)}</div>
       <div class="small">Stängning sista handelsdagen före bytet · gäller från ${mname(e.month)}</div>
       <div class="lvl">${num(e.level,2)} · ${vsAth(e.level)}</div>${thenTxt}
@@ -290,16 +298,15 @@ async function renderEq(d) {
     <div class="bar"><b style="width:${barW(L.level)}%"></b></div></div>`;
 
   if (last) {
-    const items = [`S&amp;P 500 (pris): <b class="${L.level>=last.level?'posv':'neg'}">${spct(L.level / last.level - 1)}</b> från ${num(last.level,2)} till ${num(L.level,2)}.`];
-    if (bt) {
-      const i0 = bt.months.indexOf(prevMonth(last.month)), i1 = bt.months.length - 1;
-      if (i0 >= 0 && i1 > i0) {
-        const r = (k) => bt[k][i1] / bt[k][i0] - 1;
-        items.push(`Modell D <b class="${r('D')>=0?'posv':'neg'}">${spct(r('D'))}</b> mot S&amp;P 500 med utdelningar ${spct(r('SPX'))}, ${mname(last.month)}–${mname(bt.months[i1])} (månadsdata från backtesten).`);
-      }
-    }
+    const b = baseOf(last), items = [];
+    if (b) items.push(`S&amp;P 500 (pris): <b class="${L.level>=b.level?'posv':'neg'}">${spct(L.level / b.level - 1)}</b> från ${num(b.level,2)} (${fd(b.date)}) till ${num(L.level,2)}.`);
+    // Modell D: bara verkliga, låsta månadsutfall från uppföljningsstarten – aldrig backtest.
+    const done = (d.results||[]).filter(x => !x.pending && x.month >= START && x.month >= (b?.fromStart ? START : last.month));
+    if (done.length) { const f = done[done.length-1];
+      items.push(`Modell D <b class="${f.cum_D>=0?'posv':'neg'}">${spct(f.cum_D)}</b> mot S&amp;P 500 med utdelningar ${spct(f.cum_SPX)}, ${mname(done[0].month)}–${mname(f.month)} (verkliga utfall, låsta beslut).`);
+    } else items.push(`Modell D: första månadsresultatet (${mname(START)}) räknas fram när månaden är slut.`);
     if (!isIn && n.healAt != null) items.push(`Återinträde: aktiespärren släpps när Baa−10y (månadssnitt) faller till ${num(n.healAt,2)} eller lägre${nc?.today?.spread!=null?`; i dag ${num(nc.today.spread,2)}`:''}.`);
-    html += `<div class="since"><b>Sedan ${last.type==='exit'?'exitbeslutet':'återinträdet'}</b><ul>${items.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
+    html += `<div class="since"><b>${b?.fromStart || !b ? `Sedan uppföljningsstarten ${mname(START)}` : `Sedan ${last.type==='exit'?'exitbeslutet':'återinträdet'}`}</b><ul>${items.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
     if (last.note) html += `<p class="small">${last.note}</p>`;
   }
   html += `<p class="small">${live ? `Källa: ${spx.source||'FRED SP500'}. Uppdaterad ${fd(spx.updated||L.date)}.` : '<span class="err">Indexfilen kunde inte läsas, visar senast kända nivåer.</span>'}</p></div>`;
