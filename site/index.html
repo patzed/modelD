@@ -270,32 +270,41 @@ async function renderEq(d) {
     html += `<div class="small">Prognos för ${mname(nc.decisionFor)}: ${nextIn===isIn ? (isIn?'fortsatt inne':'fortsatt ute') : (nextIn?'<b>återinträde väntas</b>':'<b>exit väntas</b>')}.</div>`;
   }
   html += `<div class="eqbox"><div class="eqt" style="font-weight:700;font-size:1.05rem">Indexnivå mot ATH</div>
-    <div class="small">ATH vid stängning: ${num(A.level,2)} (${fd(A.date)}). Full stapel = 100 % av ATH${ev.some(e=>e.athThen)?'; gult streck = ATH när beslutet togs':''}. I beslutsstaplarna visar fältet mellan beslutsnivån (för beslut före ${mname(START)}: nivån vid uppföljningsstarten) och senaste stängningen (${fd(L.date)}) utfallet: <b class="lossv">rött</b> om beslutet har inneburit förlust, <b class="posv">grönt</b> annars.</div>`;
+    <div class="small">ATH vid stängning: ${num(A.level,2)} (${fd(A.date)}). Full stapel = 100 % av ATH${ev.some(e=>e.athThen)?'; gult streck = ATH när beslutet togs':''}. Det färgade fältet är indexrörelsen som avgör beslutets utfall (räknat från ${mname(START)} eller senare): <b class="posv">grönt</b> om beslutet hittills varit rätt, <b class="lossv">rött</b> om fel.</div>`;
 
+  let latestSeg = '', latestOutcome = '';
   for (const e of ev) {
     const lab = e.type === 'exit' ? 'Exitbeslut' : 'Återinträde';
-    const thenTxt = e.athThen && e.athThen.date !== A.date
-      ? `<div class="small">${pct(e.level / e.athThen.level - 1, 2)} mot dåvarande ATH ${num(e.athThen.level,2)} (${fd(e.athThen.date)})</div>` : '';
-    const mark = e.athThen && e.athThen.date !== A.date ? `<i style="left:calc(${barW(e.athThen.level)}% - 1px)"></i>` : '';
+    const older = e.athThen && e.athThen.date !== A.date;
+    // Beslutet visas mot den ATH som gällde då; mot dagens ATH bara som bisats.
+    const lvl = older
+      ? `${num(e.level,2)} · <b class="neg">${pct(e.level / e.athThen.level - 1, 2)}</b> mot dåvarande ATH`
+      : `${num(e.level,2)} · ${vsAth(e.level)}`;
+    const thenTxt = older
+      ? `<div class="small">Dåvarande ATH ${num(e.athThen.level,2)} (${fd(e.athThen.date)}) · ${pct(e.level / A.level - 1, 2)} mot dagens ATH</div>` : '';
+    const mark = older ? `<i style="left:calc(${barW(e.athThen.level)}% - 1px)"></i>` : '';
     // Utfall mot senaste stängning: exit förlorar om index har stigit, återinträde förlorar om index har fallit.
-    // Avkastning räknas aldrig från före uppföljningsstarten (1 dec. 2026): äldre beslut mäts från startnivån.
+    // Avkastning räknas aldrig från före uppföljningsstarten (1 dec. 2026): äldre beslut mäts från startnivån,
+    // och då ritas fältet på stapeln för senaste stängning, där det sitter ihop med den blå fyllningen.
     const b = baseOf(e);
     let seg = '', outcome = '';
     if (b) {
       const up = L.level >= b.level, loss = e.type === 'exit' ? up : !up;
       const sLo = +barW(Math.min(b.level, L.level)), sHi = +barW(Math.max(b.level, L.level));
-      seg = sHi > sLo ? `<span class="seg ${loss?'loss':'gain'}" style="left:${sLo}%;width:${(sHi-sLo).toFixed(2)}%"></span>` : '';
+      const s = sHi > sLo ? `<span class="seg ${loss?'loss':'gain'}" style="left:${sLo}%;width:${(sHi-sLo).toFixed(2)}%"></span>` : '';
       const what = e.type === 'exit' ? (up ? 'uppgång som missats' : 'nedgång som undvikits') : (up ? 'uppgång som fångats' : 'nedgång sedan inträdet');
-      outcome = `<div class="small">${b.fromStart ? `Från uppföljningsstarten (stängning ${fd(b.date)}, ${num(b.level,2)}) till` : 'Mot'} stängningen ${fd(L.date)} (${num(L.level,2)}): <b class="${loss?'lossv':'posv'}">${spct(L.level / b.level - 1)}</b>, ${what} – ${loss?'förlust':'vinst'} för beslutet</div>`;
+      const o = `<div class="small">${b.fromStart ? `Från uppföljningsstarten (${fd(b.date)}, ${num(b.level,2)}) till` : 'Mot'} stängningen ${fd(L.date)}: S&amp;P 500 ${spct(L.level / b.level - 1)}, ${what} – <b class="${loss?'lossv':'posv'}">${loss?'förlust':'vinst'} för ${e.type==='exit'?'exitbeslutet':'återinträdet'}</b>.</div>`;
+      if (b.fromStart) { latestSeg = s; latestOutcome = o; outcome = `<div class="small">Beslutet togs före uppföljningsstarten ${mname(START)}; utfallet visas från starten, under senaste stängningen nedan.</div>`; }
+      else { seg = s; outcome = o; }
     } else outcome = `<div class="small">Utfallet räknas från uppföljningsstarten ${mname(START)}.</div>`;
     html += `<div class="eqrow"><div class="eqt">${lab} · ${fd(e.date)}</div>
       <div class="small">Stängning sista handelsdagen före bytet · gäller från ${mname(e.month)}</div>
-      <div class="lvl">${num(e.level,2)} · ${vsAth(e.level)}</div>${thenTxt}
+      <div class="lvl">${lvl}</div>${thenTxt}
       <div class="bar"><b style="width:${barW(e.level)}%"></b>${seg}${mark}</div>${outcome}</div>`;
   }
   html += `<div class="eqrow"><div class="eqt">Senaste verifierade · ${fd(L.date)}</div>
     <div class="lvl">${num(L.level,2)} · ${vsAth(L.level)}</div>
-    <div class="bar"><b style="width:${barW(L.level)}%"></b></div></div>`;
+    <div class="bar"><b style="width:${barW(L.level)}%"></b>${latestSeg}</div>${latestOutcome}</div>`;
 
   if (last) {
     const b = baseOf(last), items = [];
