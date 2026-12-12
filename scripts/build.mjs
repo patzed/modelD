@@ -337,6 +337,9 @@ for (const m of months(add(days[0].slice(0, 7), 1), add(k, 1))) {
 const lastD = days[days.length - 1];
 const spx = { source: 'FRED SP500 (officiella dagliga stängningar)', updated: new Date().toISOString().slice(0, 10),
   ath: athUpTo(lastD), last: { date: lastD, level: SPX[lastD] }, events: events.slice(-1) };
+// Avkastning räknas aldrig från före uppföljningsstarten: basnivå = sista stängning före 1 dec. 2026.
+const startDay = days.filter((x) => x < `${START}-01`).pop();
+if (startDay) spx.start = { month: START, date: startDay, level: SPX[startDay] };
 
 // skriv ut sidan
 fs.rmSync(OUT, { recursive: true, force: true });
