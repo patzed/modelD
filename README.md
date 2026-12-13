@@ -25,8 +25,8 @@ Actions → "Uppdatera Modell D" → Run workflow.
 Öppna sidan i Chrome, tryck på ⋮ och välj **Installera app** eller **Lägg till på startskärmen**.
 
 ## Filer
-- `lib/model.js`: modellens regler. De ger samma beslut som backtesten i alla 562 månader 1980–2026.
-- `lib/backtest.json`: historiken som har räknats fram i förväg.
+- `lib/model.js`: modellens regler.
+- `lib/backtest.json`: historiken 1973–2026, byggd med `lib/model.js` och samma eftersläpning som livemodellen i alla månader (`node scripts/bygg_backtest.mjs`). Ombyggd 2026-12-13: den tidigare filen fattade besluten före 1980 en månad senare än livemodellen. Se `prereg/PROVENIENS_1973-79_2026-12-13.md`.
 - `site/`: sidan, manifestet och service worker.
 
 Detta är en modell testad i efterhand, inte investeringsrådgivning. Moody's Baa-data hämtas från FRED vid varje körning och sparas inte i repot.
