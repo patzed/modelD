@@ -1,0 +1,147 @@
+### proveniens.py
+## A. Nyckeltal 1973–2024
+
+| Serie | CAGR % | worst36 % | es12 % | 1973–74 | 1987 | 2000–02 | 2007–09 | 2020 |
+|---|---|---|---|---|---|---|---|---|
+| H, dagens data (domens kontroll) | 10.97 | -11.7 | -14.0 | -10.7 | -23.8 | -20.5 | -20.8 | 0.0 |
+| backtest.json (gammal dataversion) | 11.73 | -6.7 | -11.4 | -11.3 | -23.8 | -20.5 | -20.8 | 0.0 |
+| Gamla allokeringar, dagens avkastningar | 11.69 | -6.7 | -11.4 | -11.3 | -23.8 | -20.5 | -20.8 | 0.0 |
+| V1, dagens data | 10.85 | -15.5 | -14.0 | -15.2 | -23.8 | -20.5 | -20.8 | 0.0 |
+| V2, dagens data | 11.81 | -15.5 | -13.6 | -15.2 | -23.8 | -20.5 | -20.8 | 0.0 |
+
+## B. Månader där H (dagens data) och backtest.json har olika allokering
+
+| Månad | backtest.json | H i dag | Fas (datamånad) | Flaggor i dag | Förväntad avkastning i dag, rangordnad | Marginal 2:a–3:e (pp) |
+|---|---|---|---|---|---|---|
+| 1973-08 | CREDIT+EQ ×1,5 | CASH+EQ | Förvarning | GOLD | EQ 6.29, CASH 2.01, CREDIT 1.74, BOND 1.13 | 0.27 |
+| 1973-10 | CASH+EQ | CASH+GOLD | Spricka | EQ,BOND,CREDIT | CASH 0.91, GOLD 0.00 | nan |
+| 1975-04 | CASH+GOLD | EQ+GOLD ×1,5 | Läkning bekräftad | BOND,CREDIT | EQ 9.84, GOLD 0.00, CASH -5.74 | 5.74 |
+| 1975-05 | EQ+GOLD ×1,5 | CASH+GOLD | Spricka | EQ,BOND,CREDIT | GOLD 0.00, CASH -4.64 | nan |
+| 1975-08 | CASH+GOLD | EQ+GOLD ×1,5 | Läkning börjar | BOND,CREDIT | EQ 9.17, GOLD 0.00, CASH -3.26 | 3.26 |
+| 1975-10 | EQ+GOLD ×1,5 | BOND+GOLD ×1,5 | Spricka | EQ,CREDIT | GOLD 0.00, BOND -0.17, CASH -2.18 | 2.01 |
+| 1976-03 | BOND+GOLD ×1,5 | BOND+EQ ×1,5 | Läkning börjar | CREDIT | EQ 8.63, BOND 1.07, GOLD 0.00, CASH -1.84 | 1.07 |
+| 1976-07 | BOND+EQ ×1,5 | CREDIT+EQ ×1,5 | Expansion | – | EQ 8.67, CREDIT 3.19, BOND 1.66, GOLD 0.00, CASH -0.79 | 1.53 |
+| 1977-01 | CREDIT+EQ ×1,5 | BOND+EQ ×1,5 | Expansion | CREDIT | EQ 8.62, BOND 1.99, GOLD 0.00, CASH -0.53 | 1.99 |
+| 1977-02 | BOND+EQ ×1,5 | CREDIT+EQ ×1,5 | Expansion | – | EQ 8.74, CREDIT 3.72, BOND 2.35, GOLD 0.00, CASH -0.24 | 1.37 |
+| 1977-05 | CREDIT+EQ ×1,5 | EQ+GOLD ×1,5 | Expansion | BOND,CREDIT | EQ 9.40, GOLD 0.00, CASH -1.90 | 1.90 |
+| 1977-12 | EQ+GOLD ×1,5 | CREDIT+EQ ×1,5 | Expansion | – | EQ 10.24, CREDIT 2.06, BOND 1.19, GOLD 0.00, CASH -0.29 | 0.87 |
+| 1978-01 | CREDIT+EQ ×1,5 | EQ+GOLD ×1,5 | Expansion | BOND,CREDIT | EQ 10.33, GOLD 0.00, CASH -0.65 | 0.65 |
+| 1978-02 | EQ+GOLD ×1,5 | CREDIT+EQ ×1,5 | Expansion | – | EQ 10.82, CREDIT 1.97, BOND 1.26, GOLD 0.00, CASH -0.26 | 0.71 |
+| 1978-09 | CREDIT+EQ ×1,5 | EQ+GOLD ×1,5 | Expansion | BOND,CREDIT | EQ 9.98, GOLD 0.00, CASH -0.62 | 0.62 |
+| 1978-10 | EQ+GOLD ×1,5 | CASH+EQ | Förvarning | BOND,CREDIT | EQ 10.06, CASH 0.01, GOLD 0.00 | 0.01 |
+| 1978-11 | CASH+EQ | EQ+GOLD ×1,5 | Förvarning | BOND,CREDIT | EQ 10.49, GOLD 0.00, CASH -0.32 | 0.32 |
+| 1979-01 | EQ+GOLD ×1,5 | CASH+EQ | Förvarning | BOND,CREDIT,GOLD | EQ 11.10, CASH 0.19 | nan |
+| 1979-04 | CASH+EQ | EQ+GOLD ×1,5 | Förvarning | BOND,CREDIT | EQ 11.03, GOLD 0.00, CASH -0.38 | 0.38 |
+| 1979-07 | EQ+GOLD ×1,5 | CASH+GOLD | Spricka | EQ,BOND,CREDIT | GOLD 0.00, CASH -1.79 | nan |
+| 2019-08 | CASH+GOLD | BOND+CASH | Spricka | EQ,CREDIT | CASH 0.45, BOND 0.41, GOLD 0.00 | 0.41 |
+
+## C. Uppdelning av skillnaden i ackumulerad avkastning, 1973-01 till 1979-12
+
+- backtest.json: +165.8 %
+- Gamla allokeringar, dagens avkastningar: +165.7 %
+- H, dagens data: +91.8 %
+- Allokeringseffekt (H i dag mot gamla allokeringar, samma avkastningar): -27.8 %
+- Avkastningsserieeffekt (samma allokeringar, gammal mot dagens avkastning): +0.0 %
+
+Största månadsavvikelserna mellan gammal avkastning och dagens avkastning med samma allokering:
+
+| Månad | Allokering | backtest.json % | Dagens serier % | Skillnad pp |
+|---|---|---|---|---|
+| 1973-01 | CREDIT+EQ ×1,5 | 1.10 | 1.07 | +0.04 |
+| 1973-04 | CREDIT+EQ ×1,5 | -1.49 | -1.49 | +0.00 |
+| 1977-04 | CREDIT+EQ ×1,5 | -0.24 | -0.24 | -0.00 |
+| 1973-12 | CASH+GOLD | 6.64 | 6.64 | -0.00 |
+| 1973-10 | CASH+EQ | 2.47 | 2.46 | +0.00 |
+| 1976-11 | CREDIT+EQ ×1,5 | 0.44 | 0.44 | -0.00 |
+| 1974-09 | CASH+GOLD | -0.59 | -0.59 | +0.00 |
+| 1979-01 | EQ+GOLD ×1,5 | 9.57 | 9.57 | +0.00 |
+
+## D. Månader 1973–79 där V1 eller V2 har en annan allokering än H (dagens data)
+
+| Månad | H | V1 | V2 | backtest.json | Fas H / V2 (datamånad) | I lista B |
+|---|---|---|---|---|---|---|
+| 1974-02 | CASH+GOLD | CASH+GOLD | EQ+GOLD ×1,5 | CASH+GOLD | Spricka / Läkning bekräftad | nej |
+| 1974-04 | CASH+GOLD | EQ+GOLD ×1,5 | EQ+GOLD ×1,5 | CASH+GOLD | Spricka / Läkning bekräftad | nej |
+| 1974-05 | CASH+GOLD | EQ+GOLD ×1,5 | EQ+GOLD ×1,5 | CASH+GOLD | Spricka / Förvarning | nej |
+| 1974-06 | CASH+GOLD | EQ+GOLD ×1,5 | EQ+GOLD ×1,5 | CASH+GOLD | Spricka / Förvarning | nej |
+| 1979-09 | CASH+GOLD | CASH+GOLD | EQ+GOLD ×1,5 | CASH+GOLD | Spricka / Läkning bekräftad | nej |
+| 1979-10 | CASH+GOLD | CASH+GOLD | EQ+GOLD ×1,5 | CASH+GOLD | Spricka / Förvarning | nej |
+| 1979-11 | CASH+GOLD | EQ+GOLD ×1,5 | EQ+GOLD ×1,5 | CASH+GOLD | Spricka / Förvarning | nej |
+
+## E. Approximation: V1 och V2 på den gamla dataversionen
+
+Där V har samma allokering som H i dag används backtest.json:s avkastning; annars V:s egen avkastning med dagens serier.
+
+| Serie | CAGR % | worst36 % | es12 % | 1973–74 | 1987 | 2000–02 | 2007–09 | 2020 |
+|---|---|---|---|---|---|---|---|---|
+| H, gammal dataversion (backtest.json) | 11.73 | -6.7 | -11.4 | -11.3 | -23.8 | -20.5 | -20.8 | 0.0 |
+| V1, approximation gammal version | 11.62 | -6.7 | -11.4 | -15.1 | -23.8 | -20.5 | -20.8 | 0.0 |
+| V2, approximation gammal version | 12.59 | -6.7 | -10.9 | -15.1 | -23.8 | -20.5 | -20.8 | 0.0 |
+
+## F. Guldserien 1971–1980 (eco3min), för jämförelse mot källa
+
+1971-01 38, 1971-07 41, 1972-01 46, 1972-07 66, 1973-01 65, 1973-07 120, 1974-01 129, 1974-07 143, 1975-01 176, 1975-07 165, 1976-01 131, 1976-07 118, 1977-01 132, 1977-07 143, 1978-01 173, 1978-07 189, 1979-01 227, 1979-07 295, 1980-01 675, 1980-07 643
+
+### proveniens_lag.mjs
+| Indata | Avvikande månader | varav 1973–79 | varav 1980– | Månader |
+|---|---|---|---|---|
+| Som i dag | 21 | 20 | 1 | 1973-08, 1973-10, 1975-04, 1975-05, 1975-08, 1975-10, 1976-03, 1976-07, 1977-01, 1977-02, 1977-05, 1977-12 … |
+| CPI en månad senare | 59 | 17 | 42 | 1973-08, 1973-10, 1975-04, 1975-05, 1975-08, 1975-10, 1976-03, 1976-07, 1977-01, 1977-02, 1977-06, 1978-02 … |
+| CAPE en månad senare | 25 | 20 | 5 | 1973-08, 1973-10, 1975-04, 1975-05, 1975-08, 1975-10, 1976-03, 1976-07, 1977-01, 1977-02, 1977-05, 1977-12 … |
+| LR en månad senare | 40 | 18 | 22 | 1973-08, 1973-10, 1975-04, 1975-05, 1975-08, 1975-10, 1976-03, 1976-07, 1977-01, 1977-02, 1977-12, 1978-01 … |
+| TB en månad senare | 54 | 20 | 34 | 1973-09, 1973-10, 1974-02, 1974-04, 1975-04, 1975-05, 1975-08, 1975-10, 1976-03, 1976-07, 1977-01, 1977-02 … |
+| SP en månad senare | 88 | 11 | 77 | 1973-08, 1974-03, 1977-05, 1977-12, 1978-01, 1978-02, 1978-09, 1978-10, 1978-11, 1979-01, 1979-04, 1980-03 … |
+| Alla serier en månad senare | 109 | 0 | 109 | 1980-03, 1980-04, 1980-05, 1980-08, 1980-09, 1980-12, 1981-01, 1981-03, 1981-04, 1981-06, 1981-08, 1981-09 … |
+
+### proveniens_splice (eval.py på skarvad version)
+KONTROLL skarvad H mot backtest.json: 1 avvikande allokeringar ['2019-08'], största relativa nivåavvikelse 2.938 %
+
+=== DOMPERIOD: 1973-01 – 2024-12 (624 mån) ===
+S&P 500: CAGR 10.72 %, worst36 -40.9 %, es12 -27.4 %
+H  : CAGR  11.67 %  worst36   -6.7 %  es12  -11.4 %   krascher: 1973–74 -11.3, 1987 -23.8, 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V1 : CAGR  11.51 %  worst36  -12.0 %  es12  -11.6 %   krascher: 1973–74 -23.1, 1987 -23.8, 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V2 : CAGR  12.45 %  worst36  -12.0 %  es12  -11.1 %   krascher: 1973–74 -23.1, 1987 -23.8, 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V1 mot H: ΔCAGR -0.15 pp/år (90 % intervall -1.10; +0.61), p 0.5820, Δworst36 -5.2 pp, Δes12 -0.2 pp, största krasch-försämring +11.8 pp
+V2 mot H: ΔCAGR +0.78 pp/år (90 % intervall -0.27; +1.81), p 0.1102, Δworst36 -5.2 pp, Δes12 +0.3 pp, största krasch-försämring +11.8 pp
+DOM V2: stöds ej  (Holm-gräns 0.025, p 0.1102, skydd bryts)
+DOM V1: stöds ej  (Holm-gräns 0.05, p 0.5820, skydd bryts)
+
+=== Robusthet (tillägg 1): 1980-01 – 2024-12 (540 mån) ===
+S&P 500: CAGR 11.95 %, worst36 -40.9 %, es12 -26.5 %
+H  : CAGR  11.16 %  worst36   -6.7 %  es12  -11.7 %   krascher: 1987 -23.8, 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V1 : CAGR  11.30 %  worst36   -6.7 %  es12  -11.7 %   krascher: 1987 -23.8, 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V2 : CAGR  12.30 %  worst36   -6.7 %  es12  -11.1 %   krascher: 1987 -23.8, 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V1 mot H: ΔCAGR +0.14 pp/år (90 % intervall -0.52; +0.69), p 0.3346, Δworst36 +0.0 pp, Δes12 +0.0 pp, största krasch-försämring +0.0 pp
+V2 mot H: ΔCAGR +1.14 pp/år (90 % intervall +0.10; +2.21), p 0.0310, Δworst36 +0.0 pp, Δes12 +0.6 pp, största krasch-försämring +0.0 pp
+DOM V2: oavgjort  (Holm-gräns 0.025, p 0.0310, skydd håller)
+DOM V1: oavgjort  (Holm-gräns 0.05, p 0.3346, skydd håller)
+
+=== Delperiod: 1973-01 – 1997-12 (300 mån) ===
+S&P 500: CAGR 12.80 %, worst36 -15.2 %, es12 -21.0 %
+H  : CAGR  12.88 %  worst36    0.4 %  es12  -10.8 %   krascher: 1973–74 -11.3, 1987 -23.8
+V1 : CAGR  12.73 %  worst36  -12.0 %  es12  -11.3 %   krascher: 1973–74 -23.1, 1987 -23.8
+V2 : CAGR  14.61 %  worst36  -12.0 %  es12  -10.3 %   krascher: 1973–74 -23.1, 1987 -23.8
+V1 mot H: ΔCAGR -0.15 pp/år (90 % intervall -1.89; +1.12), p 0.5318, Δworst36 -12.4 pp, Δes12 -0.4 pp, största krasch-försämring +11.8 pp
+V2 mot H: ΔCAGR +1.73 pp/år (90 % intervall -0.13; +3.65), p 0.0606, Δworst36 -12.4 pp, Δes12 +0.6 pp, största krasch-försämring +11.8 pp
+
+=== Delperiod: 1998-01 – 2024-12 (324 mån) ===
+S&P 500: CAGR 8.82 %, worst36 -40.9 %, es12 -31.4 %
+H  : CAGR  10.56 %  worst36   -6.7 %  es12  -12.1 %   krascher: 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V1 : CAGR  10.40 %  worst36   -6.7 %  es12  -12.1 %   krascher: 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V2 : CAGR  10.48 %  worst36   -6.7 %  es12  -12.1 %   krascher: 2000–02 -20.5, 2007–09 -20.8, 2020 0.0
+V1 mot H: ΔCAGR -0.16 pp/år (90 % intervall -1.14; +0.63), p 0.5642, Δworst36 +0.0 pp, Δes12 +0.0 pp, största krasch-försämring +0.0 pp
+V2 mot H: ΔCAGR -0.08 pp/år (90 % intervall -1.08; +0.77), p 0.5208, Δworst36 +0.0 pp, Δes12 +0.0 pp, största krasch-försämring +0.0 pp
+
+=== Efterhand, ingen dom: 2025-01 – 2026-10 (22 mån) ===
+S&P 500: CAGR 16.20 %, worst36 nan %, es12 12.1 %
+H  : CAGR  -4.19 %  worst36    nan %  es12   -8.2 % 
+V1 : CAGR  -3.66 %  worst36    nan %  es12   -7.3 % 
+V2 : CAGR   3.75 %  worst36    nan %  es12    1.5 % 
+V1 mot H: ΔCAGR +0.53 pp/år (90 % intervall +0.00; +1.11), p 0.2564, Δworst36 +nan pp, Δes12 +0.9 pp
+V2 mot H: ΔCAGR +7.94 pp/år (90 % intervall +4.78; +11.54), p 0.0000, Δworst36 +nan pp, Δes12 +9.7 pp
+H: mån i Spricka 1973–2024 194, episoder 21, mån med aktievikt 421 av 624
+V1: mån i Spricka 1973–2024 144, episoder 26, mån med aktievikt 443 av 624
+V2: mån i Spricka 1973–2024 118, episoder 25, mån med aktievikt 469 av 624
+H aktier tillbaka efter maj 2025: aldrig  antal mån med aktier 2025-05– 2026-10 : 0
+V1 aktier tillbaka efter maj 2025: 2026-06  antal mån med aktier 2025-05– 2026-10 : 5
+V2 aktier tillbaka efter maj 2025: 2025-07  antal mån med aktier 2025-05– 2026-10 : 16
