@@ -3,3 +3,4 @@ ca902771c3c2e07d61c574dada5c3883de73a4d5d757768b1871acc1d5c490f5  PREREG_lakning
 186653f659f52aa0ec726d0cd0f4b7c96efa76a1eafa621e97fbf742be917ae1  RESULTAT_lakning_2026-12-09.md  (resultat 2026-12-09)
 37f53dd9a4a8a802474923cadd613482dbbe13f7c7bfb529902067a1a4b1defb  PREREG_finansieringslakning_2026-12-13.md  (registrerad 2026-12-13, före körning)
 96c945443cded10fe9e362bb6d1da2e09bc15ef41cdeeabfab404ba261d01f6f  PROVENIENS_1973-79_2026-12-13.md  (beskrivande, 2026-12-13, efter hashningen av PREREG_finansieringslakning)
+1a691dc7ddd6d8175ebe9eb9577fe58ad6e8b2b54fc4cba6ea8afb7f8a10c775  RESULTAT_finansieringslakning_2026-12-13.md  (resultat 2026-12-13)
