@@ -9,3 +9,8 @@ Fryst 2026-12-16 innan data hämtades.
 Förregistrering: `FORREGISTRERING_MURMURATION_002.md`
 sha256: `7c702ac32b6806d569a87dd50261717746fb186aa0e402318f1a298d3c4ea1e0`
 Fryst 2026-12-16 innan spreaddata hämtades.
+
+# MODELLD-EXIT-001
+
+Förregistrering: `FORREGISTRERING_MODELLD_EXIT_001.md`
+sha256: `25d48369aff9a0ab3d8108a3b52fba42a6874f21c526ce626dd4ba49d1bc9bcf`
