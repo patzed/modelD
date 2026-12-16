@@ -23,7 +23,7 @@ H2 är det robusta fyndet, med stabil AUC i båda halvorna. H1 klarar regeln kna
 - Analogin håller kvalitativt: genomsnittligt ξₙ ≈ 0,21. Residualerna är korrelerade ungefär en femtedel ut i nätverket innan tecknet byts.
 
 ## Läget nu (oktober 2026)
-ξₙ ligger på **P92** och har legat över P90 sedan maj 2026. Absorptionskvoten ligger samtidigt på **P0,2**, den lägsta i historiken. Flocken är alltså extremt splittrad globalt men ovanligt hopkopplad lokalt. En sådan kombination fanns före 2021–22, och den stämmer med den AI-koncentration ni beskrivit. Enligt testet ovan är det ett tillstånd av förhöjd skörhet, inte ett larm.
+ξₙ ligger på **P92** och har legat över P90 sedan maj 2026. Absorptionskvoten ligger samtidigt på **P0,2**, nära historiskt lägsta. Flocken är alltså extremt splittrad globalt men ovanligt hopkopplad lokalt. Före toppen 2021 var ξₙ också hög (P98), men absorptionskvoten låg då på P29, så dagens kombination saknar nära förebild i datan. Den stämmer med den AI-koncentration ni beskrivit, men det sambandet är inte testat. Enligt testet ovan är det ett tillstånd av förhöjd skörhet, inte ett larm.
 
 ## Begränsningar
 USA:s data har 16 episoder som inte är oberoende av varandra. Brytpunkten 1966 upptäcktes i efterhand och är inte förregistrerad. Tidshorisonterna (3, 6 och 12 månader) visar att signalen är starkast på 3–6 månader (AUC för nivån 0,63 på 3 månader). Episoddefinitionen (ny toppnotering) gör att 1937 ingår i 1929-episoden.
