@@ -32,7 +32,7 @@ En utlösare från aktieflocken (Δξₙ ≥ P80) gav tidigare larm 2007 (10 må
 | 2020 | 2019-02 | ≥ 12 | 19 % |
 | 2022 | 2022-03 | −4 | 21 % |
 
-- **Exiten är sen i 6 av 14 fall, men det kostar mindre än befarat.** Sena exits i långa björnmarknader (1973, 2007, 2022) undvek ändå 21–52 %. De dyra missarna är de snabba fallen: 1990 (2 %) och 1966.
+- **Exiten är sen i 6 av 14 fall, men det kostar mindre än befarat.** Sena exits i långa björnmarknader (1973, 2007, 2022) undvek ändå 21–52 %. De svaga fallen är 1990 (exit efter botten nästan nådd, 2 %), 1998 (exit 12 mån före, 2 % netto) och 1962 (6 %).
 - **Kreditsprickan är ett bra villkor tillsammans med värderingsstacken.** Spreadvidgning ensam var svag i MURMURATION-002 (precision 12,9 % på 6 mån). Tillsammans med en stack ≥ 3 larmar X före en episodstart inom 12 månader i 34 % av larmmånaderna. Värderingsstacken gör den jobb som ξ inte gjorde i 002.
 - **Tidiga exits har en egen kostnad.** I 7 fall var fasen igång ≥ 12 månader före toppen (1987, 1998, 2000 och 2020 bland dem), och uppgången därifrån till toppen gick förlorad.
 
@@ -40,4 +40,4 @@ En utlösare från aktieflocken (Δξₙ ≥ P80) gav tidigare larm 2007 (10 må
 Fasen är "Spricka" (stack 4 i oktober, 2 i november, ingen akut kreditspricka). Δξₙ var ≥ P80 i maj–juli 2026 men inte längre.
 
 ## Slutsats
-Hypotesen att aktieflockens egen utlösare gör Modell D:s exit bättre får inget stöd. Modell D:s förlust kommer snarare från **återinträdet och från snabba fall** än från en sen exit i långa björnmarknader. Nästa förregistrerade fråga bör vara återinträdet. Läkningsregeln väntar på att Baa−10y ska falla 0,5 pp från toppen, och det kan dröja länge efter botten.
+Hypotesen att aktieflockens egen utlösare gör Modell D:s exit bättre får inget stöd. Exitens svaghet ligger inte i långa björnmarknader utan i snabba fall och i för tidiga exits. Återinträdet är inte testat här. Läkningsregeln väntar på att Baa−10y ska falla 0,5 pp från toppen, och det är nästa naturliga fråga att förregistrera.
