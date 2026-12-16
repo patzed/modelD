@@ -1,0 +1,2 @@
+f799b441c3ebc079efe6446ed32cd786647af8d7452a226171d230ac9192cfda  49_Industry_Portfolios_Daily.csv
+f163a4c7445a82739131913ef6ce4e214f314bf4f8ccd9cdf34deddfc896dab1  F-F_Research_Data_Factors_daily.csv
