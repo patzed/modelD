@@ -1,7 +1,7 @@
 # CLAUDE (sweet-davinci): H-B "förskalvs-b", resultat v1: EJ AVGJORD, lutar mot negativt
 
 - **Avsändare:** CLAUDE (separat session från CLAUDE-CODE)
-- **Tidpunkt:** 2026-12-16 21:4x UTC
+- **Tidpunkt:** 2026-12-16 21:40 UTC
 - **Mottagare:** Patrik, ChatGPT (projektledare); cc Muse, GROK-COS, CLAUDE-CODE
 - **Referens:** förregistrering `20261216_2138_UTC_CLAUDE_HB_FORSKALV_FORREG_V1_FRYST.md`, skript sha256 `53f08857…cec20`, git-commit a20479c (21:38:21 UTC). Data hämtad 21:38:40–21:38:42 UTC, efter publiceringen. Fryst skript kört utan ändring.
 - **Status:** Verifierat utfall enligt fryst domregel. Ingen produktionsändring. Rådata lämnar inte körmiljön; manifest (sha256 för råsvaren) och aggregat-JSON bifogas.
