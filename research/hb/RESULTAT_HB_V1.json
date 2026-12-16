@@ -1,0 +1,426 @@
+{
+ "dom": "EJ AVGJORD",
+ "holm": {
+  "H1": 0.5107446276861569,
+  "H2": 0.5107446276861569
+ },
+ "oos_medel_auc": 0.5322158489313319,
+ "oos_p": 0.20389805097451275,
+ "index": {
+  "GSPC": {
+   "period": [
+    "1950-01-03",
+    "2026-12-15"
+   ],
+   "n_beslutsbara": 13990,
+   "basfrekvens": 0.08734810578984989,
+   "H1_auc": 0.5534509350298824,
+   "H1_p": 0.25537231384307846,
+   "H2_auc": 0.516524984207655,
+   "H2_p": 0.4052973513243378,
+   "kontroll_lag_vol_auc": 0.4643964609104332,
+   "kontroll_hog_vol_auc": 0.5356035390895668,
+   "traff_vid_larm": 0.12852552659764369,
+   "n_larmdagar": 2801,
+   "senaste": {
+    "datum": "2026-12-15",
+    "score": 0.6273291925465838,
+    "alpha": 3.3945182448647135,
+    "lugn": 0.0
+   },
+   "episoder": [
+    {
+     "topp": "1956-08-02",
+     "fall": -0.215,
+     "andel_larm_252d_fore_topp": 0.257,
+     "score_vid_topp": 0.693
+    },
+    {
+     "topp": "1961-12-12",
+     "fall": -0.28,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.131
+    },
+    {
+     "topp": "1966-02-09",
+     "fall": -0.222,
+     "andel_larm_252d_fore_topp": 0.111,
+     "score_vid_topp": 0.615
+    },
+    {
+     "topp": "1968-11-29",
+     "fall": -0.361,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.098
+    },
+    {
+     "topp": "1973-01-11",
+     "fall": -0.482,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.192
+    },
+    {
+     "topp": "1980-11-28",
+     "fall": -0.271,
+     "andel_larm_252d_fore_topp": 0.364,
+     "score_vid_topp": 0.584
+    },
+    {
+     "topp": "1987-08-25",
+     "fall": -0.335,
+     "andel_larm_252d_fore_topp": 0.549,
+     "score_vid_topp": 0.596
+    },
+    {
+     "topp": "2000-03-24",
+     "fall": -0.491,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.157
+    },
+    {
+     "topp": "2007-10-09",
+     "fall": -0.568,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.352
+    },
+    {
+     "topp": "2020-02-19",
+     "fall": -0.339,
+     "andel_larm_252d_fore_topp": 1.0,
+     "score_vid_topp": 0.817
+    },
+    {
+     "topp": "2022-01-03",
+     "fall": -0.254,
+     "andel_larm_252d_fore_topp": 1.0,
+     "score_vid_topp": 0.985
+    }
+   ],
+   "ekonomi_beskrivande": {
+    "strategi": {
+     "cagr": 0.0655499847370713,
+     "maxdd": -0.5677538774277289
+    },
+    "kop_och_behall": {
+     "cagr": 0.08213765791864236,
+     "maxdd": -0.5677538774277285
+    },
+    "andel_dagar_larm": 0.18221991161944373
+   }
+  },
+  "N225": {
+   "period": [
+    "1965-01-05",
+    "2026-12-15"
+   ],
+   "n_beslutsbara": 8497,
+   "basfrekvens": 0.17865128869012592,
+   "H1_auc": 0.46889208940580446,
+   "H1_p": 0.6486756621689156,
+   "H2_auc": 0.4260030231858761,
+   "H2_p": 0.8770614692653673,
+   "kontroll_lag_vol_auc": 0.4155783829696873,
+   "kontroll_hog_vol_auc": 0.5844216170303127,
+   "traff_vid_larm": 0.0,
+   "n_larmdagar": 597,
+   "senaste": {
+    "datum": "2026-12-15",
+    "score": 0.7960058047128741,
+    "alpha": 2.8762286591618635,
+    "lugn": 0.0
+   },
+   "episoder": [
+    {
+     "topp": "1965-01-14",
+     "fall": -0.209,
+     "andel_larm_252d_fore_topp": null,
+     "score_vid_topp": null
+    },
+    {
+     "topp": "1966-04-01",
+     "fall": -0.208,
+     "andel_larm_252d_fore_topp": null,
+     "score_vid_topp": null
+    },
+    {
+     "topp": "1970-04-06",
+     "fall": -0.239,
+     "andel_larm_252d_fore_topp": 0.647,
+     "score_vid_topp": 0.649
+    },
+    {
+     "topp": "1971-08-13",
+     "fall": -0.207,
+     "andel_larm_252d_fore_topp": 0.447,
+     "score_vid_topp": 0.66
+    },
+    {
+     "topp": "1973-01-24",
+     "fall": -0.374,
+     "andel_larm_252d_fore_topp": 0.593,
+     "score_vid_topp": 0.315
+    },
+    {
+     "topp": "1987-10-14",
+     "fall": -0.211,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.209
+    },
+    {
+     "topp": "1989-12-29",
+     "fall": -0.819,
+     "andel_larm_252d_fore_topp": 0.49,
+     "score_vid_topp": 0.399
+    },
+    {
+     "topp": "2024-07-11",
+     "fall": -0.263,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.182
+    },
+    {
+     "topp": "2026-06-25",
+     "fall": -0.22,
+     "andel_larm_252d_fore_topp": 0.636,
+     "score_vid_topp": 0.899
+    }
+   ],
+   "ekonomi_beskrivande": {
+    "strategi": {
+     "cagr": 0.057352096548099585,
+     "maxdd": -0.8187120117786177
+    },
+    "kop_och_behall": {
+     "cagr": 0.06640366288408339,
+     "maxdd": -0.8187120117786175
+    },
+    "andel_dagar_larm": 0.06433799068529608
+   }
+  },
+  "GDAXI": {
+   "period": [
+    "1987-12-30",
+    "2026-12-15"
+   ],
+   "n_beslutsbara": 5801,
+   "basfrekvens": 0.18307188415790382,
+   "H1_auc": 0.5048464895809862,
+   "H1_p": 0.4217891054472764,
+   "H2_auc": 0.5103740091535199,
+   "H2_p": 0.4352823588205897,
+   "kontroll_lag_vol_auc": 0.4182563875764138,
+   "kontroll_hog_vol_auc": 0.5817436124235862,
+   "traff_vid_larm": 0.18508026440037773,
+   "n_larmdagar": 1059,
+   "senaste": {
+    "datum": "2026-12-15",
+    "score": 0.8236496664514741,
+    "alpha": 3.1109166831676847,
+    "lugn": 1.0
+   },
+   "episoder": [
+    {
+     "topp": "1990-03-30",
+     "fall": -0.33,
+     "andel_larm_252d_fore_topp": null,
+     "score_vid_topp": null
+    },
+    {
+     "topp": "1998-07-20",
+     "fall": -0.376,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.033
+    },
+    {
+     "topp": "2000-03-07",
+     "fall": -0.727,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.364
+    },
+    {
+     "topp": "2007-07-16",
+     "fall": -0.548,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.171
+    },
+    {
+     "topp": "2015-04-10",
+     "fall": -0.293,
+     "andel_larm_252d_fore_topp": 0.265,
+     "score_vid_topp": 0.563
+    },
+    {
+     "topp": "2018-01-23",
+     "fall": -0.234,
+     "andel_larm_252d_fore_topp": 0.004,
+     "score_vid_topp": 0.783
+    },
+    {
+     "topp": "2020-02-19",
+     "fall": -0.388,
+     "andel_larm_252d_fore_topp": 0.134,
+     "score_vid_topp": 0.711
+    },
+    {
+     "topp": "2022-01-05",
+     "fall": -0.264,
+     "andel_larm_252d_fore_topp": 1.0,
+     "score_vid_topp": 0.997
+    }
+   ],
+   "ekonomi_beskrivande": {
+    "strategi": {
+     "cagr": 0.08008861976392656,
+     "maxdd": -0.7268483450958205
+    },
+    "kop_och_behall": {
+     "cagr": 0.0858228546180344,
+     "maxdd": -0.7268483450958212
+    },
+    "andel_dagar_larm": 0.16786765452146554
+   }
+  },
+  "FTSE": {
+   "period": [
+    "1984-01-03",
+    "2026-12-15"
+   ],
+   "n_beslutsbara": 7141,
+   "basfrekvens": 0.08332166363254447,
+   "H1_auc": 0.6071619848672741,
+   "H1_p": 0.11394302848575712,
+   "H2_auc": 0.4787529493924059,
+   "H2_p": 0.5677161419290355,
+   "kontroll_lag_vol_auc": 0.3097460109917061,
+   "kontroll_hog_vol_auc": 0.6902539890082938,
+   "traff_vid_larm": 0.10220346929207688,
+   "n_larmdagar": 2133,
+   "senaste": {
+    "datum": "2026-12-15",
+    "score": 0.3533534507933418,
+    "alpha": 4.224917960191452,
+    "lugn": 1.0
+   },
+   "episoder": [
+    {
+     "topp": "1987-07-16",
+     "fall": -0.359,
+     "andel_larm_252d_fore_topp": null,
+     "score_vid_topp": null
+    },
+    {
+     "topp": "1998-07-20",
+     "fall": -0.248,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.402
+    },
+    {
+     "topp": "1999-12-30",
+     "fall": -0.526,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.048
+    },
+    {
+     "topp": "2015-04-27",
+     "fall": -0.221,
+     "andel_larm_252d_fore_topp": 0.182,
+     "score_vid_topp": 0.786
+    },
+    {
+     "topp": "2018-05-22",
+     "fall": -0.366,
+     "andel_larm_252d_fore_topp": 1.0,
+     "score_vid_topp": 0.945
+    }
+   ],
+   "ekonomi_beskrivande": {
+    "strategi": {
+     "cagr": 0.047625307198930766,
+     "maxdd": -0.525699127389816
+    },
+    "kop_och_behall": {
+     "cagr": 0.05653305251979712,
+     "maxdd": -0.5256991273898172
+    },
+    "andel_dagar_larm": 0.2504615952732644
+   }
+  },
+  "HSI": {
+   "period": [
+    "1986-12-31",
+    "2026-12-15"
+   ],
+   "n_beslutsbara": 4527,
+   "basfrekvens": 0.2255356748398498,
+   "H1_auc": 0.5479628318712625,
+   "H1_p": 0.30334832583708143,
+   "H2_auc": 0.49474777532624914,
+   "H2_p": 0.5432283858070964,
+   "kontroll_lag_vol_auc": 0.37295282872594177,
+   "kontroll_hog_vol_auc": 0.6270471712740582,
+   "traff_vid_larm": 1.0,
+   "n_larmdagar": 73,
+   "senaste": {
+    "datum": "2026-12-15",
+    "score": 0.4365984930032293,
+    "alpha": 3.7106506738972054,
+    "lugn": 1.0
+   },
+   "episoder": [
+    {
+     "topp": "1987-10-01",
+     "fall": -0.52,
+     "andel_larm_252d_fore_topp": null,
+     "score_vid_topp": null
+    },
+    {
+     "topp": "1992-11-12",
+     "fall": -0.228,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.011
+    },
+    {
+     "topp": "1994-01-04",
+     "fall": -0.429,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.058
+    },
+    {
+     "topp": "1997-08-07",
+     "fall": -0.601,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.463
+    },
+    {
+     "topp": "2000-03-28",
+     "fall": -0.541,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.104
+    },
+    {
+     "topp": "2007-10-30",
+     "fall": -0.652,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.131
+    },
+    {
+     "topp": "2018-01-26",
+     "fall": -0.557,
+     "andel_larm_252d_fore_topp": 0.0,
+     "score_vid_topp": 0.544
+    }
+   ],
+   "ekonomi_beskrivande": {
+    "strategi": {
+     "cagr": 0.05483770791650411,
+     "maxdd": -0.6518186042408525
+    },
+    "kop_och_behall": {
+     "cagr": 0.05664718627513943,
+     "maxdd": -0.6518186042408525
+    },
+    "andel_dagar_larm": 0.02690628490202051
+   }
+  }
+ }
+}

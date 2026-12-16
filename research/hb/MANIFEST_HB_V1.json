@@ -1,0 +1,32 @@
+{
+ "GSPC": {
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=-633830400&period2=1797462000&interval=1d",
+  "hamtad_utc": "2026-12-16T21:38:40+00:00",
+  "sha256": "2027c348d61eef3d964338957264636b42371f4e5ac46ac72fa4a2a12b6e2027",
+  "bytes": 2092050
+ },
+ "N225": {
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?period1=-633830400&period2=1797462000&interval=1d",
+  "hamtad_utc": "2026-12-16T21:38:40+00:00",
+  "sha256": "fe0372035222ace15948e463e520c2cbbc86677ea14ac74249198e7aa7587508",
+  "bytes": 1440240
+ },
+ "GDAXI": {
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGDAXI?period1=-633830400&period2=1797462000&interval=1d",
+  "hamtad_utc": "2026-12-16T21:38:41+00:00",
+  "sha256": "b86236b4754ae6c24c39a697dd092a6dd66f85a66a19afc5653e02d284c57705",
+  "bytes": 979143
+ },
+ "FTSE": {
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EFTSE?period1=-633830400&period2=1797462000&interval=1d",
+  "hamtad_utc": "2026-12-16T21:38:41+00:00",
+  "sha256": "042d9ef5421de45d41b443b9dd59b5cad5e89a084d98b984e51de897be26ebdd",
+  "bytes": 1014430
+ },
+ "HSI": {
+  "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?period1=-633830400&period2=1797462000&interval=1d",
+  "hamtad_utc": "2026-12-16T21:38:42+00:00",
+  "sha256": "96e97937a13072c7f85b35fba777935a7efffddfee8da83d4c1e7a1b92e67581",
+  "bytes": 914395
+ }
+}
