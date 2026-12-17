@@ -14,7 +14,7 @@
 - På slumpade faser klarar samma lager båda kraven. Med riktiga faser ger det högre avkastning men sämre skydd än med slumpade faser.
 
 ## Varför: regel c tar bort exiten
-Regel c (köp tillbaka vid 99 % av exitnivån efter en dipp under den) utlöstes i 24 av 29 perioder, ofta inom dagar. Ett dagsfall på 1 % följt av en återhämtning är vardag, så V blir i praktiken nästan alltid investerad. I de stora fallen gav det upprepade byten där stop loss slog till: **2000–01 gav D = −0,32 (sju stop loss)** och **2008 gav −0,12 (fyra stop loss)**. Lagret fungerar alltså som köp-och-behåll med extra bytesavgifter i de fall där exiten behövs som mest.
+Regel c (köp tillbaka vid 99 % av exitnivån efter en dipp under den) utlöstes i 20 av 29 perioder, ofta inom dagar. Ett dagsfall på 1 % följt av en återhämtning är vardag, så V blir i praktiken nästan alltid investerad. I de stora fallen gav det upprepade byten där stop loss slog till: **2000–01 gav D = −0,32 (fem stop loss)** och **2008 gav −0,12 (tre stop loss)**. Lagret fungerar alltså som köp-och-behåll med extra bytesavgifter i de fall där exiten behövs som mest.
 
 Köpstoppet (a, 5 % över exit) gjorde det det var tänkt för: **1995–99 gav D = +0,65**, vilket täcker in falsklarmet. Rallyregeln (b, 25 %) utlöstes bara tre gånger: 1974, 2008 och 2022.
 
