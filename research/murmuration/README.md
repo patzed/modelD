@@ -14,3 +14,8 @@ Fryst 2026-12-16 innan spreaddata hämtades.
 
 Förregistrering: `FORREGISTRERING_MODELLD_EXIT_001.md`
 sha256: `25d48369aff9a0ab3d8108a3b52fba42a6874f21c526ce626dd4ba49d1bc9bcf`
+
+# MODELLD-REENTRY-001
+
+Förregistrering: `FORREGISTRERING_MODELLD_REENTRY_001.md`
+sha256: `327965e21a2cdbd00fe2aeb32c3cc809bf6bf26fbe380a9ef01947032e38adde`
