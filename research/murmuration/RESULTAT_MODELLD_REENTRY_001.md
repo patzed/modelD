@@ -25,7 +25,7 @@ Att återinträdet kommer sent är ett mindre problem: 11 månader efter botten 
 
 Fasserien visar två mekanismer:
 1. **"Läkning börjar" utlöses mitt i fallet.** 2001 (maj) och 2008 (maj) släppte fasen när Baa−10y hade fallit 0,2 pp från toppen och T-bill-räntan hade sänkts ≥ 1 pp. Båda kan ske medan björnmarknaden fortsätter, och fasen återgick till "Spricka" några månader senare.
-2. **Stacken låser ute ett nytt larm.** I januari 2002 blev läkningen bekräftad. Kreditsprickan fanns kvar (crack = 1), men stacken hade sjunkit till 2 när räntorna sänktes och CAPE föll. Fasen kan då inte gå tillbaka till "Spricka", eftersom det kräver en stack ≥ 3, och modellen låg i aktier med 1,5× genom det andra benet. Samma sak gäller 1969: bekräftad läkning i september, sedan "Förvarning" fram till botten.
+2. **Stacken låser ute ett nytt larm.** I januari 2002 blev läkningen bekräftad. Kreditsprickan fanns kvar (crack = 1), men stacken hade sjunkit till 2. Fasen kan då inte gå tillbaka till "Spricka", eftersom det kräver en stack ≥ 3, och modellen låg i aktier med 1,5× genom det andra benet. Samma sak gäller 1969: bekräftad läkning i september, och från oktober fasen "Förvarning", där aktier inte är flaggade.
 
 ## Slutsats
 H6 är oavgjord. AR tillför ingen tidpunktsinformation utöver slumpen. Den användbara lärdomen gäller Modell D: **risken ligger i att den går in för tidigt i björnmarknader med flera ben**, inte i att den går in för sent. Ett förregistrerat test av ett hårdare krav för "Läkning börjar" är nästa naturliga steg. Ett exempel är att även kräva att aktiemarknaden har stigit en viss sträcka från botten under perioden. Det ska prövas mot hela portföljen, med bytesavgifter, och inte bara mot aktiedelen.
