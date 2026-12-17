@@ -29,4 +29,4 @@ Förklaringen syns i fördelningen av fasmaskinens tillstånd ("Läkning börjar
 H6 är oavgjord. AR tillför ingen tidpunktsinformation utöver slumpen. Den användbara lärdomen gäller Modell D: **risken ligger i att den går in för tidigt i björnmarknader med flera ben**, inte i att den går in för sent. Ett förregistrerat test av ett hårdare krav för "Läkning börjar" är nästa naturliga steg. Ett exempel är att även kräva att aktiemarknaden har stigit en viss sträcka från botten under perioden. Det ska prövas mot hela portföljen, med bytesavgifter, och inte bara mot aktiedelen.
 
 ## Läget nu
-Den pågående perioden startade i april 2025. p_AR ligger på 0,002 och har som högst varit 0,64 under perioden. Det har inte funnits någon panik att lugna sig från, och marknaden har inte fallit 10 %.
+Den pågående perioden startade i april 2025. p_AR ligger på 0,002 och har som högst varit 0,64 under perioden. Det har inte funnits någon panik att lugna sig från, och marknaden har inte fallit 10 % vid något månadsslut (som mest −8,3 % i april 2025).
