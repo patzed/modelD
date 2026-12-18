@@ -1,0 +1,23 @@
+OK  100 dagar à 99 % = 1 exponeringsdag
+OK  50/100/50/100 och 50/50/100/100 samma area
+OK  men olika perioder (2 mot 1)
+OK  men olika omsättning (1,5 mot 0,5)
+OK  överexponering separat
+OK  blankning separat
+OK  saknat värde stoppas [1, nan]
+OK  saknat värde stoppas [1, inf]
+OK  saknat värde stoppas []
+OK  olika radantal stoppas
+OK  lika kandidater dominerar inte
+OK  marginal krävs strikt
+OK  över marginal dominerar
+OK  korsning (en bättre, en sämre) dominerar inte
+OK  identiska serier: stöd 0 båda håll
+OK  deterministisk given seed
+OK  blockindex längd n och inom 0..n-1
+OK  drawdown: -50 % efter +100 %
+OK  PIT-brott stoppas
+OK  M1 S_AB=S_BC=0,95, S_AC=0,90
+OK  M3 underskottsmålet blockerar dominans
+OK  M6 parad > oparad
+22/22

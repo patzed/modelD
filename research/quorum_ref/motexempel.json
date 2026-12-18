@@ -1,0 +1,43 @@
+{
+  "M1_icke_transitiv_troskel": {
+    "S_AB": 0.95,
+    "S_BC": 0.95,
+    "S_AC": 0.9,
+    "lasning": "A≻B och B≻C når 95 %, A≻C gör det inte. Godkännande på 95 % kan inte kedjas."
+  },
+  "M2_area_tidsblind": {
+    "area_A": 1.0,
+    "netto_A": 0.2231,
+    "area_B": 1.0,
+    "netto_B": -0.0198,
+    "area_100x99pct": 1.0,
+    "lasning": "Lika area (1 exponeringsdag), netto +0,22 mot -0,02 i log. Arean får aldrig stå utan netto-PnL."
+  },
+  "M3_underskott_som_mal": {
+    "timing_domin_utan_underskott": true,
+    "timing_domin_med_underskott": false,
+    "lasning": "En strategi med exponering <= benchmark kan aldrig dominera benchmark om underskottet är ett mål: benchmark har underskott 0. Med målet blir varje timingstrategi i bästa fall ojämförbar. Rapportera underskottet som sidovillkor eller ersätt det med netto mot benchmark; använd det inte som dominansmål mot benchmark självt."
+  },
+  "M4_marginal_per_mal": {
+    "config_utan_alla_marginaler_stoppas": true,
+    "dominans_med_gemensam_0_0005": true,
+    "dominans_med_cagr_0_002": false,
+    "lasning": "0,1 pp CAGR räcker med en gemensam marginal satt i fel enhet; marginalen måste låsas per mål."
+  },
+  "M5_gap_malbas_mot_faktisk": {
+    "netto_malbas": 0.1154,
+    "netto_faktisk": 0.0101,
+    "area_malbas": 3.0,
+    "area_faktisk": 2.0,
+    "lasning": "Målbas krediterar gapet som undviket (+10 %). Faktisk fill ger +1 %. Gapet hör till marknadsrörelsen under faktisk exponering och ska inte dras igen som kostnad."
+  },
+  "M6_parning": {
+    "stod_parad": 1.0,
+    "stod_oparad": 0.4233,
+    "lasning": "Utan parning drunknar en verklig, liten skillnad i dragbrus."
+  },
+  "M7_pit": {
+    "available_lika_decision": "underkänd",
+    "okand_publicering": "EJ_MATT"
+  }
+}

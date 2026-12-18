@@ -1,0 +1,363 @@
+{
+ "kalla": "modelD lib/backtest.json",
+ "fran": "1973-01",
+ "till": "2026-10",
+ "manader": 646,
+ "exponering_D": "aktievikt EQ × hävstång (D håller även kredit, obligationer, guld, kassa)",
+ "underskott": {
+  "D": {
+   "sessioner": 646,
+   "underskott_area": 331.25,
+   "underskott_andel": 0.5127708978328174,
+   "dagar_med_underskott": 646,
+   "antal_perioder": 1,
+   "langsta_period": 646,
+   "medel_period": 646.0,
+   "overexponering_area": 0.0,
+   "blankning_area": 0.0,
+   "omsattning": 35.25,
+   "slutformogenhet_strategi": 296.00636999999847,
+   "slutformogenhet_benchmark": 262.3146799999995,
+   "netto_mot_benchmark_log": 0.12083612260537624,
+   "netto_mot_benchmark_relativ": 0.12843997141143237
+  },
+  "SPX": {
+   "sessioner": 646,
+   "underskott_area": 0.0,
+   "underskott_andel": 0.0,
+   "dagar_med_underskott": 0,
+   "antal_perioder": 0,
+   "langsta_period": 0,
+   "medel_period": 0.0,
+   "overexponering_area": 0.0,
+   "blankning_area": 0.0,
+   "omsattning": 0.0,
+   "slutformogenhet_strategi": 262.3146799999995,
+   "slutformogenhet_benchmark": 262.3146799999995,
+   "netto_mot_benchmark_log": 0.0,
+   "netto_mot_benchmark_relativ": 0.0
+  },
+  "60/40": {
+   "sessioner": 646,
+   "underskott_area": 258.4,
+   "underskott_andel": 0.39999999999999997,
+   "dagar_med_underskott": 646,
+   "antal_perioder": 1,
+   "langsta_period": 646,
+   "medel_period": 646.0,
+   "overexponering_area": 0.0,
+   "blankning_area": 0.0,
+   "omsattning": 0.0,
+   "slutformogenhet_strategi": 120.50367999999982,
+   "slutformogenhet_benchmark": 262.3146799999995,
+   "netto_mot_benchmark_log": -0.7778645598739145,
+   "netto_mot_benchmark_relativ": -0.5406140441701546
+  }
+ },
+ "dominans_3_mal": {
+  "namn": [
+   "D",
+   "SPX",
+   "60/40"
+  ],
+  "stod": [
+   [
+    0.0,
+    0.537,
+    0.427
+   ],
+   [
+    0.006,
+    0.0,
+    0.0
+   ],
+   [
+    0.0715,
+    0.0725,
+    0.0
+   ]
+  ],
+  "wilson95_montecarlo": [
+   [
+    null,
+    [
+     0.5150965244772095,
+     0.5587616088203525
+    ],
+    [
+     0.40548163325319714,
+     0.4487982659164777
+    ]
+   ],
+   [
+    [
+     0.0034355600294584893,
+     0.01045855215984829
+    ],
+    null,
+    [
+     0.0,
+     0.0019171176005129348
+    ]
+   ],
+   [
+    [
+     0.061010076429080025,
+     0.08363289335455956
+    ],
+    [
+     0.06193598889997984,
+     0.08470314664845871
+    ],
+    null
+   ]
+  ],
+  "punktmal": {
+   "D": {
+    "cagr": 0.11149246064135077,
+    "neg_maxdd": -0.23803737278673565,
+    "dd_svans": -0.16216131734050535,
+    "neg_underskott_andel": -0.5127708978328174
+   },
+   "SPX": {
+    "cagr": 0.1090003650004785,
+    "neg_maxdd": -0.5086517200188079,
+    "dd_svans": -0.37902538636710603,
+    "neg_underskott_andel": -0.0
+   },
+   "60/40": {
+    "cagr": 0.09309108548671596,
+    "neg_maxdd": -0.2886553119328932,
+    "dd_svans": -0.19506201541323182,
+    "neg_underskott_andel": -0.39999999999999997
+   }
+  },
+  "transitivitet": {
+   "troskel_illustrativ": 0.95,
+   "brott": []
+  },
+  "config_sha256": "aa2d32c4fa76a037bfd41836183071d5a447ef6b0580eba89c53f82e5f9726cb",
+  "parad": true
+ },
+ "dominans_med_underskott": {
+  "namn": [
+   "D",
+   "SPX",
+   "60/40"
+  ],
+  "stod": [
+   [
+    0.0,
+    0.0,
+    0.0005
+   ],
+   [
+    0.006,
+    0.0,
+    0.0
+   ],
+   [
+    0.073,
+    0.0,
+    0.0
+   ]
+  ],
+  "wilson95_montecarlo": [
+   [
+    null,
+    [
+     0.0,
+     0.0019171176005129348
+    ],
+    [
+     8.826546015058292e-05,
+     0.0028269350227618393
+    ]
+   ],
+   [
+    [
+     0.0034355600294584893,
+     0.01045855215984829
+    ],
+    null,
+    [
+     0.0,
+     0.0019171176005129348
+    ]
+   ],
+   [
+    [
+     0.06239917901107521,
+     0.08523803941976284
+    ],
+    [
+     0.0,
+     0.0019171176005129348
+    ],
+    null
+   ]
+  ],
+  "punktmal": {
+   "D": {
+    "cagr": 0.11149246064135077,
+    "neg_maxdd": -0.23803737278673565,
+    "dd_svans": -0.16216131734050535,
+    "neg_underskott_andel": -0.5127708978328174
+   },
+   "SPX": {
+    "cagr": 0.1090003650004785,
+    "neg_maxdd": -0.5086517200188079,
+    "dd_svans": -0.37902538636710603,
+    "neg_underskott_andel": -0.0
+   },
+   "60/40": {
+    "cagr": 0.09309108548671596,
+    "neg_maxdd": -0.2886553119328932,
+    "dd_svans": -0.19506201541323182,
+    "neg_underskott_andel": -0.39999999999999997
+   }
+  },
+  "transitivitet": {
+   "troskel_illustrativ": 0.95,
+   "brott": []
+  },
+  "config_sha256": "efdd43eee9d5324f0200bd3a748aa422f6b898dc7d1878dd4d12fc3f99cf47b5",
+  "parad": true
+ },
+ "dominans_3_mal_oparad": {
+  "namn": [
+   "D",
+   "SPX",
+   "60/40"
+  ],
+  "stod": [
+   [
+    0.0,
+    0.5275,
+    0.421
+   ],
+   [
+    0.0225,
+    0.0,
+    0.0465
+   ],
+   [
+    0.131,
+    0.272,
+    0.0
+   ]
+  ],
+  "wilson95_montecarlo": [
+   [
+    null,
+    [
+     0.5055879023439728,
+     0.549306656187999
+    ],
+    [
+     0.39953345962276404,
+     0.44276944495811693
+    ]
+   ],
+   [
+    [
+     0.016857786450721658,
+     0.029973060857768196
+    ],
+    null,
+    [
+     0.038108929066699306,
+     0.05662989659696593
+    ]
+   ],
+   [
+    [
+     0.11691744721003297,
+     0.14649738557914563
+    ],
+    [
+     0.25294836202105897,
+     0.2919258436047749
+    ],
+    null
+   ]
+  ],
+  "punktmal": {
+   "D": {
+    "cagr": 0.11149246064135077,
+    "neg_maxdd": -0.23803737278673565,
+    "dd_svans": -0.16216131734050535,
+    "neg_underskott_andel": -0.5127708978328174
+   },
+   "SPX": {
+    "cagr": 0.1090003650004785,
+    "neg_maxdd": -0.5086517200188079,
+    "dd_svans": -0.37902538636710603,
+    "neg_underskott_andel": -0.0
+   },
+   "60/40": {
+    "cagr": 0.09309108548671596,
+    "neg_maxdd": -0.2886553119328932,
+    "dd_svans": -0.19506201541323182,
+    "neg_underskott_andel": -0.39999999999999997
+   }
+  },
+  "transitivitet": {
+   "troskel_illustrativ": 0.95,
+   "brott": []
+  },
+  "config_sha256": "6f3d0cefbe76c1cc1cb81ec1f0b3dd93f739aa9be0120d1cc362b11a63c249fa",
+  "parad": false
+ },
+ "kanslighet_block_3": [
+  [
+   0.0,
+   0.496,
+   0.208
+  ],
+  [
+   0.032,
+   0.0,
+   0.0
+  ],
+  [
+   0.088,
+   0.058,
+   0.0
+  ]
+ ],
+ "kanslighet_block_6": [
+  [
+   0.0,
+   0.511,
+   0.327
+  ],
+  [
+   0.0195,
+   0.0,
+   0.0
+  ],
+  [
+   0.0745,
+   0.075,
+   0.0
+  ]
+ ],
+ "kanslighet_block_24": [
+  [
+   0.0,
+   0.548,
+   0.5415
+  ],
+  [
+   0.0015,
+   0.0,
+   0.0005
+  ],
+  [
+   0.0535,
+   0.07,
+   0.0
+  ]
+ ]
+}
