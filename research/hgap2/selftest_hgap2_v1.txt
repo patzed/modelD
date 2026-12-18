@@ -1,0 +1,8 @@
+OK  put-call-paritet r=q=0
+OK  förfall ger inneboende värde
+OK  skevhet noll vid och under K
+OK  fas 0 rullar jan/apr/jul/okt, första handelsdag
+OK  ingen försäljning när IV < tröskel (SÄLJ = HÅLL)
+OK  försäljning dag med IV >= 80 till BS-mitt (spread 0)
+OK  INGEN = prisindex
+OK  premie köps till mitt x 1,1

@@ -1,0 +1,414 @@
+{
+ "indata": {
+  "GSPC_yahoo_flaggad_sista_utvag": "595eacfc2a15a72e28418b7ab9521895e1119b9974923b100e7bbdcb1b6406e8",
+  "VXOCLS": "3ab3e522630a6b404fda6cd2d7ef33834139218bf00f5a290aa089361dd334e8",
+  "VIXCLS": "91968464a3d700f7c0fead00d63094c5bcac96d6a235dc933b07363c2dfbb8df"
+ },
+ "konvention": "IV = VXO t.o.m. 1989, VIX fr.o.m. 1990, stängning; BS r=q=0; sigma = IV/100 + lutning*max(ln(S/K),0)",
+ "primar": {
+  "fas0": {
+   "HALL": {
+    "n_fonster": 159,
+    "premie_bp_per_ar": 156.97,
+    "utbetalning_bp_summa": 0.0,
+    "premie_bp_summa": 6239.7,
+    "utb_per_premie": 0.0,
+    "episoder": []
+   },
+   "SALJ": {
+    "n_fonster": 159,
+    "premie_bp_per_ar": 156.97,
+    "utbetalning_bp_summa": 2841.9,
+    "premie_bp_summa": 6239.7,
+    "utb_per_premie": 0.455,
+    "episoder": [
+     {
+      "start": "1987-10-01",
+      "utb_bp": 1725.9,
+      "salt": [
+       "1987-10-19",
+       0.981,
+       150.19,
+       1.502
+      ],
+      "utb_om_hall_till_forfall_bp": 0.0
+     },
+     {
+      "start": "2008-10-01",
+      "utb_bp": 769.4,
+      "salt": [
+       "2008-10-27",
+       1.045,
+       80.06,
+       0.827
+      ],
+      "utb_om_hall_till_forfall_bp": 0.0
+     },
+     {
+      "start": "2020-01-02",
+      "utb_bp": 346.7,
+      "salt": [
+       "2020-03-16",
+       1.046,
+       82.69,
+       0.854
+      ],
+      "utb_om_hall_till_forfall_bp": 0.0
+     }
+    ]
+   }
+  },
+  "fas1": {
+   "HALL": {
+    "n_fonster": 159,
+    "premie_bp_per_ar": 160.26,
+    "utbetalning_bp_summa": 0.0,
+    "premie_bp_summa": 6370.2,
+    "utb_per_premie": 0.0,
+    "episoder": []
+   },
+   "SALJ": {
+    "n_fonster": 159,
+    "premie_bp_per_ar": 160.26,
+    "utbetalning_bp_summa": 2472.2,
+    "premie_bp_summa": 6370.2,
+    "utb_per_premie": 0.388,
+    "episoder": [
+     {
+      "start": "1987-08-03",
+      "utb_bp": 721.4,
+      "salt": [
+       "1987-10-19",
+       1.011,
+       150.19,
+       1.509
+      ],
+      "utb_om_hall_till_forfall_bp": 0.0
+     },
+     {
+      "start": "2008-08-01",
+      "utb_bp": 412.8,
+      "salt": [
+       "2008-10-27",
+       0.962,
+       80.06,
+       0.801
+      ],
+      "utb_om_hall_till_forfall_bp": 0.0
+     },
+     {
+      "start": "2008-11-03",
+      "utb_bp": 689.3,
+      "salt": [
+       "2008-11-20",
+       1.112,
+       80.86,
+       0.873
+      ],
+      "utb_om_hall_till_forfall_bp": 0.0
+     },
+     {
+      "start": "2020-02-03",
+      "utb_bp": 648.7,
+      "salt": [
+       "2020-03-16",
+       1.049,
+       82.69,
+       0.856
+      ],
+      "utb_om_hall_till_forfall_bp": 0.0
+     }
+    ]
+   }
+  },
+  "fas2": {
+   "HALL": {
+    "n_fonster": 159,
+    "premie_bp_per_ar": 164.25,
+    "utbetalning_bp_summa": 611.3,
+    "premie_bp_summa": 6529.0,
+    "utb_per_premie": 0.094,
+    "episoder": [
+     {
+      "start": "2008-09-02",
+      "utb_bp": 611.3,
+      "salt": null,
+      "utb_om_hall_till_forfall_bp": 611.3
+     }
+    ]
+   },
+   "SALJ": {
+    "n_fonster": 159,
+    "premie_bp_per_ar": 164.25,
+    "utbetalning_bp_summa": 2854.0,
+    "premie_bp_summa": 6529.0,
+    "utb_per_premie": 0.437,
+    "episoder": [
+     {
+      "start": "1987-09-01",
+      "utb_bp": 1305.2,
+      "salt": [
+       "1987-10-19",
+       0.993,
+       150.19,
+       1.502
+      ],
+      "utb_om_hall_till_forfall_bp": 0.0
+     },
+     {
+      "start": "2008-09-02",
+      "utb_bp": 776.8,
+      "salt": [
+       "2008-10-27",
+       0.949,
+       80.06,
+       0.801
+      ],
+      "utb_om_hall_till_forfall_bp": 611.3
+     },
+     {
+      "start": "2020-03-02",
+      "utb_bp": 772.0,
+      "salt": [
+       "2020-03-16",
+       1.103,
+       82.69,
+       0.886
+      ],
+      "utb_om_hall_till_forfall_bp": 0.0
+     }
+    ]
+   }
+  }
+ },
+ "scenarier_fas0": {
+  "lutning0.4_spread0.0": {
+   "HALL_utb_per_premie": 0.0,
+   "SALJ_utb_per_premie": 1.247,
+   "HALL_utb": 0.0,
+   "SALJ_utb": 3141.9,
+   "premie_bp_per_ar": 63.38
+  },
+  "lutning0.4_spread0.1": {
+   "HALL_utb_per_premie": 0.0,
+   "SALJ_utb_per_premie": 1.02,
+   "HALL_utb": 0.0,
+   "SALJ_utb": 2827.7,
+   "premie_bp_per_ar": 69.72
+  },
+  "lutning0.4_spread0.25": {
+   "HALL_utb_per_premie": 0.0,
+   "SALJ_utb_per_premie": 0.748,
+   "HALL_utb": 0.0,
+   "SALJ_utb": 2356.4,
+   "premie_bp_per_ar": 79.23
+  },
+  "lutning0.6_spread0.0": {
+   "HALL_utb_per_premie": 0.0,
+   "SALJ_utb_per_premie": 0.557,
+   "HALL_utb": 0.0,
+   "SALJ_utb": 3157.7,
+   "premie_bp_per_ar": 142.7
+  },
+  "lutning0.6_spread0.1": {
+   "HALL_utb_per_premie": 0.0,
+   "SALJ_utb_per_premie": 0.455,
+   "HALL_utb": 0.0,
+   "SALJ_utb": 2841.9,
+   "premie_bp_per_ar": 156.97
+  },
+  "lutning0.6_spread0.25": {
+   "HALL_utb_per_premie": 0.0,
+   "SALJ_utb_per_premie": 0.334,
+   "HALL_utb": 0.0,
+   "SALJ_utb": 2368.3,
+   "premie_bp_per_ar": 178.38
+  },
+  "lutning0.8_spread0.0": {
+   "HALL_utb_per_premie": 0.0,
+   "SALJ_utb_per_premie": 0.294,
+   "HALL_utb": 0.0,
+   "SALJ_utb": 3173.6,
+   "premie_bp_per_ar": 272.01
+  },
+  "lutning0.8_spread0.1": {
+   "HALL_utb_per_premie": 0.0,
+   "SALJ_utb_per_premie": 0.24,
+   "HALL_utb": 0.0,
+   "SALJ_utb": 2856.2,
+   "premie_bp_per_ar": 299.21
+  },
+  "lutning0.8_spread0.25": {
+   "HALL_utb_per_premie": 0.0,
+   "SALJ_utb_per_premie": 0.176,
+   "HALL_utb": 0.0,
+   "SALJ_utb": 2380.2,
+   "premie_bp_per_ar": 340.01
+  }
+ },
+ "trosklar_fas0": {
+  "50": {
+   "utb_per_premie": 0.456,
+   "utb_bp_summa": 2844.0
+  },
+  "60": {
+   "utb_per_premie": 0.411,
+   "utb_bp_summa": 2565.8
+  },
+  "70": {
+   "utb_per_premie": 0.408,
+   "utb_bp_summa": 2545.9
+  },
+  "80": {
+   "utb_per_premie": 0.455,
+   "utb_bp_summa": 2841.9
+  },
+  "90": {
+   "utb_per_premie": 0.277,
+   "utb_bp_summa": 1725.9
+  },
+  "100": {
+   "utb_per_premie": 0.277,
+   "utb_bp_summa": 1725.9
+  }
+ },
+ "portfolj": {
+  "fas0": {
+   "INGEN": {
+    "arsavk": 0.0911,
+    "maxdd": -0.568,
+    "slutvarde": 32.021,
+    "period": [
+     "1986-01-02",
+     "2025-10-01"
+    ],
+    "kris_min_mot_start": {
+     "1987-10": -0.304,
+     "2008-09..2009-03": -0.473,
+     "2020-02-15..04-15": -0.338
+    }
+   },
+   "HALL": {
+    "arsavk": 0.0741,
+    "maxdd": -0.608,
+    "slutvarde": 17.108,
+    "period": [
+     "1986-01-02",
+     "2025-10-01"
+    ],
+    "kris_min_mot_start": {
+     "1987-10": -0.262,
+     "2008-09..2009-03": -0.471,
+     "2020-02-15..04-15": -0.304
+    }
+   },
+   "SALJ": {
+    "arsavk": 0.0832,
+    "maxdd": -0.57,
+    "slutvarde": 23.989,
+    "period": [
+     "1986-01-02",
+     "2025-10-01"
+    ],
+    "kris_min_mot_start": {
+     "1987-10": -0.132,
+     "2008-09..2009-03": -0.419,
+     "2020-02-15..04-15": -0.305
+    }
+   }
+  },
+  "fas1": {
+   "INGEN": {
+    "arsavk": 0.0911,
+    "maxdd": -0.568,
+    "slutvarde": 32.025,
+    "period": [
+     "1986-02-03",
+     "2025-11-03"
+    ],
+    "kris_min_mot_start": {
+     "1987-10": -0.304,
+     "2008-09..2009-03": -0.473,
+     "2020-02-15..04-15": -0.338
+    }
+   },
+   "HALL": {
+    "arsavk": 0.0737,
+    "maxdd": -0.619,
+    "slutvarde": 16.888,
+    "period": [
+     "1986-02-03",
+     "2025-11-03"
+    ],
+    "kris_min_mot_start": {
+     "1987-10": -0.312,
+     "2008-09..2009-03": -0.484,
+     "2020-02-15..04-15": -0.278
+    }
+   },
+   "SALJ": {
+    "arsavk": 0.0816,
+    "maxdd": -0.565,
+    "slutvarde": 22.582,
+    "period": [
+     "1986-02-03",
+     "2025-11-03"
+    ],
+    "kris_min_mot_start": {
+     "1987-10": -0.251,
+     "2008-09..2009-03": -0.411,
+     "2020-02-15..04-15": -0.276
+    }
+   }
+  },
+  "fas2": {
+   "INGEN": {
+    "arsavk": 0.0895,
+    "maxdd": -0.568,
+    "slutvarde": 30.222,
+    "period": [
+     "1986-03-03",
+     "2025-12-01"
+    ],
+    "kris_min_mot_start": {
+     "1987-10": -0.304,
+     "2008-09..2009-03": -0.473,
+     "2020-02-15..04-15": -0.338
+    }
+   },
+   "HALL": {
+    "arsavk": 0.0742,
+    "maxdd": -0.595,
+    "slutvarde": 17.182,
+    "period": [
+     "1986-03-03",
+     "2025-12-01"
+    ],
+    "kris_min_mot_start": {
+     "1987-10": -0.304,
+     "2008-09..2009-03": -0.455,
+     "2020-02-15..04-15": -0.284
+    }
+   },
+   "SALJ": {
+    "arsavk": 0.0814,
+    "maxdd": -0.586,
+    "slutvarde": 22.447,
+    "period": [
+     "1986-03-03",
+     "2025-12-01"
+    ],
+    "kris_min_mot_start": {
+     "1987-10": -0.177,
+     "2008-09..2009-03": -0.442,
+     "2020-02-15..04-15": -0.275
+    }
+   }
+  }
+ },
+ "dom_H_GAP_2": "stödd",
+ "dom_underlag": {
+  "alla_tre_faser": true,
+  "scenarier_salj_battre": "9/9"
+ }
+}
