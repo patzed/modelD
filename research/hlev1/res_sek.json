@@ -1,0 +1,202 @@
+{
+ "period_last": [
+  "1990-01-01",
+  "2025-12-31"
+ ],
+ "effektiv_start": "1990-01-02",
+ "indata": {
+  "GSPC_yahoo_flaggad_sista_utvag": "595eacfc2a15a72e28418b7ab9521895e1119b9974923b100e7bbdcb1b6406e8",
+  "shiller_csv": "fbc16004c823bea62372940ca733ead0a84a1f24d8a55862ef059f63551ecf1d"
+ },
+ "konvention": "Shiller Dividend = årstakt, Long Interest Rate % p.a., båda 1 mån fördröjning; daglig återbalansering kostar TC; tvångsavveckling vid hävstång > 2,0",
+ "rader": {
+  "kop_och_hall_100": {
+   "arsavk": 0.1076,
+   "maxdd": -0.553,
+   "avk_per_dd": 0.194,
+   "sharpe0": 0.657,
+   "varsta_dag": -0.1198,
+   "varsta_dag_datum": "2020-03-16",
+   "snittexponering": 1.0,
+   "andel_dagar_over_100": 0.0,
+   "omsattning_per_ar": 0.0,
+   "tvangsavvecklingar": [],
+   "kassa_2pct": 0.1076
+  },
+  "konstant_150": {
+   "arsavk": 0.1227,
+   "maxdd": -0.752,
+   "avk_per_dd": 0.163,
+   "sharpe0": 0.563,
+   "varsta_dag": -0.1798,
+   "varsta_dag_datum": "2020-03-16",
+   "snittexponering": 1.5,
+   "andel_dagar_over_100": 1.0,
+   "omsattning_per_ar": 0.0,
+   "tvangsavvecklingar": [],
+   "kassa_2pct": 0.1227
+  },
+  "trend_100_25": {
+   "arsavk": 0.0955,
+   "maxdd": -0.238,
+   "avk_per_dd": 0.402,
+   "sharpe0": 0.786,
+   "varsta_dag": -0.0686,
+   "varsta_dag_datum": "1997-10-27",
+   "snittexponering": 0.822,
+   "andel_dagar_over_100": 0.0,
+   "omsattning_per_ar": 1.04,
+   "tvangsavvecklingar": [],
+   "kassa_2pct": 0.0994,
+   "konstant_samma_snitt_BESKRIVANDE": {
+    "arsavk": 0.0899,
+    "maxdd": -0.477,
+    "avk_per_dd": 0.189,
+    "sharpe0": 0.655,
+    "varsta_dag": -0.0985,
+    "varsta_dag_datum": "2020-03-16",
+    "snittexponering": 0.822,
+    "andel_dagar_over_100": 0.0,
+    "omsattning_per_ar": 0.0
+   }
+  },
+  "trend_150_25": {
+   "arsavk": 0.1157,
+   "maxdd": -0.353,
+   "avk_per_dd": 0.328,
+   "sharpe0": 0.683,
+   "varsta_dag": -0.1031,
+   "varsta_dag_datum": "1997-10-27",
+   "snittexponering": 1.203,
+   "andel_dagar_over_100": 0.763,
+   "omsattning_per_ar": 1.74,
+   "tvangsavvecklingar": [],
+   "kassa_2pct": 0.1197,
+   "konstant_samma_snitt_BESKRIVANDE": {
+    "arsavk": 0.115,
+    "maxdd": -0.635,
+    "avk_per_dd": 0.181,
+    "sharpe0": 0.61,
+    "varsta_dag": -0.1442,
+    "varsta_dag_datum": "2020-03-16",
+    "snittexponering": 1.203,
+    "andel_dagar_over_100": 1.0,
+    "omsattning_per_ar": 0.0
+   }
+  },
+  "voltarget_15": {
+   "arsavk": 0.1039,
+   "maxdd": -0.413,
+   "avk_per_dd": 0.251,
+   "sharpe0": 0.689,
+   "varsta_dag": -0.1103,
+   "varsta_dag_datum": "2020-03-16",
+   "snittexponering": 1.081,
+   "andel_dagar_over_100": 0.6,
+   "omsattning_per_ar": 1.24,
+   "tvangsavvecklingar": [],
+   "kassa_2pct": 0.1065,
+   "konstant_samma_snitt_BESKRIVANDE": {
+    "arsavk": 0.1107,
+    "maxdd": -0.588,
+    "avk_per_dd": 0.188,
+    "sharpe0": 0.636,
+    "varsta_dag": -0.1295,
+    "varsta_dag_datum": "2020-03-16",
+    "snittexponering": 1.081,
+    "andel_dagar_over_100": 1.0,
+    "omsattning_per_ar": 0.0
+   }
+  },
+  "trend_x_voltarget": {
+   "arsavk": 0.0922,
+   "maxdd": -0.248,
+   "avk_per_dd": 0.371,
+   "sharpe0": 0.7,
+   "varsta_dag": -0.0699,
+   "varsta_dag_datum": "1998-08-31",
+   "snittexponering": 0.962,
+   "andel_dagar_over_100": 0.556,
+   "omsattning_per_ar": 1.85,
+   "tvangsavvecklingar": [],
+   "kassa_2pct": 0.0971,
+   "konstant_samma_snitt_BESKRIVANDE": {
+    "arsavk": 0.1039,
+    "maxdd": -0.538,
+    "avk_per_dd": 0.193,
+    "sharpe0": 0.656,
+    "varsta_dag": -0.1153,
+    "varsta_dag_datum": "2020-03-16",
+    "snittexponering": 0.962,
+    "andel_dagar_over_100": 0.0,
+    "omsattning_per_ar": 0.0
+   }
+  }
+ },
+ "jamforelser": {
+  "trend_100_25_vs_konstant_samma_snitt_sharpe": [
+   0.12,
+   -0.08,
+   0.37
+  ],
+  "trend_100_25_vs_kop_och_hall_sharpe": [
+   0.125,
+   -0.077,
+   0.379
+  ],
+  "trend_150_25_vs_konstant_samma_snitt_sharpe": [
+   0.059,
+   -0.166,
+   0.35
+  ],
+  "trend_150_25_vs_kop_och_hall_sharpe": [
+   -0.006,
+   -0.23,
+   0.283
+  ],
+  "voltarget_15_vs_konstant_samma_snitt_sharpe": [
+   0.046,
+   -0.129,
+   0.225
+  ],
+  "voltarget_15_vs_kop_och_hall_sharpe": [
+   0.017,
+   -0.159,
+   0.196
+  ],
+  "trend_x_voltarget_vs_konstant_samma_snitt_sharpe": [
+   0.021,
+   -0.222,
+   0.299
+  ],
+  "trend_x_voltarget_vs_kop_och_hall_sharpe": [
+   0.022,
+   -0.221,
+   0.3
+  ]
+ },
+ "dom": {
+  "trend_100_25_vs_konstant_samma_snitt_sharpe": "ej avgjord",
+  "trend_150_25_vs_konstant_samma_snitt_sharpe": "ej avgjord",
+  "voltarget_15_vs_konstant_samma_snitt_sharpe": "ej avgjord",
+  "trend_x_voltarget_vs_konstant_samma_snitt_sharpe": "ej avgjord"
+ },
+ "kriser": {
+  "2008-09": {
+   "kop_och_hall_100": -0.367,
+   "konstant_150": -0.536,
+   "trend_100_25": -0.094,
+   "trend_150_25": -0.094,
+   "voltarget_15": -0.15,
+   "trend_x_voltarget": -0.094
+  },
+  "2020-02": {
+   "kop_och_hall_100": -0.174,
+   "konstant_150": -0.276,
+   "trend_100_25": -0.132,
+   "trend_150_25": -0.19,
+   "voltarget_15": -0.261,
+   "trend_x_voltarget": -0.19
+  }
+ }
+}

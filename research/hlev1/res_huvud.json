@@ -1,0 +1,202 @@
+{
+ "period_last": [
+  "1928-01-01",
+  "1989-12-31"
+ ],
+ "effektiv_start": "1928-10-01",
+ "indata": {
+  "GSPC_yahoo_flaggad_sista_utvag": "595eacfc2a15a72e28418b7ab9521895e1119b9974923b100e7bbdcb1b6406e8",
+  "shiller_csv": "fbc16004c823bea62372940ca733ead0a84a1f24d8a55862ef059f63551ecf1d"
+ },
+ "konvention": "Shiller Dividend = årstakt, Long Interest Rate % p.a., båda 1 mån fördröjning; daglig återbalansering kostar TC; tvångsavveckling vid hävstång > 2,0",
+ "rader": {
+  "kop_och_hall_100": {
+   "arsavk": 0.0961,
+   "maxdd": -0.838,
+   "avk_per_dd": 0.115,
+   "sharpe0": 0.568,
+   "varsta_dag": -0.2046,
+   "varsta_dag_datum": "1987-10-19",
+   "snittexponering": 1.0,
+   "andel_dagar_over_100": 0.0,
+   "omsattning_per_ar": 0.0,
+   "tvangsavvecklingar": [],
+   "kassa_2pct": 0.0961
+  },
+  "konstant_150": {
+   "arsavk": 0.098,
+   "maxdd": -0.948,
+   "avk_per_dd": 0.103,
+   "sharpe0": 0.467,
+   "varsta_dag": -0.3073,
+   "varsta_dag_datum": "1987-10-19",
+   "snittexponering": 1.5,
+   "andel_dagar_over_100": 1.0,
+   "omsattning_per_ar": 0.0,
+   "tvangsavvecklingar": [],
+   "kassa_2pct": 0.098
+  },
+  "trend_100_25": {
+   "arsavk": 0.0895,
+   "maxdd": -0.584,
+   "avk_per_dd": 0.153,
+   "sharpe0": 0.691,
+   "varsta_dag": -0.2046,
+   "varsta_dag_datum": "1987-10-19",
+   "snittexponering": 0.721,
+   "andel_dagar_over_100": 0.0,
+   "omsattning_per_ar": 1.16,
+   "tvangsavvecklingar": [],
+   "kassa_2pct": 0.0956,
+   "konstant_samma_snitt_BESKRIVANDE": {
+    "arsavk": 0.0721,
+    "maxdd": -0.719,
+    "avk_per_dd": 0.1,
+    "sharpe0": 0.565,
+    "varsta_dag": -0.1475,
+    "varsta_dag_datum": "1987-10-19",
+    "snittexponering": 0.721,
+    "andel_dagar_over_100": 0.0,
+    "omsattning_per_ar": 0.0
+   }
+  },
+  "trend_150_25": {
+   "arsavk": 0.1066,
+   "maxdd": -0.733,
+   "avk_per_dd": 0.146,
+   "sharpe0": 0.602,
+   "varsta_dag": -0.3073,
+   "varsta_dag_datum": "1987-10-19",
+   "snittexponering": 1.035,
+   "andel_dagar_over_100": 0.628,
+   "omsattning_per_ar": 1.93,
+   "tvangsavvecklingar": [],
+   "kassa_2pct": 0.1128,
+   "konstant_samma_snitt_BESKRIVANDE": {
+    "arsavk": 0.0966,
+    "maxdd": -0.85,
+    "avk_per_dd": 0.114,
+    "sharpe0": 0.558,
+    "varsta_dag": -0.2117,
+    "varsta_dag_datum": "1987-10-19",
+    "snittexponering": 1.035,
+    "andel_dagar_over_100": 1.0,
+    "omsattning_per_ar": 0.0
+   }
+  },
+  "voltarget_15": {
+   "arsavk": 0.094,
+   "maxdd": -0.575,
+   "avk_per_dd": 0.164,
+   "sharpe0": 0.639,
+   "varsta_dag": -0.2145,
+   "varsta_dag_datum": "1987-10-19",
+   "snittexponering": 1.105,
+   "andel_dagar_over_100": 0.652,
+   "omsattning_per_ar": 1.04,
+   "tvangsavvecklingar": [],
+   "kassa_2pct": 0.0967,
+   "konstant_samma_snitt_BESKRIVANDE": {
+    "arsavk": 0.0974,
+    "maxdd": -0.871,
+    "avk_per_dd": 0.112,
+    "sharpe0": 0.54,
+    "varsta_dag": -0.2262,
+    "varsta_dag_datum": "1987-10-19",
+    "snittexponering": 1.105,
+    "andel_dagar_over_100": 1.0,
+    "omsattning_per_ar": 0.0
+   }
+  },
+  "trend_x_voltarget": {
+   "arsavk": 0.0919,
+   "maxdd": -0.437,
+   "avk_per_dd": 0.211,
+   "sharpe0": 0.75,
+   "varsta_dag": -0.2145,
+   "varsta_dag_datum": "1987-10-19",
+   "snittexponering": 0.843,
+   "andel_dagar_over_100": 0.472,
+   "omsattning_per_ar": 1.89,
+   "tvangsavvecklingar": [],
+   "kassa_2pct": 0.0991,
+   "konstant_samma_snitt_BESKRIVANDE": {
+    "arsavk": 0.0828,
+    "maxdd": -0.778,
+    "avk_per_dd": 0.106,
+    "sharpe0": 0.567,
+    "varsta_dag": -0.1724,
+    "varsta_dag_datum": "1987-10-19",
+    "snittexponering": 0.843,
+    "andel_dagar_over_100": 0.0,
+    "omsattning_per_ar": 0.0
+   }
+  }
+ },
+ "jamforelser": {
+  "trend_100_25_vs_konstant_samma_snitt_sharpe": [
+   0.169,
+   -0.02,
+   0.342
+  ],
+  "trend_100_25_vs_kop_och_hall_sharpe": [
+   0.165,
+   -0.021,
+   0.336
+  ],
+  "trend_150_25_vs_konstant_samma_snitt_sharpe": [
+   0.081,
+   -0.13,
+   0.28
+  ],
+  "trend_150_25_vs_kop_och_hall_sharpe": [
+   0.072,
+   -0.141,
+   0.27
+  ],
+  "voltarget_15_vs_konstant_samma_snitt_sharpe": [
+   0.078,
+   -0.084,
+   0.232
+  ],
+  "voltarget_15_vs_kop_och_hall_sharpe": [
+   0.051,
+   -0.114,
+   0.206
+  ],
+  "trend_x_voltarget_vs_konstant_samma_snitt_sharpe": [
+   0.162,
+   -0.045,
+   0.338
+  ],
+  "trend_x_voltarget_vs_kop_och_hall_sharpe": [
+   0.16,
+   -0.046,
+   0.335
+  ]
+ },
+ "dom": {
+  "trend_100_25_vs_konstant_samma_snitt_sharpe": "ej avgjord",
+  "trend_150_25_vs_konstant_samma_snitt_sharpe": "ej avgjord",
+  "voltarget_15_vs_konstant_samma_snitt_sharpe": "ej avgjord",
+  "trend_x_voltarget_vs_konstant_samma_snitt_sharpe": "ej avgjord"
+ },
+ "kriser": {
+  "1987-10": {
+   "kop_och_hall_100": -0.216,
+   "konstant_150": -0.332,
+   "trend_100_25": -0.216,
+   "trend_150_25": -0.332,
+   "voltarget_15": -0.227,
+   "trend_x_voltarget": -0.227
+  },
+  "1929-10": {
+   "kop_och_hall_100": -0.303,
+   "konstant_150": -0.443,
+   "trend_100_25": -0.223,
+   "trend_150_25": -0.322,
+   "voltarget_15": -0.186,
+   "trend_x_voltarget": -0.183
+  }
+ }
+}
