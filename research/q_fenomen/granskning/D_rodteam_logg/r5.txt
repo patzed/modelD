@@ -1,0 +1,4 @@
+F aktiv andel dagar 1985-2026: 0.029; D aktiv: 0.048; D och F samtidigt: 0 dagar
+GPRD p99: 154 dagar, varav F aktiv 0 (0.0%): []
+GPRD_ACT p99: 154 dagar, varav F aktiv 0 (0.0%): []
+GPRD_THREAT p99: 154 dagar, varav F aktiv 4 (2.6%): ['2018-04-18', '2018-05-09', '2018-05-10', '2019-05-14']
