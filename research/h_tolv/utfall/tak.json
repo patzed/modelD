@@ -1,0 +1,99 @@
+{
+ "per_tillstand": {
+  "G": {
+   "sista_matt": true,
+   "sista_lag": -0.498,
+   "sista_hog": 0.294,
+   "sista_basta": 2,
+   "sista_samsta": 8,
+   "dagar_matt": 20812,
+   "dagar_utslag": 15700,
+   "dagar_kan_vara_etta": 1316,
+   "storsta_tak": 0.531
+  },
+  "G-FIN": {
+   "sista_matt": true,
+   "sista_lag": -0.0,
+   "sista_hog": -0.0,
+   "sista_basta": 0,
+   "sista_samsta": 0,
+   "dagar_matt": 20812,
+   "dagar_utslag": 6818,
+   "dagar_kan_vara_etta": 1971,
+   "storsta_tak": 1.854
+  },
+  "P": {
+   "sista_matt": true,
+   "sista_lag": -0.0,
+   "sista_hog": 0.0,
+   "sista_basta": 0,
+   "sista_samsta": 0,
+   "dagar_matt": 20812,
+   "dagar_utslag": 12,
+   "dagar_kan_vara_etta": 0,
+   "storsta_tak": 0.032
+  },
+  "P+2": {
+   "sista_matt": true,
+   "sista_lag": -0.864,
+   "sista_hog": 0.0,
+   "sista_basta": 1,
+   "sista_samsta": 8,
+   "dagar_matt": 20812,
+   "dagar_utslag": 2398,
+   "dagar_kan_vara_etta": 397,
+   "storsta_tak": 0.864
+  },
+  "P+5": {
+   "sista_matt": true,
+   "sista_lag": -0.0,
+   "sista_hog": 0.0,
+   "sista_basta": 0,
+   "sista_samsta": 0,
+   "dagar_matt": 14333,
+   "dagar_utslag": 7411,
+   "dagar_kan_vara_etta": 1931,
+   "storsta_tak": 0.573
+  },
+  "P+8": {
+   "sista_matt": true,
+   "sista_lag": -0.0,
+   "sista_hog": 0.0,
+   "sista_basta": 0,
+   "sista_samsta": 0,
+   "dagar_matt": 20812,
+   "dagar_utslag": 2253,
+   "dagar_kan_vara_etta": 196,
+   "storsta_tak": 0.77
+  },
+  "M": {
+   "sista_matt": true,
+   "sista_lag": -0.0,
+   "sista_hog": -0.0,
+   "sista_basta": 0,
+   "sista_samsta": 0,
+   "dagar_matt": 20751,
+   "dagar_utslag": 3339,
+   "dagar_kan_vara_etta": 696,
+   "storsta_tak": 2.519
+  },
+  "P+3": {
+   "sista_matt": true,
+   "sista_lag": 0.0,
+   "sista_hog": 0.0,
+   "sista_basta": 0,
+   "sista_samsta": 0,
+   "dagar_matt": 20812,
+   "dagar_utslag": 10961,
+   "dagar_kan_vara_etta": 5345,
+   "storsta_tak": 2.32
+  }
+ },
+ "samlat": {
+  "dagar": 20812,
+  "dagar_nagon_kan_vara_etta": 9633,
+  "andel": 0.4629,
+  "sista_dagens_ledare": 0.751,
+  "sista_dagen_kan_andras": true
+ }
+}

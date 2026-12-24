@@ -1,0 +1,15 @@
+{
+ "kontroller": {
+  "499 488 rader, 24 ID varje dag, inga dubbletter": true,
+  "hela 2020 finns med, 366 dagar": true,
+  "pandemin ligger först varje dag 21 januari-10 december 2020": true,
+  "inget värde används innan det var känt": true,
+  "UNKNOWN har aldrig någon effektsiffra eller rang": true,
+  "nolläge och UNKNOWN är skilda": true,
+  "aldrig båda polerna på samma axel samma dag": true,
+  "inget tillstånd kallas noll när ett annat mått på det slår ut": true,
+  "nettoeffekten är aldrig större än bruttot": true,
+  "ändrade framtida data ändrar ingen dag före (sex provdatum)": true
+ },
+ "rader": 499488
+}

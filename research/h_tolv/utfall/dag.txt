@@ -1,0 +1,13 @@
+OK  499 488 rader, 24 ID varje dag, inga dubbletter
+OK  hela 2020 finns med, 366 dagar
+OK  pandemin ligger först varje dag 21 januari-10 december 2020
+OK  inget värde används innan det var känt
+OK  UNKNOWN har aldrig någon effektsiffra eller rang
+OK  nolläge och UNKNOWN är skilda
+OK  aldrig båda polerna på samma axel samma dag
+OK  inget tillstånd kallas noll när ett annat mått på det slår ut
+OK  nettoeffekten är aldrig större än bruttot
+OK  ändrade framtida data ändrar ingen dag före (sex provdatum)
+dagar per ledande tillstånd: {'NORMAL': 8526, 'K': 2871, 'C': 2669, 'B': 2294, 'P+1': 1295, 'E': 924, 'L': 909, 'I': 552, 'A': 443, 'D': 98, 'F': 92, 'H': 78, 'P+6': 61}
+status: {'UNKNOWN': 181524, 'INACTIVE_BASELINE': 171606, 'RATED': 126831, 'CONDITIONAL_ZERO': 19527}
+sista dagen: {'date': '2026-12-24', 'dominant': 'B', 'dominant_namn': 'Åtstramning och inflation', 'p_storst': 0.718, 'p_normal': 0.154, 'agarregel_A': 0, 'topp1': 'B', 'effekt1': -0.751, 'topp2': 'I', 'effekt2': -0.2589, 'topp3': 'H', 'effekt3': -0.215, 'topp4': 'P+7', 'effekt4': -0.2146, 'topp5': 'D', 'effekt5': -0.1899, 'specialist1': 'Ränta*', 'specialist2': 'Oljestopp*, Energi', 'n_bedomda': 17, 'n_unknown': 7, 'h_dominans_3': 'B'}

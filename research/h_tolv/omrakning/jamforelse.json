@@ -1,0 +1,965 @@
+{
+ "kod_sha256": "6f5febb77db28a5342d5fc2c29c188da06320e7bc4b1fdaebab433fc47eb28e2",
+ "indata_sha256": {
+  "in/nya_axlar.csv": "8e657fdd7cb8088a1bb1c34b46178b9e02913085c9677f3b917eef5bc24ed694",
+  "in/doser_nya.csv": "646fbd98249db8969cad0dca486784b9180f6314fe980c89a15008dd4a4befd4",
+  "in/doser.csv": "52dfa4b74daca4681526abfb0732cee9097287323776bb3617690005dccda574",
+  "bas/valjare_dag_id.csv.gz": "6d9b92dbb72934fa49c08856aac6ddd64db3198516c63555a43edee6e9262d01",
+  "prov/fenomen.csv": "0ee2721866356598e7c81e5fb6e244101ebf669c1269f47df3e57f1ac5e71aa2",
+  "prov/prov_H_P.csv": "5c010cee02a9ebc8a9a4a4555a6934bdcef3279cecc6fc7c74682a57a438d746",
+  "prov/prov_J.csv": "10e8c4840bce24d8a41442d70e1f62e7745ba49821dd4017dd126074d483c676",
+  "prov/prov_M_v2.csv": "3dc9445b6ed29f4859e5be7b60d483e0f714b1410fe2f75cac86652994b91dd0",
+  "prov/prov_P3.csv": "30bb3e112ad0bbd79a68a480b2f751ec9825276012f8a66413e6603d61bc2aa3",
+  "prov/prov_P7.csv": "944467f8840eb8bc13f971c972bc9e03676a6847767291c5d4b80b913ce1b7f5"
+ },
+ "egen_dagserie_sha256": "f7a1770a5715cace33c018c3dfd96d4059e48f6b3a4042e6cff1f82f527cfb56",
+ "domar_som_anvandes": {
+  "kalla": "egna",
+  "domar": {
+   "J": "SVAG",
+   "H": "SVAG",
+   "VARD": "EJ PROVBAR",
+   "P3": "EJ STODD",
+   "P7": "SVAG",
+   "P7N": "SVAG",
+   "M": "EJ STODD"
+  }
+ },
+ "upplysningar": {
+  "axlar": {
+   "J": {
+    "ingen_rad_an": 0,
+    "for_gammal": 0,
+    "tom": 0,
+    "dos_over_noll": 19458,
+    "dos_noll": 1354,
+    "dom": "SVAG",
+    "godkand": true,
+    "dagar_med_avdrag": 13642,
+    "dagar_helt_avdragna": 13520,
+    "storsta_effekt": 0.0782
+   },
+   "H": {
+    "ingen_rad_an": 0,
+    "for_gammal": 13498,
+    "tom": 46,
+    "dos_over_noll": 1899,
+    "dos_noll": 5369,
+    "dom": "SVAG",
+    "godkand": true,
+    "dagar_med_avdrag": 1886,
+    "dagar_helt_avdragna": 1075,
+    "storsta_effekt": 2.2069
+   },
+   "VARD": {
+    "ingen_rad_an": 0,
+    "for_gammal": 0,
+    "tom": 0,
+    "dos_over_noll": 15700,
+    "dos_noll": 5112,
+    "dom": "EJ PROVBAR",
+    "godkand": false,
+    "dagar_med_avdrag": 425,
+    "dagar_helt_avdragna": 425,
+    "storsta_effekt": 0.1207
+   },
+   "P3": {
+    "ingen_rad_an": 0,
+    "for_gammal": 0,
+    "tom": 0,
+    "dos_over_noll": 10961,
+    "dos_noll": 9851,
+    "dom": "EJ STODD",
+    "godkand": false,
+    "dagar_med_avdrag": 0,
+    "dagar_helt_avdragna": 0,
+    "storsta_effekt": 0.9943
+   },
+   "P5": {
+    "ingen_rad_an": 0,
+    "for_gammal": 0,
+    "tom": 0,
+    "dos_over_noll": 7862,
+    "dos_noll": 12950,
+    "dom": null,
+    "godkand": false
+   },
+   "P7": {
+    "ingen_rad_an": 11,
+    "for_gammal": 13,
+    "tom": 13276,
+    "dos_over_noll": 2496,
+    "dos_noll": 5016,
+    "dom": "SVAG",
+    "godkand": true,
+    "dagar_med_avdrag": 0,
+    "dagar_helt_avdragna": 0,
+    "storsta_effekt": 0.4637
+   },
+   "P7N": {
+    "ingen_rad_an": 11,
+    "for_gammal": 13,
+    "tom": 13276,
+    "dos_over_noll": 5016,
+    "dos_noll": 2496,
+    "dom": "SVAG",
+    "godkand": true,
+    "dagar_med_avdrag": 0,
+    "dagar_helt_avdragna": 0,
+    "storsta_effekt": 0.2975
+   },
+   "M": {
+    "ingen_rad_an": 0,
+    "for_gammal": 61,
+    "tom": 0,
+    "dos_over_noll": 8627,
+    "dos_noll": 12124,
+    "dom": "EJ STODD",
+    "godkand": false,
+    "dagar_med_avdrag": 8555,
+    "dagar_helt_avdragna": 6114,
+    "storsta_effekt": 0.5479
+   },
+   "PSTOP": {
+    "ingen_rad_an": 0,
+    "for_gammal": 0,
+    "tom": 0,
+    "dos_over_noll": 12,
+    "dos_noll": 20800,
+    "dom": null,
+    "godkand": false
+   },
+   "P2": {
+    "ingen_rad_an": 0,
+    "for_gammal": 0,
+    "tom": 0,
+    "dos_over_noll": 4017,
+    "dos_noll": 16795,
+    "dom": null,
+    "godkand": false
+   },
+   "P2N": {
+    "ingen_rad_an": 0,
+    "for_gammal": 0,
+    "tom": 0,
+    "dos_over_noll": 2398,
+    "dos_noll": 18414,
+    "dom": null,
+    "godkand": false
+   },
+   "P8": {
+    "ingen_rad_an": 0,
+    "for_gammal": 0,
+    "tom": 0,
+    "dos_over_noll": 2253,
+    "dos_noll": 18559,
+    "dom": null,
+    "godkand": false
+   }
+  },
+  "varningar": [],
+  "dagar_per_status": {
+   "G": {
+    "INACTIVE_BASELINE": 5112,
+    "UNKNOWN": 15700
+   },
+   "H": {
+    "CONDITIONAL_ZERO": 1075,
+    "INACTIVE_BASELINE": 5369,
+    "RATED": 824,
+    "UNKNOWN": 13544
+   },
+   "J": {
+    "CONDITIONAL_ZERO": 13520,
+    "INACTIVE_BASELINE": 1354,
+    "RATED": 5938
+   },
+   "M": {
+    "UNKNOWN": 20812
+   },
+   "P": {
+    "INACTIVE_BASELINE": 20800,
+    "UNKNOWN": 12
+   },
+   "P+2": {
+    "UNKNOWN": 20812
+   },
+   "P+3": {
+    "UNKNOWN": 20812
+   },
+   "P+5": {
+    "UNKNOWN": 20812
+   },
+   "P+7": {
+    "RATED": 7512,
+    "UNKNOWN": 13300
+   },
+   "P+8": {
+    "UNKNOWN": 20812
+   }
+  },
+  "agarregeln": {
+   "dagar": 235,
+   "dagar_da_den_andrar_ordningen": 35,
+   "dagar_da_v1_4_visar_den_men_A_MAX_inte": 0,
+   "dagar_da_A_MAX_galler_men_v1_4_inte_har_A_forst": 0,
+   "dagar_utanfor_regeln_da_nytt_tillstand_passerar_A_som_var_etta": 0
+  },
+  "nya_RATED_som_visas_som_0": 875,
+  "dagar_med_exakt_lika_effekt": 101,
+  "dagar_da_tva_gamla_bytt_inbordes_ordning_mot_v1_4": 0,
+  "tillstand_med_flera_godkanda_axlar": {
+   "P+7": {
+    "dagar_flera_over_noll": 0,
+    "dagar_noll_pa_en_och_saknad_pa_en_annan": 0
+   }
+  },
+  "dubbla_fran": {},
+  "axlar_i_dosfilen_utan_rad_i_tabellen": []
+ },
+ "dagserie": {
+  "fil": "/tmp/claude-0/s/484125296427/scratchpad/tolv/utfall_h_tolv_1/dag/valjare_dag_id.csv.gz",
+  "sha256": "775a6474c95c5034ee59d2a3f02f5cb82af8eac354950e8aed5c2377c90c059f",
+  "rader_motorn": 499488,
+  "rader_egna": 499488,
+  "N_saknas": true,
+  "tillstand_per_dag": [
+   24
+  ],
+  "samma_dagar_som_v1_4": true,
+  "dubbletter": 0,
+  "rader_bara_hos_motorn": 0,
+  "rader_bara_hos_mig": 0,
+  "samma_radordning": true,
+  "jamforda_celler": 2996928,
+  "ovriga": {
+   "celler": 0,
+   "per_kolumn": {
+    "status": 0,
+    "effekt": 0,
+    "p10": 0,
+    "p90": 0,
+    "rang": 0,
+    "rang_storlek": 0
+   },
+   "per_tillstand": {},
+   "dagar": 0,
+   "forsta_tio_rader": []
+  },
+  "statusbyte_kring_noll": {
+   "celler": 0,
+   "per_kolumn": {
+    "status": 0,
+    "effekt": 0,
+    "p10": 0,
+    "p90": 0,
+    "rang": 0,
+    "rang_storlek": 0
+   },
+   "per_tillstand": {},
+   "dagar": 0,
+   "forsta_tio_rader": []
+  },
+  "vantade_avrundning": {
+   "celler": 434,
+   "per_kolumn": {
+    "status": 0,
+    "effekt": 168,
+    "p10": 174,
+    "p90": 72,
+    "rang": 10,
+    "rang_storlek": 10
+   },
+   "per_tillstand": {
+    "F": {
+     "rang": 1,
+     "rang_storlek": 1
+    },
+    "H": {
+     "effekt": 85,
+     "p10": 99,
+     "p90": 72
+    },
+    "J": {
+     "effekt": 83,
+     "p10": 75,
+     "rang": 5,
+     "rang_storlek": 5
+    },
+    "P+4": {
+     "rang": 4,
+     "rang_storlek": 4
+    }
+   },
+   "dagar": 230,
+   "forsta_tio_rader": [
+    {
+     "dag": "1984-05-01",
+     "tillstand": "J",
+     "axel": "J",
+     "dos": 0.112684,
+     "avviker": [
+      "rang",
+      "rang_storlek"
+     ],
+     "jag": {
+      "status": "RATED",
+      "effekt": -0.0046,
+      "p10": -0.0135,
+      "p90": -0.0006,
+      "rang": 7.0,
+      "rang_storlek": 7.0
+     },
+     "motorn": {
+      "status": "RATED",
+      "effekt": -0.0046,
+      "p10": -0.0135,
+      "p90": -0.0006,
+      "rang": 8.0,
+      "rang_storlek": 8.0
+     }
+    },
+    {
+     "dag": "1984-05-01",
+     "tillstand": "P+4",
+     "axel": "",
+     "dos": 0.0465,
+     "avviker": [
+      "rang",
+      "rang_storlek"
+     ],
+     "jag": {
+      "status": "RATED",
+      "effekt": 0.0046,
+      "p10": 0.0,
+      "p90": 0.0325,
+      "rang": 8.0,
+      "rang_storlek": 8.0
+     },
+     "motorn": {
+      "status": "RATED",
+      "effekt": 0.0046,
+      "p10": 0.0,
+      "p90": 0.0325,
+      "rang": 7.0,
+      "rang_storlek": 7.0
+     }
+    },
+    {
+     "dag": "1984-05-02",
+     "tillstand": "J",
+     "axel": "J",
+     "dos": 0.112684,
+     "avviker": [
+      "rang",
+      "rang_storlek"
+     ],
+     "jag": {
+      "status": "RATED",
+      "effekt": -0.0046,
+      "p10": -0.0135,
+      "p90": -0.0006,
+      "rang": 7.0,
+      "rang_storlek": 7.0
+     },
+     "motorn": {
+      "status": "RATED",
+      "effekt": -0.0046,
+      "p10": -0.0135,
+      "p90": -0.0006,
+      "rang": 8.0,
+      "rang_storlek": 8.0
+     }
+    },
+    {
+     "dag": "1984-05-02",
+     "tillstand": "P+4",
+     "axel": "",
+     "dos": 0.0465,
+     "avviker": [
+      "rang",
+      "rang_storlek"
+     ],
+     "jag": {
+      "status": "RATED",
+      "effekt": 0.0046,
+      "p10": 0.0,
+      "p90": 0.0325,
+      "rang": 8.0,
+      "rang_storlek": 8.0
+     },
+     "motorn": {
+      "status": "RATED",
+      "effekt": 0.0046,
+      "p10": 0.0,
+      "p90": 0.0325,
+      "rang": 7.0,
+      "rang_storlek": 7.0
+     }
+    },
+    {
+     "dag": "1984-05-03",
+     "tillstand": "J",
+     "axel": "J",
+     "dos": 0.112684,
+     "avviker": [
+      "rang",
+      "rang_storlek"
+     ],
+     "jag": {
+      "status": "RATED",
+      "effekt": -0.0046,
+      "p10": -0.0135,
+      "p90": -0.0006,
+      "rang": 7.0,
+      "rang_storlek": 7.0
+     },
+     "motorn": {
+      "status": "RATED",
+      "effekt": -0.0046,
+      "p10": -0.0135,
+      "p90": -0.0006,
+      "rang": 8.0,
+      "rang_storlek": 8.0
+     }
+    },
+    {
+     "dag": "1984-05-03",
+     "tillstand": "P+4",
+     "axel": "",
+     "dos": 0.0465,
+     "avviker": [
+      "rang",
+      "rang_storlek"
+     ],
+     "jag": {
+      "status": "RATED",
+      "effekt": 0.0046,
+      "p10": 0.0,
+      "p90": 0.0325,
+      "rang": 8.0,
+      "rang_storlek": 8.0
+     },
+     "motorn": {
+      "status": "RATED",
+      "effekt": 0.0046,
+      "p10": 0.0,
+      "p90": 0.0325,
+      "rang": 7.0,
+      "rang_storlek": 7.0
+     }
+    },
+    {
+     "dag": "1984-05-04",
+     "tillstand": "J",
+     "axel": "J",
+     "dos": 0.112684,
+     "avviker": [
+      "rang",
+      "rang_storlek"
+     ],
+     "jag": {
+      "status": "RATED",
+      "effekt": -0.0046,
+      "p10": -0.0135,
+      "p90": -0.0006,
+      "rang": 7.0,
+      "rang_storlek": 7.0
+     },
+     "motorn": {
+      "status": "RATED",
+      "effekt": -0.0046,
+      "p10": -0.0135,
+      "p90": -0.0006,
+      "rang": 8.0,
+      "rang_storlek": 8.0
+     }
+    },
+    {
+     "dag": "1984-05-04",
+     "tillstand": "P+4",
+     "axel": "",
+     "dos": 0.0465,
+     "avviker": [
+      "rang",
+      "rang_storlek"
+     ],
+     "jag": {
+      "status": "RATED",
+      "effekt": 0.0046,
+      "p10": 0.0,
+      "p90": 0.0325,
+      "rang": 8.0,
+      "rang_storlek": 8.0
+     },
+     "motorn": {
+      "status": "RATED",
+      "effekt": 0.0046,
+      "p10": 0.0,
+      "p90": 0.0325,
+      "rang": 7.0,
+      "rang_storlek": 7.0
+     }
+    },
+    {
+     "dag": "1984-09-13",
+     "tillstand": "J",
+     "axel": "J",
+     "dos": 0.113716,
+     "avviker": [
+      "effekt"
+     ],
+     "jag": {
+      "status": "RATED",
+      "effekt": -0.0039,
+      "p10": -0.0128,
+      "p90": 0.0,
+      "rang": 8.0,
+      "rang_storlek": 8.0
+     },
+     "motorn": {
+      "status": "RATED",
+      "effekt": -0.0038,
+      "p10": -0.0128,
+      "p90": -0.0,
+      "rang": 8.0,
+      "rang_storlek": 8.0
+     }
+    },
+    {
+     "dag": "1984-09-14",
+     "tillstand": "J",
+     "axel": "J",
+     "dos": 0.113716,
+     "avviker": [
+      "effekt"
+     ],
+     "jag": {
+      "status": "RATED",
+      "effekt": -0.0039,
+      "p10": -0.0128,
+      "p90": 0.0,
+      "rang": 8.0,
+      "rang_storlek": 8.0
+     },
+     "motorn": {
+      "status": "RATED",
+      "effekt": -0.0038,
+      "p10": -0.0128,
+      "p90": -0.0,
+      "rang": 8.0,
+      "rang_storlek": 8.0
+     }
+    }
+   ]
+  },
+  "platsbyten": {
+   "rang": {
+    "par": 5,
+    "varav_exakt_lika_hos_mig": 0,
+    "storsta_avstand": 2.7227999999998934e-05,
+    "exempel": [
+     {
+      "dag": "1984-05-01",
+      "par": [
+       "J",
+       "P+4"
+      ],
+      "mina_tal": [
+       0.00462,
+       0.0046
+      ]
+     },
+     {
+      "dag": "1984-05-02",
+      "par": [
+       "J",
+       "P+4"
+      ],
+      "mina_tal": [
+       0.00462,
+       0.0046
+      ]
+     },
+     {
+      "dag": "1984-05-03",
+      "par": [
+       "J",
+       "P+4"
+      ],
+      "mina_tal": [
+       0.00462,
+       0.0046
+      ]
+     },
+     {
+      "dag": "1984-05-04",
+      "par": [
+       "J",
+       "P+4"
+      ],
+      "mina_tal": [
+       0.00462,
+       0.0046
+      ]
+     },
+     {
+      "dag": "2011-07-16",
+      "par": [
+       "F",
+       "J"
+      ],
+      "mina_tal": [
+       0.0119,
+       0.011927
+      ]
+     }
+    ]
+   },
+   "rang_storlek": {
+    "par": 5,
+    "varav_exakt_lika_hos_mig": 0,
+    "storsta_avstand": 2.7227999999998934e-05,
+    "exempel": [
+     {
+      "dag": "1984-05-01",
+      "par": [
+       "J",
+       "P+4"
+      ],
+      "mina_tal": [
+       0.00462,
+       0.0046
+      ]
+     },
+     {
+      "dag": "1984-05-02",
+      "par": [
+       "J",
+       "P+4"
+      ],
+      "mina_tal": [
+       0.00462,
+       0.0046
+      ]
+     },
+     {
+      "dag": "1984-05-03",
+      "par": [
+       "J",
+       "P+4"
+      ],
+      "mina_tal": [
+       0.00462,
+       0.0046
+      ]
+     },
+     {
+      "dag": "1984-05-04",
+      "par": [
+       "J",
+       "P+4"
+      ],
+      "mina_tal": [
+       0.00462,
+       0.0046
+      ]
+     },
+     {
+      "dag": "2011-07-16",
+      "par": [
+       "F",
+       "J"
+      ],
+      "mina_tal": [
+       0.0119,
+       0.011927
+      ]
+     }
+    ]
+   }
+  },
+  "storsta_skillnad_i_tal": {
+   "effekt": 0.0001,
+   "p10": 0.0001,
+   "p90": 0.0001
+  },
+  "dagar_da_motorns_ranger_inte_ar_1_till_n": {
+   "rang": 0,
+   "rang_storlek": 0
+  },
+  "axeltal_utover_kolumnerna": {
+   "dose": {
+    "jamforda": 181215,
+    "vantade": 0,
+    "ovriga": 0,
+    "exempel": []
+   },
+   "gross_effect_pp": {
+    "jamforda": 97967,
+    "vantade": 0,
+    "ovriga": 0,
+    "exempel": []
+   },
+   "channel_deduction_pp": {
+    "jamforda": 97967,
+    "vantade": 3991,
+    "ovriga": 0,
+    "exempel": []
+   },
+   "candidate_effect_pp": {
+    "jamforda": 62375,
+    "vantade": 93,
+    "ovriga": 0,
+    "exempel": []
+   },
+   "candidate_low_pp": {
+    "jamforda": 62375,
+    "vantade": 152,
+    "ovriga": 0,
+    "exempel": []
+   },
+   "candidate_high_pp": {
+    "jamforda": 62375,
+    "vantade": 0,
+    "ovriga": 0,
+    "exempel": []
+   },
+   "dagar_da_bara_den_ena_har_dos": {
+    "J": 0,
+    "H": 0,
+    "G": 0,
+    "P+3": 0,
+    "P+5": 0,
+    "P+7": 0,
+    "M": 0,
+    "P": 0,
+    "P+2": 0,
+    "P+8": 0
+   },
+   "ovriga_totalt": 0
+  },
+  "gamla_tillstand": {
+   "tillstand": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G-FIN",
+    "I",
+    "K",
+    "L",
+    "O",
+    "P+1",
+    "P+4",
+    "P+6"
+   ],
+   "rader_v1_4": 291368,
+   "rader_motorn": 291368,
+   "kolumner_bara_i_v1_4": [],
+   "kolumner_bara_hos_motorn": [
+    "gross_effect_pp",
+    "channel_deduction_pp",
+    "candidate_component"
+   ],
+   "kolumner_jamforda": 31,
+   "andrade_celler": {},
+   "andrade_rang_och_andelsceller": {
+    "rank_abs_effect": 27661,
+    "rank_among_rated": 27661,
+    "p_largest": 27268
+   },
+   "oforandrade": true,
+   "exempel": []
+  }
+ },
+ "domar": {
+  "fil": "/tmp/claude-0/s/484125296427/scratchpad/tolv/utfall_h_tolv_1/dag/domar.json",
+  "sha256": "218519246463b2785c022c347326a70d296947a6ac431b4ae2f4548cc23460b0",
+  "olika_domar": [],
+  "bara_hos_mig": [],
+  "bara_hos_motorn": [],
+  "tal_bara_hos_en": [],
+  "jamforda_tal": 31,
+  "storsta_skillnad": {
+   "n": 0.0,
+   "korrelation": 1.1102230246251565e-16,
+   "p": 0.0,
+   "p_holm": 0.0,
+   "utan_flytt n": 0.0,
+   "utan_flytt korrelation": 0.0,
+   "utan_flytt p": 0.0
+  },
+  "axlar": {
+   "J": {
+    "dom": [
+     "SVAG",
+     "SVAG"
+    ],
+    "n": [
+     168,
+     168
+    ],
+    "korrelation": [
+     0.6636262565788006,
+     0.6636262565788006
+    ],
+    "p": [
+     0.01948051948051948,
+     0.01948051948051948
+    ],
+    "p_holm": [
+     0.11688311688311688,
+     0.11688311688311688
+    ]
+   },
+   "H": {
+    "dom": [
+     "SVAG",
+     "SVAG"
+    ],
+    "n": [
+     61,
+     61
+    ],
+    "korrelation": [
+     0.40797746058430157,
+     0.4079774605843015
+    ],
+    "p": [
+     0.0425531914893617,
+     0.0425531914893617
+    ],
+    "p_holm": [
+     0.2127659574468085,
+     0.2127659574468085
+    ],
+    "utan_flytt n": [
+     61,
+     61
+    ],
+    "utan_flytt korrelation": [
+     0.30069219480497533,
+     0.30069219480497533
+    ],
+    "utan_flytt p": [
+     0.02127659574468085,
+     0.02127659574468085
+    ]
+   },
+   "VARD": {
+    "dom": [
+     "EJ PROVBAR",
+     "EJ PROVBAR"
+    ],
+    "n": [
+     0,
+     0
+    ]
+   },
+   "P3": {
+    "dom": [
+     "EJ STODD",
+     "EJ STODD"
+    ],
+    "n": [
+     225,
+     225
+    ],
+    "korrelation": [
+     0.028515752499533316,
+     0.028515752499533323
+    ],
+    "p": [
+     0.41232227488151657,
+     0.41232227488151657
+    ],
+    "p_holm": [
+     0.41232227488151657,
+     0.41232227488151657
+    ]
+   },
+   "P7": {
+    "dom": [
+     "SVAG",
+     "SVAG"
+    ],
+    "n": [
+     20,
+     20
+    ],
+    "korrelation": [
+     0.8504771508101717,
+     0.8504771508101718
+    ],
+    "p": [
+     0.07142857142857142,
+     0.07142857142857142
+    ],
+    "p_holm": [
+     0.2857142857142857,
+     0.2857142857142857
+    ]
+   },
+   "P7N": {
+    "dom": [
+     "SVAG",
+     "SVAG"
+    ],
+    "n": [
+     20,
+     20
+    ],
+    "korrelation": [
+     0.9318923623680561,
+     0.9318923623680561
+    ],
+    "p": [
+     0.07142857142857142,
+     0.07142857142857142
+    ],
+    "p_holm": [
+     0.2857142857142857,
+     0.2857142857142857
+    ]
+   },
+   "M": {
+    "dom": [
+     "EJ STODD",
+     "EJ STODD"
+    ],
+    "n": [
+     61,
+     61
+    ],
+    "korrelation": [
+     0.10333222750150102,
+     0.10333222750150102
+    ],
+    "p": [
+     0.1702127659574468,
+     0.1702127659574468
+    ],
+    "p_holm": [
+     0.3404255319148936,
+     0.3404255319148936
+    ],
+    "utan_flytt n": [
+     61,
+     61
+    ],
+    "utan_flytt korrelation": [
+     -0.057295531075200384,
+     -0.057295531075200384
+    ],
+    "utan_flytt p": [
+     0.7021276595744681,
+     0.7021276595744681
+    ]
+   }
+  }
+ },
+ "sekunder": 11.4
+}
