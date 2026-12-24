@@ -1,0 +1,41 @@
+{
+ "H": {
+  "fran": "2007-01-31",
+  "till": "2026-12-24",
+  "rader": 240,
+  "min": 0.0,
+  "median": 0.0,
+  "andel_over_noll": 0.2625,
+  "max": 4.3,
+  "max_fran": "2008-12-31",
+  "max_period_slut": "2008-12-26",
+  "senaste": 0.3,
+  "senaste_fran": "2026-12-24",
+  "storsta_revidering_sedan_2025-09-30": 0.0,
+  "storsta_skillnad_mot_New_York_Feds_p50": 0.01,
+  "cmdi_senaste": 0.23,
+  "median_senaste": 0.2,
+  "cmdi_max": 0.81,
+  "cmdi_max_vecka": "2008-12-19",
+  "veckor": 1146
+ },
+ "PSTOP": {
+  "fran": "1970-01-01",
+  "till": "2026-12-24",
+  "rader": 14866,
+  "min": 0.0,
+  "median": 0.0,
+  "andel_over_noll": 0.00054,
+  "max": 4.0,
+  "max_fran": "2001-09-14",
+  "max_period_slut": "2001-09-14",
+  "senaste": 0.0,
+  "senaste_fran": "2026-12-24",
+  "vardagar": 14866,
+  "vardagar_med_handel": 14368,
+  "ordinarie_helgdagar": 483,
+  "sorgdagar": 7,
+  "oplanerade_heldagar": 8,
+  "oforklarade_dagar": 0
+ }
+}

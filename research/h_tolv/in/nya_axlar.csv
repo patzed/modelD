@@ -1,0 +1,13 @@
+axel,state_id,tecken,median,p10,p90,hogsta_alder_dagar,enhet,matomrade,datastatus,etikett,avdrag,orsak,orsak_tom,villkorad,noll_galler
+J,J,-1,0.041,0.005,0.12,45,"procent av personinkomsten, inlåning i banker som fallit de senaste 365 dagarna",USA,REVISED_EXPOST_PUBLICATION_LAG,GROV,C;K,,,0,0
+H,H,-1,0.72,0.23,1.47,45,"0,1 enheter i New York Feds index för störning på marknaden för företagsobligationer (CMDI) över dess median hittills",USA,RECONSTRUCTED_EXPOST,HARLEDD,C;K;J,,,0,0
+VARD,G,-1,0.0005,-0.0013,0.0022,45,"procent av BNP, börsvärdets övervärdering: log-avvikelsen i CAPE från snittet gånger börsvärdet",USA,REVISED_EXPOST_PUBLICATION_LAG,GROV,L,SIGN_OF_EFFECT_NOT_ESTABLISHED,,1,1
+P3,P+3,1,0.3,-0.1,0.7,200,"procentenheter, den justerade produktivitetens tillväxt över tioårssnittet",USA,RECONSTRUCTED_EXPOST,GROV,,,,0,0
+P5,P+5,1,,,,184,"procentenheter av BNP, hushållens skuldminskning på tre år (dosen i v1.4)",USA,REVISED_EXPOST_PUBLICATION_LAG,SAKNAS,,NET_EFFECT_OF_LOW_DEBT_SERVICE_AND_WEAK_BORROWING_NEAR_ZERO,,0,0
+P7,P+7,1,0.6,0.2,1.0,62,"procentenheter, den arbetsviktade befolkningens tillväxt över tioårssnittet",USA,RECONSTRUCTED_EXPOST,GROV,,,DIRECTION_NOT_KNOWABLE_FROM_DATA_PUBLISHED_THEN,0,0
+P7N,P+7,-1,0.6,0.2,1.0,62,"procentenheter, den arbetsviktade befolkningens tillväxt under tioårssnittet",USA,RECONSTRUCTED_EXPOST,GROV,,,DIRECTION_NOT_KNOWABLE_FROM_DATA_PUBLISHED_THEN,0,0
+M,M,-1,0.3,0.0,1.0,45,"procentenheter, priset på kort marknadsfinansiering: företagscertifikat minus statsskuldväxlar över tioårsmedianen",USA,MARKET_UNREVISED,GROV,C;K;J;H,,,0,0
+PSTOP,P,-1,,,,4,hela börsdagar som New York-börsen varit oplanerat stängd,USA,MARKET_UNREVISED,SAKNAS,,DIRECT_LOSS_BELOW_0.01_PP_NOT_SEPARABLE_FROM_ZERO,,0,1
+P2,P+2,1,,,,430,"hundradelar, årets uppgång i V-Dems index för valdemokrati",USA,RECONSTRUCTED_EXPOST,SAKNAS,,NO_DEFENSIBLE_EFFECT_SIZE_FOR_SMALL_IMPROVEMENTS,,0,0
+P2N,P+2,-1,,,,430,"hundradelar, årets fall i V-Dems index för valdemokrati",USA,RECONSTRUCTED_EXPOST,SAKNAS,,NO_DEFENSIBLE_EFFECT_SIZE_WITHIN_FOUR_QUARTERS,,0,0
+P8,P+8,1,,,,75,"standardavvikelser, snabbare lättnad än normalt i bristindexet för varor och arbetskraft",USA,RECONSTRUCTED_EXPOST,SAKNAS,,SIGN_OF_EFFECT_NOT_ESTABLISHED,,0,0

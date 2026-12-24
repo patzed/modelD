@@ -1,0 +1,28 @@
+[
+ {
+  "axel": "P5",
+  "state_id": "P+5",
+  "tecken": 1,
+  "median": 0.14,
+  "p10": 0.0,
+  "p90": 0.44,
+  "enhet": "procentenheter USA:s reala BNP på fyra kvartal per procentenhet av disponibel inkomst som hushållens skuldtjänstkvot (snitt av fyra kvartal) ligger under sitt eget tioårssnitt",
+  "hogsta_alder_dagar": 184,
+  "matomrade": "USA, hushåll: ränta och amortering på bolån och konsumtionslån. Dos 0-1,91. Okänt före 1987-09-28. Mäter inte företagens eller bankernas balansräkningar.",
+  "datastatus": "REVISED_EXPOST_PUBLICATION_LAG",
+  "etikett": "HARLEDD",
+  "kalla_url": "https://www.bis.org/publications/working-paper-1098-long-term-debt-propagation-and-real-reversals.pdf",
+  "kalla_sida": "s. 3 (pdf-sida 5); tabell 2, s. 17 (pdf-sida 19), kolumnen Baseline, raden Debt service: -0,194 (medelfel 0,054). Drehmann, Juselius och Korinek, BIS Working Paper 1098, maj 2023.",
+  "citat": "a unit increase in new borrowing increases one-year ahead output growth by a significant 12 basis points in our baseline specification, whereas debt service reduces output by a significant 19 basis points",
+  "omrakning": "1) Källan mäter BNP-tillväxten nästa kalenderår (t+1), alltså inte exakt nivån efter fyra kvartal. 16 rika länder med USA, årsdata 1980-2019. En procentenhet av BNP högre skuldtjänst för hushållen följs av 0,194 procentenheter lägre tillväxt, med realränta, inflation, finanskriser, huspriser och räntemarginaler konstanta. 2) Min dos är i procent av disponibel inkomst, som var 73,0 procent av BNP i snitt 1980-2019 (FRED, DSPI/GDP): 0,194 x 0,730 = 0,142. 3) Tecknet vänds: skuldtjänst under normalt i stället för över. Skattningen är en rät linje genom år på båda sidor om varje lands snitt, men källan prövar inte om lutningen är lika på båda sidor. Det är ett antagande. 4) Spann ur spridningen mellan studier: golvet 0, eftersom två studier av USA inte finner att skuldtjänsten påverkar konsumtionen (Maki 2000, McCarthy 1997). Taket 0,44 är källans skattning land för land, 0,601 x 0,730; en studie av bara USA ger 0,41 (BIS WP 501). Enbart medelfelet x 1,28 hade gett 0,09-0,19.",
+  "delar_kanal_med": [
+   "K",
+   "C",
+   "J",
+   "M",
+   "P+1"
+  ],
+  "dubbelrakningsregel": "avdrag: K;P+1. effekt_P5 = max(0; 0,14 x dos - effekten av K utan tecken - effekten av P+1 utan tecken), samma dag. K: samma hushållsskuld. I källans tabell 4 försvinner det mesta av skuldökningens effekt när skuldtjänsten räknas med. P+1: låg ränta sänker skuldtjänsten och är redan räknad där. C, J och M dras inte av: motsatt tecken och en annan händelse, och källan håller finanskriser och räntemarginaler konstanta (med företagens kreditmarginal i modellen blir talet -0,173 i stället för -0,194). Vill man följa den förvalda regeln ordagrant läggs C till: avdrag K;P+1;C.",
+  "nollans_betydelse": "Uppmätt: hushållens skuldtjänst ligger på eller över sitt eget snitt för de senaste 40 kvartalen. Noll betyder inte att skulderna är små. Tomt före 1987-09-28 betyder inte mätt (snittet kräver 30 kvartal)."
+ }
+]

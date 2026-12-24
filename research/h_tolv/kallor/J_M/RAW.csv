@@ -1,0 +1,114 @@
+fil,webbadress,hämtad,sha256
+raw/brookings_bernanke2018.pdf,https://www.brookings.edu/wp-content/uploads/2018/09/Bernanke_final-draft.pdf,2026-12-24,db2f5ea26e39c1fc0f8784f5d504bb60a7d46f4dc8dd11e3d4ebdacd67e69d0b
+raw/brookings_bernanke2018.txt,ur brookings_bernanke2018.pdf med pdftotext -layout,2026-12-24,3501e9cb7badf307b0c013c3872f4d6d1c354ac8041a7feed74a6e03f5b40e2f
+raw/chifed_wp1115.pdf,https://fraser.stlouisfed.org/files/docs/historical/frbchi/workingpapers/frbchi_workingpaper_2011-15.pdf,2026-12-24,6370e9b627cc339f48fc631d75a29616d399a720276ef2ed06e17c2b84c1524e
+raw/chifed_wp1115.txt,ur chifed_wp1115.pdf med pdftotext -layout,2026-12-24,9007624fe7544399098d9bb7f38fee044327ee8e1c277450c75a52e3b7dcdc1d
+raw/chifed_wp9116.pdf,https://fraser.stlouisfed.org/files/docs/historical/frbchi/workingpapers/frbchi_workingpaper_1991-16.pdf,2026-12-24,8faf2a9c1b108b38becdd57a0f76ac098df16a02b6dc70d9500b1abde1d1de1d
+raw/chifed_wp9116.txt,ur chifed_wp9116.pdf med pdftotext -layout,2026-12-24,36fc43e10db583a97a227a04f4280a128cb7d68047548fae165daeca87488236
+raw/chifed_wp9217.pdf,https://fraser.stlouisfed.org/files/docs/historical/frbchi/workingpapers/frbchi_workingpaper_1992-17.pdf,2026-12-24,50c6848cc720f1d3fe786fbf05e7783d3460647e5c089ea66f3f87d83dc0fc88
+raw/chifed_wp9217.txt,ur chifed_wp9217.pdf med pdftotext -layout,2026-12-24,90b819891775f36f635d6c07e70c8887305ae8e71cc615bc25236ff4d7e4a39b
+raw/chifed_wp9317.pdf,https://fraser.stlouisfed.org/files/docs/historical/frbchi/workingpapers/frbchi_workingpaper_1993-17.pdf,2026-12-24,75bf2f01caa6908eddab5457e8c764097ed6705d1b302b76ef18b27ac7f453e5
+raw/chifed_wp9317.txt,ur chifed_wp9317.pdf med pdftotext -layout,2026-12-24,99f01fb6d70627c263f9844627910369bce6275fcf760963f3cc8d38ed531b33
+raw/chifed_wp9424.pdf,https://fraser.stlouisfed.org/files/docs/historical/frbchi/workingpapers/frbchi_workingpaper_1994-24.pdf,2026-12-24,75a31da9347e7efdbb566845eab508eec4e47727c0be481fc51bcf122c1faa47
+raw/chifed_wp9424.txt,ur chifed_wp9424.pdf med pdftotext -layout,2026-12-24,2a80ec18f614c3ad20526c088964846b5beac1221906732632fc0e8416bd4b2a
+raw/dallasfed_wp1101.pdf,https://www.dallasfed.org/~/media/documents/research/papers/2011/wp1101.pdf,2026-12-24,3b5bdf6ddcf26d361ac86ff9a6ad36e5566cb7eb3ad4ec3119c7890474def912
+raw/dallasfed_wp1101.txt,ur dallasfed_wp1101.pdf med pdftotext -layout,2026-12-24,85f5348de9d7c2821692fac780d048a9e460ee783c8e9db9da34a1558f5cf11a
+raw/dallasfed_wp9412.pdf,https://www.dallasfed.org/~/media/documents/research/papers/1994/wp9412.pdf,2026-12-24,63781fe3f354eed2722c7b55ee7b74507bca65e2a09cdff85bcd10d3026a9c15
+raw/dallasfed_wp9412.txt,ur dallasfed_wp9412.pdf med pdftotext -layout,2026-12-24,5a3c22183175c1375fabc5b0b1933cb62f2d2e08f377b1bde7379cdc2d1d7446
+raw/failure_properties.yaml,https://api.fdic.gov/banks/docs/failure_properties.yaml,2026-12-24,7e3137fb6fc93dd49371b4d032f48fad403efd3d9a7f5cc8ca5480c00807364c
+raw/fdic_cfr_2008-09.pdf,https://www.fdic.gov/analysis/cfr/working-papers/2008/2008-09.pdf,2026-12-24,e36e1646690bb76921dfcf6fac7a647557a61f08509aa0ec6a34eb71cb553671
+raw/fdic_cfr_2008-09.txt,ur fdic_cfr_2008-09.pdf med pdftotext -layout,2026-12-24,2614d00d1c7d26a900667e8059eeed4b631736a9fed18962719ed2a24f1e05d0
+raw/fdic_cfr_2009-06.pdf,https://www.fdic.gov/analysis/cfr/working-papers/2009/2009-06.pdf,2026-12-24,7883b48f174ac78f81bccd1a63567debab8956ec05a4e0842b86b4060070ca95
+raw/fdic_cfr_2009-06.txt,ur fdic_cfr_2009-06.pdf med pdftotext -layout,2026-12-24,fb36d6dc054a7d45a141135b9df0d15b2b8de9daed83114f238b022db50cb9a3
+raw/fdic_cfr_2010-07.pdf,https://www.fdic.gov/analysis/cfr/working-papers/2010/2010-07.pdf,2026-12-24,a5b813b01648b1d653232d8c443116e5cdf25d60d5a491c804df3e17712be8d6
+raw/fdic_cfr_2010-07.txt,ur fdic_cfr_2010-07.pdf med pdftotext -layout,2026-12-24,ce64652e5e811d62d47880c08e5b126f7914232fa8eba41bdf38303a65fa4789
+raw/fdic_failed_bank_list.csv,https://www.fdic.gov/bank-failures/download-data.csv,2026-12-24,61166c936ac1a07631ec3241e845ddc27f7cf300aad2796659a257275fea915e
+raw/fdic_failures_full.json,https://api.fdic.gov/banks/failures?filters=FAILYR:%5B1934%20TO%202026%5D&limit=10000&format=json,2026-12-24,741dd88dbccbfc2b77fcde473340db148e88102b638d8575ca542886cb2f3ad1
+raw/fdic_history80s_ch4.pdf,https://www.fdic.gov/resources/publications/history-eighties/volume-1/history-80s-volume-1-part1-04.pdf,2026-12-24,063e0b33a5f154e60c87d067c2004e2c82f4ccc7159d8d6f7787f515b5af107e
+raw/fdic_history80s_ch4.txt,ur fdic_history80s_ch4.pdf med pdftotext -layout,2026-12-24,305454f38b0283a3ae75d875088957316601a1eb1bb030505f4ab4b0086867ad
+raw/fdic_qbp-deposit-insurance-fund-trends-charts-and-data-third-quarter-2026.xlsx,https://www.fdic.gov/quarterly-banking-profile/qbp-deposit-insurance-fund-trends-charts-and-data-third-quarter-2026.xlsx,2026-12-24,f8d30395f1af332faf0aa67c8ab9736ae18a27559a7d8e702be13f83fd800eca
+raw/fdic_qbp-time-series-spreadsheets-third-quarter-2026.xlsx,https://www.fdic.gov/quarterly-banking-profile/qbp-time-series-spreadsheets-third-quarter-2026.xlsx,2026-12-24,72177c1750bf11655fdd60ede6b38e7ad01ef33ff0817a089d3aee87658681e7
+raw/feds201441.pdf,https://www.federalreserve.gov/pubs/feds/2014/201441/201441pap.pdf,2026-12-24,7ac71cd8d939f7b06caf1bb01fa43b8d83c0e610d0a568e01b92e04450bf7dcc
+raw/feds201441.txt,ur feds201441.pdf med pdftotext -layout,2026-12-24,176fb14ac83baa09f5dfde428f3e40ebab8d6c0cfa5b07d29fd9f57b3d86e689
+raw/feds_154_ksw.pdf,https://fraser.stlouisfed.org/files/docs/publications/bog_feds/feds_1991-154.pdf,2026-12-24,356243216bf38349095192e9d4aca75389015ca5f45fc5a78e66518e7fc6b182
+raw/feds_154_ksw.txt,ur feds_154_ksw.pdf med pdftotext -layout,2026-12-24,deb9ddacce894a1fc65da571167002e1962aaac1e675ed9fadbaff5e12cd7fe4
+raw/feds_200554pap.pdf,https://www.federalreserve.gov/pubs/feds/2005/200554/200554pap.pdf,2026-12-24,44eeccc8f8219056f838c0c66ebe9d6e4ad002814a47f78009261675c9f67a2a
+raw/feds_200554pap.txt,ur feds_200554pap.pdf med pdftotext -layout,2026-12-24,5d31cb8d14b156e48904d2951030e050ce4768b353c345745cb82cc88375804d
+raw/feds_200843pap.pdf,https://www.federalreserve.gov/pubs/feds/2008/200843/200843pap.pdf,2026-12-24,7f33577dce82e8916c249245d038fdbda6b5358d67026203a1b9da1e0f31d500
+raw/feds_200843pap.txt,ur feds_200843pap.pdf med pdftotext -layout,2026-12-24,a8f55344f4e183361169f803e4be7218e878e03c6a8502beb4e93bd095b4bdf7
+raw/feds_200936pap.pdf,https://www.federalreserve.gov/pubs/feds/2009/200936/200936pap.pdf,2026-12-24,9b3842123f15b37a818215f04d0d957ad62b18cbb3709bd6b1cea4ef04784355
+raw/feds_200936pap.txt,ur feds_200936pap.pdf med pdftotext -layout,2026-12-24,faf9b5c0700fd2adea2140ed64c2c61daf0c73663d3d9becc597a1794252b63f
+raw/feds_201202pap.pdf,https://www.federalreserve.gov/pubs/feds/2012/201202/201202pap.pdf,2026-12-24,ebdf6eb5e1b0d853bca7ae2d69e1eb77452553b8b020954b1543aa57a041cc41
+raw/feds_201202pap.txt,ur feds_201202pap.pdf med pdftotext -layout,2026-12-24,d8b239e1937030ee91017396f2695256e0644ea424d94a7b6913bc2e623147f0
+raw/feds_201224pap.pdf,https://www.federalreserve.gov/pubs/feds/2012/201224/201224pap.pdf,2026-12-24,59820d855ce83d2201d8fd6f2f001e435ca7814383af111750048ecbe9adada5
+raw/feds_201224pap.txt,ur feds_201224pap.pdf med pdftotext -layout,2026-12-24,bb2936e2536381cf8fc6a17d40e7e6aedf6f204497165d954e9f18253a1d944c
+raw/feds_201277pap.pdf,https://www.federalreserve.gov/pubs/feds/2012/201277/201277pap.pdf,2026-12-24,0575a24fad659919b0f4ae53f66f07fac5a5b91cb69332fe6267b43900577ee1
+raw/feds_201277pap.txt,ur feds_201277pap.pdf med pdftotext -layout,2026-12-24,7792dc35e0d372d335bb7939df0a6d9bc3dadacff4cd4dc0a847e18c18ed5087
+raw/feds_201282pap.pdf,https://www.federalreserve.gov/pubs/feds/2012/201282/201282pap.pdf,2026-12-24,b0c735f9d364237ae6fbca6a0488b3a645938566e18d14e5a7e52b2a79b0a12a
+raw/feds_201282pap.txt,ur feds_201282pap.pdf med pdftotext -layout,2026-12-24,2796fa648941b40d7512af851e2570bb4e74744c93e75843fd84580829332c25
+raw/feds_201350pap.pdf,https://www.federalreserve.gov/pubs/feds/2013/201350/201350pap.pdf,2026-12-24,8c2672357a94a73d0ff7e89fb535fce13fb028e65e80321b78f6282258a1c8f1
+raw/feds_201350pap.txt,ur feds_201350pap.pdf med pdftotext -layout,2026-12-24,5b47c0f8b40aec6a0e163b5b5fe526a23eb349f1b66a3638932e0c83da562285
+raw/feds_2022034pap.pdf,https://www.federalreserve.gov/econres/feds/files/2022034pap.pdf,2026-12-24,927a8f3f1c008038688f2b06e7023745acdc1ff64af59e044094bea8e6001be3
+raw/feds_2022034pap.txt,ur feds_2022034pap.pdf med pdftotext -layout,2026-12-24,d4b30cc2bbc5424827752daaf8b0169b22d7bea1f562f536683b6f6572202ac6
+raw/feds_conf2009_goz.pdf,https://www.federalreserve.gov/events/conferences/fmmp2009/papers/Gilchrist-Ortiz-Zakrajsek.pdf,2026-12-24,ae222b2bfdd81261c638e86fce1998ac3bfb88527d4be1a97058a5e5f539d35e
+raw/feds_conf2009_goz.txt,ur feds_conf2009_goz.pdf med pdftotext -layout,2026-12-24,bb1999ffdbbacfbbab34b03c492abaa2dffbde24770b7eeb336f5cd47a54b07e
+raw/frbbos_neer_1990_nov.pdf,https://fraser.stlouisfed.org/files/docs/historical/frbbos/neer/frbbos_neer_199011-12.pdf,2026-12-24,d0cd4c07ae5f5c696fca372fd863ab384dbfe9ea3820f2acf4fb6368adab790a
+raw/frbbos_neer_1990_nov.txt,ur frbbos_neer_1990_nov.pdf med pdftotext -layout,2026-12-24,98d19db4d2dc6400e55efd0698d34861429ba89043a1e8de2017743629491b56
+raw/frbny_conf2018_ajello.pdf,https://www.newyorkfed.org/medialibrary/media/research/conference/2018/empirical_macroecon/PerezOrive_FCI_18march2018,2026-12-24,8c75452a5b87b28fbe1a3ecda7392085f5b76fc40f13cd6fc72c26534ecfb4f7
+raw/frbny_conf2018_ajello.txt,ur frbny_conf2018_ajello.pdf med pdftotext -layout,2026-12-24,ae172002b10b707d2f750bf5933f6773cfd7c2ba492c1c32b9de2bffd1bceeb1
+raw/frbny_epr2000_lown.pdf,https://www.newyorkfed.org/medialibrary/media/research/epr/00v06n2/0007lown.pdf,2026-12-24,8a8f770321dbee16e453facb3907f1a8db40a9991fe77659d3050d83a189368f
+raw/frbny_epr2000_lown.txt,ur frbny_epr2000_lown.pdf med pdftotext -layout,2026-12-24,cf8e0b3e5ca5e00b88c3a7e4e1c4b65763d8e661f2da82bdb52670a5cf848eb2
+raw/frbny_rp9609_estrella.pdf,https://fraser.stlouisfed.org/files/docs/historical/frbny/researchpapers/frbny_researchpapers_9609.pdf,2026-12-24,466dbb8ece4e8210f9b1d44dd5b7a48ea5d6f7b38acfc336ccdb1ec7a8e13620
+raw/frbny_rp9609_estrella.txt,ur frbny_rp9609_estrella.pdf med pdftotext -layout,2026-12-24,416db6fa5e0aee109ab6bafaec497fce069c5d3bfe6c2723215541ab207f1aef
+raw/frbny_sr1117.pdf,https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1117.pdf,2026-12-24,6b077eb6fd1b4de0826d0501dc7bcad25ef5aa748ae2ad5c08be07508938877f
+raw/frbny_sr1117.txt,ur frbny_sr1117.pdf med pdftotext -layout,2026-12-24,e1a9f46227a0fa6f31075931850ef123d57aeb53ed6d3e54153475e2fc468e58
+raw/frbny_sr176.pdf,https://fraser.stlouisfed.org/files/docs/publications/frbnysr/frbny_sr176.pdf,2026-12-24,b32e53b5d53fc576e8ce42fd61cf72c24ceaf29c601958899e9e41f37d6f76b3
+raw/frbny_sr176.txt,ur frbny_sr176.pdf med pdftotext -layout,2026-12-24,8fe2025cfe17b5f8ea6fea33839c6da260c89107f576c0c414f69e357651c28b
+raw/frbny_sr346.pdf,https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr346.pdf,2026-12-24,7e84fefe2d8e95e1e96e4e38686bd86afbfdb4d7377fd8ef951fcb9b1446f94c
+raw/frbny_sr346.txt,ur frbny_sr346.pdf med pdftotext -layout,2026-12-24,dab885740d22cdf9f435ac176af369372db8c3cc584b6bdea307e706054625e1
+raw/frbny_sr398.pdf,https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr398.pdf,2026-12-24,d67ddaa74fffd61cea87b4bb87994617efd92436cf955b5ae24fc20ff75f51fc
+raw/frbny_sr398.txt,ur frbny_sr398.pdf med pdftotext -layout,2026-12-24,f6e7ff51714b22f425eecacea3f525b64b3a1f10e307e659744c569810bae0bc
+raw/frbny_sr422.pdf,https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr422.pdf,2026-12-24,0c1bf052aa9d213a790fe6c504344a5a7680a4f2f5ec481bbe44248f8b50514e
+raw/frbny_sr422.txt,ur frbny_sr422.pdf med pdftotext -layout,2026-12-24,84ede259d4db0dc3c0e7dfe7000883ef8ff75b415e327f03a6a55c6c109a8f9b
+raw/frbny_sr428.pdf,https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr428.pdf,2026-12-24,919809063dae45d59e73321bc93078dba6a3e7462e89cd731b46e3a6ef48fb41
+raw/frbny_sr428.txt,ur frbny_sr428.pdf med pdftotext -layout,2026-12-24,b96c0dad781c61ab5d3aee936879c1e04d346b5ed98e227609f603abde3629cf
+raw/frbny_sr520.pdf,https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr520.pdf,2026-12-24,c8e2b8be97e3b7ea794d8d50bb80e01fd88edbd647df70fea6d0254170ea1aef
+raw/frbny_sr520.txt,ur frbny_sr520.pdf med pdftotext -layout,2026-12-24,12aa13802bc21441a784e448490e25ca0f4c168592e53bef7b770e214ec3ace2
+raw/frbny_sr615.pdf,https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr615.pdf,2026-12-24,f016a82e749b092107a1013965350245143651dd7975bbf5ad8d97ca395ec951
+raw/frbny_sr615.txt,ur frbny_sr615.pdf med pdftotext -layout,2026-12-24,e1b78d360a2a6bc373d394f8decc305d4c2fb222a5eccde7f739f4a6187fe532
+raw/frbny_sr823.pdf,https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr823.pdf,2026-12-24,d2b30784b38c07ef3efd5b21ccaa360980bb3fadd95cfb773d31793592d0dfe3
+raw/frbny_sr823.txt,ur frbny_sr823.pdf med pdftotext -layout,2026-12-24,ac70cf2b930168c3f1c08b7f8326780184fa904a09de90245881ec047dc22626
+raw/frbny_sr982.pdf,https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr982.pdf,2026-12-24,62226c9b04af8a1b2838301238495851c2c4b2e82725627bc22e582e31db6dd8
+raw/frbny_sr982.txt,ur frbny_sr982.pdf med pdftotext -layout,2026-12-24,0940c6faacaa5ec85cf0561f2c5e8de3f98dad87f1a00f1e344008bc42dcafd4
+raw/frbsf_0103conf7_stockwatson.pdf,https://www.frbsf.org/wp-content/uploads/0103conf7.pdf,2026-12-24,23f95c7633ae47b912e4a96ec3b1892d99daf7aced029cd2ae25f4fc8e5408a3
+raw/frbsf_0103conf7_stockwatson.txt,ur frbsf_0103conf7_stockwatson.pdf med pdftotext -layout,2026-12-24,14e7812d8627dcc9f7c1a75f347b7982806e5ac11c086b794605ca9cbdb6ecb5
+raw/frbsf_el2024-11.pdf,https://www.frbsf.org/wp-content/uploads/el2024-11.pdf,2026-12-24,9b831c3b9831afc9719b6c40a81a5cbcd3dd7ad3e3ac0dba6851530d359626ca
+raw/frbsf_el2024-11.txt,ur frbsf_el2024-11.pdf med pdftotext -layout,2026-12-24,15b664161a79f732649d03715cb033bdc60db7d671419661749af1cfcee7b6e9
+raw/fred/BOGZ1FL893169105Q.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOGZ1FL893169105Q,2026-12-24,e7427ca500cb632d0f26952c5432b4e49325ee598477ad4dd479778464e82347
+raw/fred/CP3M.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CP3M,2026-12-24,60dce9d34d7bced8b7179d92acda676dd245e682bb697e142379cf17376b68ac
+raw/fred/CP6M.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CP6M,2026-12-24,aeea81d30379b606b2c604ebf34a392810a066573d906af12d7cbd7a69b1a71b
+raw/fred/CPF3M.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPF3M,2026-12-24,a1e56fc63f8eae3c9eb5369666611f5ba28b145eeca63fc4f6368195ca38927c
+raw/fred/CPN3M.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPN3M,2026-12-24,6c856c3d65445ff42d57a7572c21dac198503268e4a8d1cda4c8f3a76bfba82f
+raw/fred/DCPF3M.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCPF3M,2026-12-24,87ae5a299f63361df2370468b0f3694fc1293160dff0c6102c826dd30af51b00
+raw/fred/DCPN3M.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCPN3M,2026-12-24,34147a92689911ee0ee01a0ccda71a9e78a8cd677d791f386a51d03046b2bfac
+raw/fred/DPSACBW027SBOG.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DPSACBW027SBOG,2026-12-24,7d2970862d8d549fa2dc3ff1442742b39e845d478c3f039b2a4ff4504e0b4223
+raw/fred/DTB3.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3,2026-12-24,f7152541c16f76ff208c74ab162e93c6492c698dba2582a4aa54433df23b2fb5
+raw/fred/FEDFUNDS.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS,2026-12-24,7e5e2231b51b81124cf04ec3b8bb9c0fa789fa61a18d0de72560683ab8c02849
+raw/fred/M13002US35620M156NNBR.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M13002US35620M156NNBR,2026-12-24,b027324556f781b0e239848a04320820d07f1331063a95b59ef399ec04f2c153
+raw/fred/PI.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PI,2026-12-24,f6933d08a958bbb48bbbd7edf5ead4c195e70c3ccf11d9e9bb6431e925ed3013
+raw/fred/TB3MS.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=TB3MS,2026-12-24,276cea746442ecdea400333337901c0c566676a3b8e1626db2f6700ab2932f91
+raw/fred/TB6MS.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=TB6MS,2026-12-24,7218bdc78d25030c0c488502204940f5ea50145dcfcc53f6544b1608b2124f9c
+raw/fred/TEDRATE.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=TEDRATE,2026-12-24,291d6007c287e3a1a56fff7879dcfa5aaa44620bc0a68cb2ab8ccf032795c99d
+raw/ifdp1245.pdf,https://www.federalreserve.gov/econres/ifdp/files/ifdp1245.pdf,2026-12-24,0c3b5323b2c916a62b18a05d6833aab7b2daeaa65bc1befacc83a6f1a49502d5
+raw/ifdp1245.txt,ur ifdp1245.pdf med pdftotext -layout,2026-12-24,2945c259cd768c5b5ad26176f60d070e25e59d1530a46e931e6fe141bda36244
+raw/nber_w1054.html,https://www.nber.org/papers/w1054,2026-12-24,4986977eda5aa2f693c5046bf2047bfafb05e10f1d1a40ecd649c9b705cf1516
+raw/nber_w17021.html,https://www.nber.org/papers/w17021,2026-12-24,bdf2395b8f857b018790419172d792bb133b9b039bdc7d7a4876334ad838454b
+raw/nber_w19418.html,https://www.nber.org/papers/w19418,2026-12-24,e9b4926151c3c4950fac2534fb4a6b4c3f9c277818f32d28873141aae1a1b77c
+raw/nber_w22148.html,https://www.nber.org/papers/w22148,2026-12-24,ef1eaa4a28eaf3f68ac41062cb18e4e4ced72e7c2f4853dd8189673b32c3e476
+raw/nber_w22148_digest.html,https://www.nber.org/digest/jul16/real-effects-liquidity-during-financial-crisis,2026-12-24,01b92f7e4bfe40e5979df5887f9034b034729738535734185bdd46e131ec2671
+raw/nber_w3879.html,https://www.nber.org/papers/w3879,2026-12-24,9dd11956ed800712b1aa8bc5d862395cad2e6dae1aafb2409406f51480aff94f
+raw/nber_w4969.html,https://www.nber.org/papers/w4969,2026-12-24,1347298a1bac75e1622741546785a56097406982ac9e747b40d53e0ef0d5d3a2
+raw/nber_w7549.html,https://www.nber.org/papers/w7549,2026-12-24,1d7fa16edb49fbe10de78c538301934df0fc4a4c220596d16123fdf4a353d5ef
+raw/nber_w7919.html,https://www.nber.org/papers/w7919,2026-12-24,3e04991e492631dc11f1df5ab795a8aa551abc667856f26c433c8fd8f3ee5f83
+raw/summary_properties.yaml,https://api.fdic.gov/banks/docs/summary_properties.yaml,2026-12-24,fc4dd751b98849c565dc2fa05f3b6cfe3b61f78604dc85244b26e0a6962d0696
+raw/swagger.yaml,https://api.fdic.gov/banks/docs/swagger.yaml,2026-12-24,854500ae68d77185a12fc9260e0bbc0194e3848df0e54086f828656ea508852b

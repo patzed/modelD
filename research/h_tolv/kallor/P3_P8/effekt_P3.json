@@ -1,0 +1,27 @@
+[
+ {
+  "axel": "P3",
+  "state_id": "P+3",
+  "tecken": 1,
+  "median": 0.3,
+  "p10": 0.0,
+  "p90": 0.7,
+  "enhet": "procentenheter BNP på fyra kvartal per procentenhet (årstakt) som den utnyttjandejusterade produktiviteten de fyra senaste kvartalen vuxit snabbare än de 40 kvartalen dessförinnan",
+  "hogsta_alder_dagar": 200,
+  "matomrade": "USA. Dosen gäller näringslivet (business sector), effekten hela BNP",
+  "datastatus": "RECONSTRUCTED_EXPOST",
+  "etikett": "GROV",
+  "kalla_url": "https://www.federalreserve.gov/econres/feds/files/2019026pap.pdf",
+  "kalla_sida": "Loria, Matthes och Zhang 2019 (FEDS 2019-026), figur 7, rutan JF TFP, tryckt s. 18 (pdf-sida 19). Citatet: tryckt s. 10 (pdf-sida 11). Talet finns bara i figuren, inte i texten",
+  "citat": "not only does a technology shock raise median GDP growth one year ahead, but it also makes low outcomes of future GDP growth more tolerable",
+  "omrakning": "1) Figuren visar BNP:s genomsnittliga tillväxt över fyra kvartal (årstakt) efter en produktivitetsstöt. 2) Plottindex 1-4 = fyrakvartalsfönster som innehåller själva stötkvartalet: 0,046+0,033+0,033+0,066 = 0,18. Det är bokföringsdelen och räknas inte. 3) Plottindex 5-8 = tillväxten under de fyra kvartalen efter dagens kvartal, för stötar som kom 0, 1, 2 och 3 kvartal tidigare: 0,034+0,077+0,115+0,087 = 0,31 per 1 procentenhet i vart och ett av de fyra kvartalen, alltså per 1 enhet dos. 4) Enheten: texten (s. 9) säger en standardavvikelse, men bandens bredd i figuren (0,21-0,33 av bredden i rutan Gali Tech vid index 1-5) stämmer bara om stöten är 1 procentenhet i årstakt. Läst ordagrant, per standardavvikelse 3,17, blir talet 0,10 (eller 0,06 om index 1-4 vore framåtblickande). 5) Spann: medelfel 0,23 med överlappande fönster x 1,28 ger 0,01-0,61; åtta studier ger 0,07-0,62. Utåt avrundat 0,0-0,7. Kontroll i BNP-enheter: Fernald och Wang 0,27, Fiori m.fl. 0,41, Daly m.fl. 0,43",
+  "delar_kanal_med": [
+   "G-FIN",
+   "G",
+   "L",
+   "P+8"
+  ],
+  "dubbelrakningsregel": "Överskottsregeln, bara mot tillstånd med samma tecken: är P+8 rangordnat samma dag får P+3 bara det som överstiger P+8:s effekt. BNP som redan bokförts tillsammans med produktiviteten räknas aldrig. Investeringar (CAPEX) ingår inte i dosen, så G-FIN och L behöver ingen avräkning",
+  "nollans_betydelse": "Produktiviteten växte de fyra senaste kvartalen högst lika snabbt som de 40 kvartalen dessförinnan. Uppmätt men inte aktivt. Svag produktivitet är motsatt riktning och ingår inte"
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "axel": "P7",
+  "state_id": "P+7",
+  "tecken": 1,
+  "median": 0.6,
+  "p10": 0.3,
+  "p90": 1.0,
+  "enhet": "procentenheter USA:s reala BNP på fyra kvartal per procentenhet som den arbetsviktade befolkningen växer snabbare än sitt eget tioårssnitt (tillväxt på tolv månader)",
+  "hogsta_alder_dagar": 62,
+  "matomrade": "USA, civil befolkning 16 år och äldre utanför institutioner, fem åldersgrupper vägda med andelen som arbetade året innan. Dos 0-0,73 sedan 1970. Hela BNP, inte BNP per person. Mäter antal människor och deras ålder, inte ändrat deltagande, utbildning eller matchning.",
+  "datastatus": "RECONSTRUCTED_EXPOST",
+  "etikett": "HARLEDD",
+  "kalla_url": "https://www.frbsf.org/wp-content/uploads/wp2026-23.pdf",
+  "kalla_sida": "s. 23 (pdf-sida 25); tabell 1, s. 24 (pdf-sida 26), kolumn 3: 0,968 (medelfel 0,274). Wilson och Zhou, FRBSF Working Paper 2026-23, 8 oktober 2026. Arbetets andel av inkomsten: Fernald, https://www.frbsf.org/wp-content/uploads/quarterly_tfp.xlsx, blad quarterly, 1 minus kolumnen alpha.",
+  "citat": "The preferred GPSS estimate implies that an increase in UIWF equal to 1% of initial employment raises local employment by 0.97%—a nearly one-for-one response.",
+  "omrakning": "1) Källan mäter arbetare och sysselsättning, inte BNP: invandrade arbetare motsvarande 1 procent av de sysselsatta ger 0,968 procent fler sysselsatta i det lokala området, mars 2021-mars 2024. 2) Dosen är i samma enhet: hur många procent fler arbetare än normalt som befolkningen ger, om varje åldersgrupp arbetar lika mycket som året innan. 3) Gånger arbetets andel av inkomsten, 0,655 (Fernald, 1970-2026), eftersom maskiner och byggnader inte hinner växa på ett år: 0,968 x 0,655 = 0,63. Med andelen 2021-2026, 0,588, blir det 0,57. Avrundat 0,6. Feds egen befolkningsmodell gör samma steg: 0,61 procent färre sysselsatta ger 0,39 procent lägre BNP, alltså 0,64 (FEDS 2020-060, s. 10). 4) Dosen är de senaste tolv månadernas avvikelse. Effekten förutsätter att avvikelsen består de kommande fyra kvartalen. 5) Spann ur spridningen mellan fyra studier: 0,3 (Brookings, december 2026: lägre invandring sänkte tillväxten med 0,15 procentenheter 2025), 0,5 (Dallas Fed WP 2407, avläst ur figur 9), 0,6 (denna), 1,0 (Peri, FRBSF 2010, år ett). Enbart medelfelet x 1,28 ger 0,40-0,86 och ryms. Gäller hela BNP. BNP per person som kan arbeta går åt andra hållet, omkring 0,4 per procentenhet på kort sikt och ungefär noll på lång sikt.",
+  "delar_kanal_med": [
+   "H",
+   "N",
+   "P",
+   "P+8"
+  ],
+  "dubbelrakningsregel": "Inget avdrag. Inget rangordnat tillstånd mäter hur många som kan arbeta. Mäts P+3 som total faktorproduktivitet är arbetskraften redan borträknad där. Får P+8 en dos som bygger på arbetskraftsbrist gäller överskottsregeln mellan de två. P7 och P7N är aldrig över noll samma dag.",
+  "nollans_betydelse": "Uppmätt: den arbetsviktade befolkningen växer lika fort som eller långsammare än sitt eget snitt för de senaste 120 månaderna."
+ },
+ {
+  "axel": "P7N",
+  "state_id": "P+7",
+  "tecken": -1,
+  "median": 0.6,
+  "p10": 0.3,
+  "p90": 1.0,
+  "enhet": "procentenheter USA:s reala BNP på fyra kvartal per procentenhet som den arbetsviktade befolkningen växer långsammare än sitt eget tioårssnitt (tillväxt på tolv månader)",
+  "hogsta_alder_dagar": 62,
+  "matomrade": "USA, civil befolkning 16 år och äldre utanför institutioner, fem åldersgrupper vägda med andelen som arbetade året innan. Dos 0-0,51 sedan 1970. Hela BNP, inte BNP per person. Mäter antal människor och deras ålder, inte ändrat deltagande, utbildning eller matchning.",
+  "datastatus": "RECONSTRUCTED_EXPOST",
+  "etikett": "HARLEDD",
+  "kalla_url": "https://www.frbsf.org/wp-content/uploads/wp2026-23.pdf",
+  "kalla_sida": "s. 23 (pdf-sida 25); tabell 1, s. 24 (pdf-sida 26), kolumn 3: 0,968 (medelfel 0,274). Wilson och Zhou, FRBSF Working Paper 2026-23, 8 oktober 2026. Arbetets andel av inkomsten: Fernald, https://www.frbsf.org/wp-content/uploads/quarterly_tfp.xlsx, blad quarterly, 1 minus kolumnen alpha.",
+  "citat": "The preferred GPSS estimate implies that an increase in UIWF equal to 1% of initial employment raises local employment by 0.97%—a nearly one-for-one response.",
+  "omrakning": "1) Källan mäter arbetare och sysselsättning, inte BNP: invandrade arbetare motsvarande 1 procent av de sysselsatta ger 0,968 procent fler sysselsatta i det lokala området, mars 2021-mars 2024. 2) Dosen är i samma enhet: hur många procent fler arbetare än normalt som befolkningen ger, om varje åldersgrupp arbetar lika mycket som året innan. 3) Gånger arbetets andel av inkomsten, 0,655 (Fernald, 1970-2026), eftersom maskiner och byggnader inte hinner växa på ett år: 0,968 x 0,655 = 0,63. Med andelen 2021-2026, 0,588, blir det 0,57. Avrundat 0,6. Feds egen befolkningsmodell gör samma steg: 0,61 procent färre sysselsatta ger 0,39 procent lägre BNP, alltså 0,64 (FEDS 2020-060, s. 10). 4) Dosen är de senaste tolv månadernas avvikelse. Effekten förutsätter att avvikelsen består de kommande fyra kvartalen. 5) Spann ur spridningen mellan fyra studier: 0,3 (Brookings, december 2026: lägre invandring sänkte tillväxten med 0,15 procentenheter 2025), 0,5 (Dallas Fed WP 2407, avläst ur figur 9), 0,6 (denna), 1,0 (Peri, FRBSF 2010, år ett). Enbart medelfelet x 1,28 ger 0,40-0,86 och ryms. 6) Samma tal åt båda håll: i nedgången mars 2024-mars 2025 skattar samma författare 1,16 (0,49), statistiskt lika med 0,92 (0,17) i uppgången (FRBSF Economic Letter 2026-05, s. 3). Gäller hela BNP. BNP per person som kan arbeta går åt andra hållet, omkring 0,4 per procentenhet på kort sikt och ungefär noll på lång sikt.",
+  "delar_kanal_med": [
+   "H",
+   "N",
+   "P",
+   "P+8"
+  ],
+  "dubbelrakningsregel": "Inget avdrag. Inget rangordnat tillstånd mäter hur många som kan arbeta. Mäts P+3 som total faktorproduktivitet är arbetskraften redan borträknad där. Får P+8 en dos som bygger på arbetskraftsbrist gäller överskottsregeln mellan de två. P7 och P7N är aldrig över noll samma dag.",
+  "nollans_betydelse": "Uppmätt: den arbetsviktade befolkningen växer lika fort som eller snabbare än sitt eget snitt för de senaste 120 månaderna."
+ }
+]

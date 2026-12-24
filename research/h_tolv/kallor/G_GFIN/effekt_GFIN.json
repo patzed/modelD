@@ -1,0 +1,26 @@
+[
+ {
+  "axel": "GFIN",
+  "state_id": "G-FIN",
+  "tecken": -1,
+  "median": 0.095,
+  "p10": 0.02,
+  "p90": 0.25,
+  "enhet": "procentenheter USA:s reala BNP under de närmaste fyra kvartalen per 1 procent av BNP (snitt av fyra kvartal) i överskott av maskinkapital",
+  "hogsta_alder_dagar": 130,
+  "matomrade": "USA, icke-finansiella bolags maskiner och utrustning. Dos 0-5,7 procent av BNP sedan 1970. Byggnader (även datahallarnas), programvara och forskning ingår inte.",
+  "datastatus": "RECONSTRUCTED_EXPOST",
+  "etikett": "GROV",
+  "kalla_url": "https://www.brookings.edu/wp-content/uploads/1995/06/1995b_bpea_caballero_engel_haltiwanger_woodford_hall.pdf | nedre änden: https://www.brookings.edu/wp-content/uploads/2004/06/2004b_bpea_desai.pdf | övre änden: https://www.federalreserve.gov/pubs/feds/2000/200011/200011pap.pdf",
+  "kalla_sida": "Tryckt s. 4 (pdf-s. 4), definitionen s. 5, figur 16 s. 33, upprepat s. 34. Nedre änden: tabell 1 s. 292. Övre änden: text s. 15 (pdf-s. 16), tabell 1 s. 27 (pdf-s. 28).",
+  "citat": "\"Over the short run the responses are substantially smaller and variable over time; they range from 0.07 to 0.12 of the corresponding long-run elasticities.\"",
+  "omrakning": "1) Källan mäter gapet mellan önskat och faktiskt maskinkapital i cirka 7 000 fabriker, årsdata 1972-88. Av ett gap slår 7-12 procent igenom i investeringarna samma år. 2) Överskott på 1 procent av BNP ger alltså 0,07-0,12 procent av BNP lägre investeringar under fyra kvartal, mitten 0,095. 3) Investeringar är en del av BNP: 1 till 1, utan följdverkningar och utan avdrag för import (eget antagande, de drar åt olika håll). P10: Desai och Goolsbee 2004, -0,084 (0,069) över två år per log-enhet investeringstillväxt 1994-99, motsvarar cirka 0,02 per år och enhet överhäng. P90: Tevlin och Whelan 2000, 1 - 0,93^4 = 0,25. Spannet är alltså spridningen mellan tre studier. Talet är en nivåskillnad mot ett läge utan överhäng, inte en uppmätt BNP-effekt.",
+  "delar_kanal_med": [
+   "L",
+   "G",
+   "P+3"
+  ],
+  "dubbelrakningsregel": "Överskottsregeln mot det största av L och G samma dag: GFIN räknas med max(0, |GFIN| - max(|L|, |VARD|)). I motorns format: avdrag L;G, med VARD före GFIN i tabellen, för då är VARD redan minskat med L och summan av avdragen blir det största av de två.",
+  "nollans_betydelse": "Uppmätt: maskinkapitalet är inte större i förhållande till BNP än i snitt under de tio föregående åren. Tioårssnittet är samma normalläge som projektet redan använder för B och D."
+ }
+]

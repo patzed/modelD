@@ -1,0 +1,57 @@
+fil,webbadress,hamtad,sha256
+/home/user/vdeminstitute/vdemdata/data/vdem.RData,"lokal kopia enligt uppdraget, V-Dem v16.0 (https://github.com/vdeminstitute/vdemdata); läst, inte kopierad",,39b412d39a061c18f20c98e4ad4d6355b05a0441df31be4ee9aec420dc3d95ea
+brookings_20020722Graham.pdf,https://www.brookings.edu/wp-content/uploads/2016/06/20020722Graham.pdf,2026-12-24T20:24:38Z,a4886686dd0c70e04e564afc8441fd3b7a00a7ff0197353e6d0f035e72ac5b5e
+brookings_20020722Graham.txt,härledd ur brookings_20020722Graham.pdf med pdftotext,2026-12-24T20:24:42Z,309b9ebb43e44a69414a2d61f15ce2e2886516f4f94fde443cc4112d8b402f51
+brookings_gls_article.html,https://www.brookings.edu/articles/the-bigger-they-are-the-harder-they-fall-an-estimate-of-the-costs-of-the-crisis-in-corporate-governance/,2026-12-24T20:24:38Z,9dd8b5e626afacc9aa1216e537f24c110eea94d2917bb656e48cd5dc09851158
+brookings_pb106.pdf,https://www.brookings.edu/wp-content/uploads/2016/06/pb106.pdf,2026-12-24T20:24:39Z,f3831bb44ce069b2acb0b6aef7c98d4b8c6aace5bb9941a9215246323d1208e1
+brookings_pb106.txt,härledd ur brookings_pb106.pdf med pdftotext,2026-12-24T20:24:42Z,d3e504fb9088082c6200324589476256ffc6ceaaf0742f66d3c3778f89aa7653
+eberhardt_ANRR_new.pdf,https://raw.githubusercontent.com/lezme/markuseberhardt/gh-pages/ANRR_new.pdf,2026-12-24T20:46:59Z,ef5a4add270b984239047606bca499a371de4d2483e3237a93b0c6163af721ac
+eberhardt_ANRR_new.txt,härledd ur eberhardt_ANRR_new.pdf med pdftotext,2026-12-24T20:47:00Z,1efe3d21c53c678af32987696bda391862722951b7e1075e713f81d2278662c0
+eberhardt_backsliding_usa_delstater.pdf,https://raw.githubusercontent.com/lezme/markuseberhardt/gh-pages/backsliding.pdf,2026-12-24T20:39:49Z,0018bf3a3730dde7bc7289b4c670d199ba7292979e18636b47984a7156ccd1a8
+eberhardt_backsliding_usa_delstater.txt,härledd ur eberhardt_backsliding_usa_delstater.pdf med pdftotext,2026-12-24T20:39:50Z,6b03648d05d963565f9814fcfc11d6bd3a403ec47eee92d137a70c6ed1fd88a0
+eberhardt_democracy_in_decline.pdf,https://raw.githubusercontent.com/lezme/markuseberhardt/gh-pages/democracy_in_decline.pdf,2026-12-24T20:39:05Z,62f267c5c0f6697462279098417eaf5cdd871cf7439ba56cd2ec110f1e92c287
+eberhardt_democracy_in_decline.txt,härledd ur eberhardt_democracy_in_decline.pdf med pdftotext,2026-12-24T20:39:06Z,90fb73f8fed1bb8e36dd794c060865875575cee7d971d917b522dbab4d6fb2f9
+eberhardt_democracy_over_night.pdf,https://raw.githubusercontent.com/lezme/markuseberhardt/gh-pages/democracy_over_night.pdf,2026-12-24T20:47:00Z,b3592e066676e29385ba5c4e01723fa710017610890a6efa5ea0905699f09eee
+eberhardt_democracy_over_night.txt,härledd ur eberhardt_democracy_over_night.pdf med pdftotext,2026-12-24T20:47:00Z,6d72e9f22be85a6baeea27a356d2b5f485ddb670020b1dfb2d62cbefb97a6be3
+eberhardt_drilling_down.pdf,https://raw.githubusercontent.com/lezme/markuseberhardt/gh-pages/drilling_down.pdf,2026-12-24T20:38:00Z,d5ca96e11d0ad04c21a4de31cc52a6ef69ecf7b53b36b031e7467667ca677752
+eberhardt_drilling_down.txt,härledd ur eberhardt_drilling_down.pdf med pdftotext,2026-12-24T20:38:14Z,1d687e9373bf2fe7c335b7eae4a3843dfc886e0abe0d8bf65f9918dd53af4743
+edgar/A_402_alla.jsonl,"https://efts.sec.gov/LATEST/search-index (8-K, items=4.02, en fråga per månad; adress per rad i filen). FEL KOD I 40 AV 167 MÅNADER, använd inte som serie",2026-12-24T20:41:40Z,3486dd95884715498804760911e008d2c71a7e14ef1c4178bce5244504887605
+edgar/logg.txt,egen logg från hamta_edgar.py,2026-12-24T20:41:40Z,c0d4a7537ef34854f510ec3d5208dacebeb1d726ba6f1e3e54ee10e21b75e7d1
+farr_aaer_dates.csv,härledd ur github/farr_aaer_dates.RData med exportera_ra.py,2026-12-24T20:56:19Z,350447e0756030bde5376d7bf11ccd46a509a532fbb495b96b69c489ee8e0a89
+fed_FOMC20020813gbpt120020807.pdf,https://www.federalreserve.gov/monetarypolicy/files/FOMC20020813gbpt120020807.pdf,2026-12-24T20:32:05Z,87e204186dfa9a4dfa93acec755b96f03f09e37ca10eebecd73c91c45d918bec
+fed_FOMC20020813gbpt120020807.txt,härledd ur fed_FOMC20020813gbpt120020807.pdf med pdftotext,2026-12-24T20:32:10Z,54b86cf8a349d1d384b6297cac3e6425c34eaee6249f6fe6aa099243ac1e2038
+fed_FOMC20020813meeting.pdf,https://www.federalreserve.gov/monetarypolicy/files/FOMC20020813meeting.pdf,2026-12-24T20:32:05Z,49bcff89dc92a49798186f00104181fbbb63c4c1739204dde40da0e1f5eba9c6
+fed_FOMC20020813meeting.txt,härledd ur fed_FOMC20020813meeting.pdf med pdftotext,2026-12-24T20:32:10Z,8ee4564e7083ef97889cfa8616fec38c3343a13f1887498a7081c0ede0c16de0
+fed_FOMC20020924gbpt120020918.pdf,https://www.federalreserve.gov/monetarypolicy/files/FOMC20020924gbpt120020918.pdf,2026-12-24T20:32:06Z,90695d536d168511624727eafa923766f3c44fb273d4b37ee9bdaac256350b14
+fed_FOMC20020924gbpt120020918.txt,härledd ur fed_FOMC20020924gbpt120020918.pdf med pdftotext,2026-12-24T20:32:10Z,37ebc55e24650592cab828e44df235280dcd49d5e7f7751dbaf0bfd70161e13c
+fed_ferguson_20040522.html,https://www.federalreserve.gov/boarddocs/speeches/2004/20040522/default.htm,2026-12-24T21:00:51Z,037f32cd54a343938282b4c0bbe939d1b64311a8006dd71e457e64cb89fc5a71
+fed_greenspan_20020716.html,https://www.federalreserve.gov/boarddocs/hh/2002/july/testimony.htm,2026-12-24T21:00:51Z,59cacd2458b7d4cd08b499ded7252984ca1cb3ca23259846b27375da21dc107b
+fed_mpr_200207.pdf,https://www.federalreserve.gov/boarddocs/hh/2002/july/FullReport.pdf,2026-12-24T20:32:06Z,3362ed8bc4b5ddfc83477af757109c64fa53d62f2cfbd16269b8a3b983c40006
+fed_mpr_200207.txt,härledd ur fed_mpr_200207.pdf med pdftotext,2026-12-24T20:32:10Z,8a78c82818721de543bc6d1413cd5debedb4d9a92734d53467bf9c1df13898ae
+frbus_bulletin_199901.pdf,https://www.federalreserve.gov/pubs/bulletin/1999/0199lead.pdf,2026-12-24T20:23:02Z,7cef2289180a3f3231c33e42c13b361027d9de7675a7092a2741626242059b82
+frbus_bulletin_199901.txt,härledd ur frbus_bulletin_199901.pdf med pdftotext,2026-12-24T20:23:02Z,d6aad0d4c1d112f1ce0d360a97a40cf7c76141e4bef3057049efcc9c131842eb
+frbus_plain.txt,härledd ur frbus_bulletin_199901.pdf med pdftotext,2026-12-24T20:23:06Z,4f984505c15baf910d8203f4f5edc3690efdb40d11fe0b6c9dd346b83eb3b638
+github/farr_aaer_dates.RData,https://raw.githubusercontent.com/iangow/farr/main/data/aaer_dates.RData,2026-12-24T20:45:12Z,2b001ee7711ea39e4ec6ea062dc8fcabe0c11db2f3b562827acfae024a75d123
+github/farr_aaer_firm_year.rda,https://raw.githubusercontent.com/iangow/farr/main/data/aaer_firm_year.rda,2026-12-24T20:25:23Z,dfc558f3e84cac460c676e839cccdc9ed3c939241b7fa3e18e669722fbf2b8b2
+github/farr_data.R,https://raw.githubusercontent.com/iangow/farr/main/R/data.R,2026-12-24T20:45:01Z,0b9b4e7449eefbf8c3f7b353aa5ab1a1591695f22ff4f28e4282d71035993ff3
+github/jarfraud_AAER_firm_year.csv,https://raw.githubusercontent.com/JarFraud/FraudDetection/master/AAER_firm_year.csv,2026-12-24T20:25:26Z,ee5f8a49da6d549540192bbd85656b9b63a9bc17361cff627b6f3cc0bd14cff5
+github/jarfraud_README.md,https://raw.githubusercontent.com/JarFraud/FraudDetection/master/README.md,2026-12-24T20:25:23Z,8c676df09f2a93ac4958380c5b73defd34e39ddde3dfbfd542a07f8f137d8603
+github/jarfraud_SAS_coding.pdf,https://raw.githubusercontent.com/JarFraud/FraudDetection/master/SAS%20coding.pdf,2026-12-24T20:25:26Z,4f5e95e14356ee7e7919f346bd30e4f05ad282b5ad8cb78ac04e30e841499255
+github/jarfraud_data_FraudDetection_JAR2020.csv,https://raw.githubusercontent.com/JarFraud/FraudDetection/master/data_FraudDetection_JAR2020.csv,2026-12-24T20:25:25Z,ed4cefd9db2a23d0a13911d9f482fc755d3dcf6c9be0bc051af95ddcae5b286f
+github/sdix_README.md,https://raw.githubusercontent.com/JYOuyang/sdix/main/README.md,2026-12-24T20:48:54Z,7dcc5cda4d0e38f799389effb9650174251257d1f71cd28e245efad4cb310be7
+github/sdix_SDI_2.0.csv,https://raw.githubusercontent.com/JYOuyang/sdix/main/SDI_2.0.csv,2026-12-24T20:48:54Z,ff5a99e2aedd598213dfe0a1e4c136d52eadfda56b2ff3daffff568089ee93cf
+hubbard_20020921.pdf,https://fraser.stlouisfed.org/files/docs/historical/cea/hubbard_20020921.pdf,2026-12-24T20:22:25Z,7e6d49b6d05e41dc20ecd67d82daae58a9df9bbfaa6e0efb376f5149fb7b3ff5
+hubbard_20020921.txt,härledd ur hubbard_20020921.pdf med pdftotext,2026-12-24T20:22:32Z,c72723dd1b6d3c79aec166bb2f46c8df35348e6f0f4532bd83545d880e82a6ed
+nber_w11573.html,https://www.nber.org/papers/w11573,2026-12-24T20:32:04Z,172cd897dcfb95ac22225290d68f25ecbb415ba7b2beb6b32d56c2df138387a3
+nber_w20004.html,https://www.nber.org/papers/w20004,2026-12-24T20:38:00Z,72e0af9553e0e81997f7d5ac569d39b15fec28baf1933629c4f4702a864a0ee4
+nber_w29636.html,https://www.nber.org/papers/w29636,2026-12-24T20:32:05Z,73cc90cc966fab15ba9c40b5fff93f6c60dee4949cb1ed18ec6e86421379e3a8
+nber_w33442.html,https://www.nber.org/papers/w33442,2026-12-24T20:38:56Z,d9166439b9009b29b9e18728cc1b7f2db2ed07a3a5cac22e1309def7d978fc68
+nber_w34497.html,https://www.nber.org/papers/w34497,2026-12-24T20:38:56Z,8909dea128769a7f88585c7d97863bce5aca4566bfe65f70cbeecca02517d220
+nber_w4909.html,https://www.nber.org/papers/w4909,2026-12-24T21:00:52Z,f845aed0c35c79e0724737c3aa96a253733820968b25717e6dc48c53d7e7e98f
+nber_w5698.html,https://www.nber.org/papers/w5698,2026-12-24T20:38:57Z,0123554c8c74ab84b73fb45ddfa4fa9df20a91e800cceadb36fe8774a9efda1f
+nber_w9305.html,https://www.nber.org/papers/w9305,2026-12-24T20:38:58Z,7f880923636d4fadd7c88ac60310b11262e1647d40047bafe244e80d8f23c16f
+treasury_scholz_2008.pdf,https://home.treasury.gov/system/files/136/archive-documents/FinancialRestatements_1997_2006.pdf,2026-12-24T20:31:05Z,6ba7ebbd2e45fafc68adf96b611faa49041ab22ac858c606b6ae33b1711fff82
+treasury_scholz_2008.txt,härledd ur treasury_scholz_2008.pdf med pdftotext,2026-12-24T20:31:05Z,17503cf3c157c31b2d122f30bb57ba4ebecf8d69f02cf4da79605ae221ed750e
+vdem16_polyarchy_alla_lander.csv,härledd ur /home/user/vdeminstitute/vdemdata/data/vdem.RData (V-Dem v16.0) med exportera_ra.py,2026-12-24T20:56:19Z,3af529d69603a500bdcfd702e31d8b2fa12943cfdd6c6b561c64de00657e934f
+vdem16_usa_urval.csv,härledd ur /home/user/vdeminstitute/vdemdata/data/vdem.RData (V-Dem v16.0) med exportera_ra.py,2026-12-24T20:56:19Z,8846d804db138aad66c96df6a816bfade5be0cf399d41bae7b14d92d68053308
+vdem_utgivningsdatum.txt,"egen anteckning ur sökutdrag, adresser i filen",2026-12-24T21:02:25Z,1dff31d42727c24a7a5f4072f18473bf2f75769b84ea20d338c92966e379d169

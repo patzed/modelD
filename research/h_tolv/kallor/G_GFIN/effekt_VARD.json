@@ -1,0 +1,26 @@
+[
+ {
+  "axel": "VARD",
+  "state_id": "G",
+  "tecken": -1,
+  "median": 0.0012,
+  "p10": 0.0,
+  "p90": 0.0024,
+  "enhet": "procentenheter USA:s reala BNP på fyra kvartal per 1 procent av BNP i övervärdering (log-övervärdering × börsvärde i procent av BNP)",
+  "hogsta_alder_dagar": 45,
+  "matomrade": "USA. Dos 0-241 procent av BNP sedan 1970. Källornas börsvärde var högst 163 procent av BNP; dagens 259 procent är en utsträckning utanför det.",
+  "datastatus": "REVISED_EXPOST_PUBLICATION_LAG",
+  "etikett": "HARLEDD",
+  "kalla_url": "https://www.federalreserve.gov/econresdata/feds/2015/files/2015028r1pap.pdf | https://www.federalreserve.gov/monetarypolicy/files/fomc20010821gbpt120010816.pdf | övre änden: https://www.federalreserve.gov/monetarypolicy/files/FOMC20020626gbpt120020620.pdf",
+  "kalla_sida": "1) Tabell B-2, tryckt s. 50 (pdf-s. 52), spalt 4. 2) Text s. I-17 (pdf-s. 20), tabell s. I-15 (pdf-s. 18). Övre änden: s. I-14 och I-15 (pdf-s. 17-18).",
+  "citat": "1) \"ln[P/E10]t-1 -0.108*** (0.031)\"; \"Sample period: annual data from 1952 to 2015.\" 2) \"A gradual decline in equity prices sufficient to return the price-earnings ratio for the S&P 500 from its current high reading of 26 to a level of 18\"; tabell, BNP 2001 H1-2002 H2: \"Baseline .8 1.3 2.4 3.0\", \"P-E ratio adjustment .8 1.2 1.9 2.1\".",
+  "omrakning": "1) Källan mäter årsavkastning med utdelningar: 100 log-procent högre CAPE ger 10,8 log-procent lägre avkastning nästa år (medelfel 3,1). 2) Fed-simuleringen anger tillväxt per halvår i årstakt. P/E 26 till 18 = 36,8 log-procent till december 2002, varav 23,4 inom fyra kvartal (10,5 av 16,5 månader, oförändrade vinster antas). BNP -(0,1+0,5)/2 = -0,30 procentenheter i nivå efter fyra kvartal, styrräntan oförändrad. 0,30/23,4 = 0,0128 per log-procent. 3) Börsvärdet var 119 procent av BNP 2001 kv2: 0,0128/1,194 = 0,0107 per 1 procent av BNP i förlorat börsvärde. 4) 0,108 × 0,0107 = 0,00116, avrundat 0,0012. P90: (0,108 + 1,28 × 0,031) × 0,0161 (juni 2002: -20 procent till årets slut ger -0,40; börsvärde 111 procent av BNP) = 0,0024. P10 = 0 är ett eget antagande: källans eget andra steg, väntad avkastning mot BNP-tillväxt, är -0,066 (0,055) för året efter och 0,066 (0,036) för året därpå, alltså runt noll för de närmaste fyra kvartalen. Kända fel: kursdelen av 0,108 är 10-28 procent mindre än totalen (gör talet för högt), Feds grundprognos innehöll redan ett litet kursfall (gör det för lågt), och bara konsumtionsekvationerna i dagens FRB/US ger en tredjedel av led 2. Steg för steg i omrakning.py.",
+  "delar_kanal_med": [
+   "L",
+   "G-FIN",
+   "P+3"
+  ],
+  "dubbelrakningsregel": "Överskottsregeln mot L samma dag (avdrag: L): VARD räknas med max(0, |VARD| - |L|). Är L UNKNOWN räknas VARD fullt ut. Inget avdrag mot B eller C: simuleringen håller styrräntan fast och ingen kreditpremie ingår. När börsen väl har fallit sjunker dosen av sig själv, så ett redan inträffat kursfall räknas inte här.",
+  "nollans_betydelse": "Uppmätt: CAPE är inte högre än snittet av alla CAPE-värden sedan 1881 som var kända då. Låg värdering räknas också som noll: tillståndet gäller bara hög värdering, och inget av de 25 tillstånden står för låg."
+ }
+]

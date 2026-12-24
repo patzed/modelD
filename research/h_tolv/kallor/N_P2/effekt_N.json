@@ -1,0 +1,25 @@
+[
+ {
+  "axel": "N",
+  "state_id": "N",
+  "tecken": -1,
+  "median": 0.017,
+  "p10": 0.005,
+  "p90": 0.035,
+  "enhet": "procentenheter lägre real BNP-nivå efter fyra kvartal per bolag vars SEC-bekräftade felredovisning avslöjades under året, utöver det normala antalet",
+  "hogsta_alder_dagar": 366,
+  "matomrade": "USA",
+  "datastatus": "RECONSTRUCTED_EXPOST",
+  "etikett": "GROV",
+  "kalla_url": "https://www.brookings.edu/wp-content/uploads/2016/06/20020722Graham.pdf",
+  "kalla_sida": "s. 6, tabell 2 (förlorat börsvärde s. 4-5, tabell 1; händelselista s. 13, tabell 8)",
+  "citat": "GDP would be reduced (because of a drop in both consumption and investment) by 0.34% (roughly $35 billion) over a one year period.",
+  "omrakning": "1) Graham, Litan och Sukhtankar 2002: skandalerna tog 16,9 % av börsvärdet (10,0-23,8) och sänker BNP-nivån med 0,34 % efter ett år (0,20-0,48) enligt Feds modell, om börsen ligger kvar nere och utan motåtgärder. 2) Källans händelselista går från oktober 2001 till juli 2002. Dosen för avslöjandeåren 2001 och 2002 är 23,2 och 17,1 bolag över det normala, snitt 20,15. 3) 0,34 / 20,15 = 0,017 per bolag. 4) p10 = 10,0 % börsförlust x 0,010 (Taylorregel) / 20,15 = 0,005. p90 = 23,8 % x 0,030 (CEA:s låga tal) / 20,15 = 0,035. Spannet är ett eget antagande som kombinerar källornas gränser, inte ett medelfel.",
+  "delar_kanal_med": [
+   "G",
+   "C"
+  ],
+  "dubbelrakningsregel": "Överskottsregeln: max(0, |N| - max(|C|, |G|)) samma dag. G räknas in först när G får ett tal. Hela N-talet är en börseffekt (förmögenhet och kapitalkostnad), så ett G som bygger på börsvärdet täcker normalt hela N. N:s registrerade kanal (CH_LABOR_EXEC_STRUCT, med H, P, P+7 och P+8) är inte den kanal talet går genom.",
+  "nollans_betydelse": "Uppmätt: antalet avslöjade bolag låg inte över det normala (snittet av de föregående upp till tio åren plus slumpmarginal). Före 1987-01-01 och efter 2012-12-31 är dosen inte mätt (tom), inte noll."
+ }
+]

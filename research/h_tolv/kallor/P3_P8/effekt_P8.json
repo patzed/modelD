@@ -1,0 +1,35 @@
+[
+ {
+  "axel": "P8",
+  "state_id": "P+8",
+  "tecken": 1,
+  "median": null,
+  "p10": null,
+  "p90": null,
+  "enhet": "procentenheter BNP på fyra kvartal per standardavvikelse (80,4 indexenheter) som bristen på industrivaror och arbetskraft på tolv månader fallit mer än normalt",
+  "hogsta_alder_dagar": 75,
+  "matomrade": "USA (stora amerikanska tidningar)",
+  "datastatus": "RECONSTRUCTED_EXPOST",
+  "etikett": "SAKNAS",
+  "kalla_url": "https://www.matteoiacoviello.com/research_files/SHORTAGE_PAPER.pdf",
+  "kalla_sida": "Caldara, Iacoviello och Yu, version 31 oktober 2026, s. 19 (figur 6) och s. 28 (figur 8)",
+  "citat": "services consumption and aggregate GDP show small and statistically insignificant effects",
+  "omrakning": "Inget försvarbart tal. Samma uppsats ger två svar per standardavvikelse lägre brist: modellen +0,50 (10-90 procent 0,26-0,76), där förhandsantagandet redan säger att brist sänker BNP, och den fria regressionen -(-0,035) x 2,48 = +0,09 (-0,34 till +0,51), med omvänt tecken efter 2000. Med lika vikt går spannet från -0,2 till +0,7: tecknet är inte säkert. Ingen källa mäter vad som händer när bristen släpper. Orderstocken (Census M3) ligger närmare katalogens ord men saknar läst BNP-effekt och börjar 1992",
+  "delar_kanal_med": [
+   "P+7",
+   "P+3",
+   "I",
+   "P+4",
+   "O",
+   "L"
+  ],
+  "dubbelrakningsregel": "Om kandidaten används: energi och livsmedel är borttagna ur dosen (indexets delar summerar exakt), så I, P+4 och O räknas inte dubbelt. Mot P+3 och P+7 gäller överskottsregeln",
+  "nollans_betydelse": "Bristen låg inte över det normala för ett år sedan, eller har inte släppt snabbare än normalt. Uppmätt men inte aktivt",
+  "kandidat_om_tillstandet_anda_ska_provas": {
+   "median": 0.3,
+   "p10": -0.2,
+   "p90": 0.7,
+   "etikett": "GROV"
+  }
+ }
+]
