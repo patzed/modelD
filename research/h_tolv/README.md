@@ -4,6 +4,8 @@ Stateväljaren uppskattar hur mycket varje tillstånd väntas höja eller sänka
 
 **Resultat 24 december 2026:** tre tillstånd fick rang, alla med svagt stöd: störning i marknaden (H), lokal bankkris (J) och arbetskraft (P+7). Två föll i provet (M och P+3), sex saknar fortfarande ett försvarbart tal, och ett ströks av ägaren (N). Allt står i `RESULTAT_H_TOLV_1.md`.
 
+**Efter granskning samma kväll:** arbetskraft (P+7) visas som kandidat utan rang, eftersom jämförelsemåttet bygger på samma folkräkningar som dosen. Kvar med rang är H och J. Se `svar_muse/SVAR_MUSE_H_TOLV_1B.md`.
+
 - `RESULTAT_H_TOLV_1.md`: utfallet, svagheterna och alla försök, även de som föll.
 - `FORREG_H_TOLV_1.md`: förregistreringen, publicerad i QUORUM innan provet kördes.
 - `BESLUTSREGLER.md`: reglerna som de skrevs innan något tal var läst.
