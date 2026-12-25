@@ -6,6 +6,8 @@ Stateväljaren uppskattar hur mycket varje tillstånd väntas höja eller sänka
 
 **Efter granskning samma kväll:** arbetskraft (P+7) visas som kandidat utan rang, eftersom jämförelsemåttet bygger på samma folkräkningar som dosen. Kvar med rang är H och J. Se `svar_muse/SVAR_MUSE_H_TOLV_1B.md`.
 
+**Omräkning 25 december 2026 (1c):** H och J är omräknade med den nya mätningen av skulder (K) i ChatGPT:s gemensamma bas V063. Störning i marknaden ligger först 62 dagar i stället för 78, och lokal bankkris är fortfarande nästan noll. Båda är en skugga med svagt stöd och ingår inte i huvudlistan. Se `sen_k_1c/RESULTAT_H_TOLV_1C.md`.
+
 - `RESULTAT_H_TOLV_1.md`: utfallet, svagheterna och alla försök, även de som föll.
 - `FORREG_H_TOLV_1.md`: förregistreringen, publicerad i QUORUM innan provet kördes.
 - `BESLUTSREGLER.md`: reglerna som de skrevs innan något tal var läst.
