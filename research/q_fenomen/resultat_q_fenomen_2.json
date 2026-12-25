@@ -1,0 +1,148 @@
+{
+ "F3_DTS_tull_PMS_matchad": {
+  "dagar_aktiva": 136,
+  "episoder": 6,
+  "AUC": 0.873,
+  "placebo_p": 0.0049,
+  "n_placebo": 203,
+  "period": "2006-10-04..2025-09-22 (DTS-dagar)",
+  "dts_dagar": 4765,
+  "holm_p": 0.0098,
+  "dom": "STÖDD"
+ },
+ "F3_K_DTS_63_252": {
+  "dagar_aktiva": 136,
+  "episoder": 6,
+  "AUC": 0.88,
+  "placebo_p": 0.0049,
+  "n_placebo": 202,
+  "period": "2006-10-04..2025-08-08 (DTS-dagar)",
+  "dom": "känslighet (ingen dom)"
+ },
+ "F4_TPU_daglig": {
+  "dagar_aktiva": 194,
+  "episoder": 6,
+  "AUC": 0.846,
+  "placebo_p": 0.0091,
+  "n_placebo": 109,
+  "period": "2016-01-01..2026-11-20",
+  "fonster": "t-5..t+1",
+  "holm_p": 0.0098,
+  "dom": "STÖDD"
+ },
+ "F4_K_TPU_framat": {
+  "dagar_aktiva": 194,
+  "episoder": 6,
+  "AUC": 0.841,
+  "placebo_p": 0.0182,
+  "n_placebo": 109,
+  "period": "2016-01-01..2026-11-20",
+  "fonster": "t..t+6",
+  "dom": "känslighet (ingen dom)"
+ },
+ "F5_TPU_manad_lokal": {
+  "period": "1970-01..2026-10",
+  "manader_aktiva": 13,
+  "episoder": 7,
+  "AUC": 0.95,
+  "placebo_p": 0.0015,
+  "n_placebo": 659,
+  "matt": "log(TPU) - median 36 föregående mån",
+  "holm_p": 0.0045,
+  "dom": "STÖDD"
+ },
+ "F5_K_TPU_manad_niva": {
+  "period": "1970-01..2026-10",
+  "manader_aktiva": 13,
+  "episoder": 7,
+  "AUC": 0.981,
+  "placebo_p": 0.0015,
+  "n_placebo": 659,
+  "matt": "nivå",
+  "dom": "känslighet (ingen dom)"
+ },
+ "A_WER_ar_deskriptiv": {
+  "lexikon": "outbreak|pandemic|flambée|épidémie|épidémique|pandémie|\\bepidemics?\\b(?!\\s+(meningitis|typhus|parotitis|keratoconjunctivitis|dropsy|hepatitis|ha?emorrhagic|cerebrospinal|louse|jaundice|polyarthritis|myalgia|encephalitis|influenza))",
+  "rubrik_uteslutna": "^\\s*(disease\\s+)?outbreak news|le point sur les épidémies|health emergencies programme",
+  "huvud_utan_rubrikposter": {
+   "2003": {
+    "andel": 0.0694,
+    "k": 10,
+    "n": 144,
+    "percentil_inom_period": 0.76,
+    "period": "1990..2014",
+    "ar_i_period": 25,
+    "status": "beroende (A väcks av WHO:s SARS-listor, samma rapportering som WER)"
+   },
+   "2020": {
+    "andel": 0.1077,
+    "k": 7,
+    "n": 65,
+    "percentil_inom_period": 0.727,
+    "period": "2015..2025",
+    "ar_i_period": 11,
+    "status": "oberoende serie (A från JHU CSSE), men samtidig, inte ledande"
+   }
+  },
+  "variant_med_rubrikposter_DON_dubblett": {
+   "2003": {
+    "andel": 0.1829,
+    "k": 30,
+    "n": 164,
+    "percentil_inom_period": 0.84,
+    "period": "1990..2014",
+    "ar_i_period": 25,
+    "status": "beroende (A väcks av WHO:s SARS-listor, samma rapportering som WER)"
+   },
+   "2020": {
+    "andel": 0.1077,
+    "k": 7,
+    "n": 65,
+    "percentil_inom_period": 0.818,
+    "period": "2015..2025",
+    "ar_i_period": 11,
+    "status": "oberoende serie (A från JHU CSSE), men samtidig, inte ledande"
+   }
+  },
+  "poster_per_ar_1990_2025": {
+   "1990": 248,
+   "1991": 213,
+   "1992": 194,
+   "1993": 195,
+   "1994": 204,
+   "1995": 188,
+   "1996": 174,
+   "1997": 165,
+   "1998": 171,
+   "1999": 167,
+   "2000": 169,
+   "2001": 166,
+   "2002": 142,
+   "2003": 144,
+   "2004": 160,
+   "2005": 131,
+   "2006": 125,
+   "2007": 100,
+   "2008": 68,
+   "2009": 89,
+   "2010": 76,
+   "2011": 88,
+   "2012": 72,
+   "2013": 82,
+   "2014": 72,
+   "2015": 95,
+   "2016": 81,
+   "2017": 79,
+   "2018": 73,
+   "2019": 89,
+   "2020": 65,
+   "2021": 80,
+   "2022": 62,
+   "2023": 60,
+   "2024": 59,
+   "2025": 44
+  },
+  "not_": "2 väckningar: deskriptiv, ingen dom, ingen rank. Årsvärde inkluderar månader efter väckningen.",
+  "dom": "OAVGJORT (deskriptiv)"
+ }
+}

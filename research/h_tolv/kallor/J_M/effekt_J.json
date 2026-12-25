@@ -1,0 +1,27 @@
+[
+  {
+    "axel": "J",
+    "state_id": "J",
+    "tecken": -1,
+    "median": 0.074,
+    "p10": 0.017,
+    "p90": 0.117,
+    "enhet": "procentenheter BNP på fyra kvartal per 1 procent av USA:s personinkomst (årstakt) i inlåning hos banker som stängts de senaste 365 dagarna",
+    "hogsta_alder_dagar": 45,
+    "matomrade": "USA. Banker och sparbanker i FDIC:s lista över stängda institut. Sparkassor försäkrade av FSLIC ingår först från 1980.",
+    "datastatus": "REVISED_EXPOST_PUBLICATION_LAG",
+    "etikett": "HARLEDD",
+    "kalla_url": "https://fraser.stlouisfed.org/files/docs/publications/frbnysr/frbny_sr176.pdf",
+    "kalla_sida": "s. 42 (pdf-sida 45), tabell 11, kolumn k=1. Nedre gränsen: s. 32 (pdf-sida 35), tabell 2 panel A, k=1.",
+    "citat": "Table 11: The Effect of Healthy Bank Failure on Real Activity … k=1 … -0.0485 … (0.0473) … -0.0995* … (0.0479) … where θc,t is the ratio of healthy failed bank deposits to county income.",
+    "omrakning": "1) Källan mäter nivån på länets reala personinkomst året efter stängningen (k=1), alltså ungefär fyra kvartal senare. Dosen är inlåningen i de stängda bankerna delad med länets personinkomst. 2) Två naturliga försök i Texas, friska dotterbanker som FDIC stängde: 1988 -0,0485 (medelfel 0,0473) och 1992 -0,0995 (0,0479). 3) Vägda med 1/medelfel i kvadrat: -0,0737 (0,0337). 4) Per 1 procent av inkomsten: 0,074 procent lägre inkomst. 5) Till hela landet: summan över länen av effekt gånger inlåning, delad med landets inkomst, blir effekten gånger landets andel. Det förutsätter inga spridningseffekter mellan län och att personinkomsten rör sig som BNP. 6) p90 = 0,0737 + 1,28 x 0,0337 = 0,117. Samma regel nedåt ger 0,031. p10 är i stället satt till 0,017, eget antagande: källans eget tal för alla stängda banker 1969-2002 (-0,0170) och Kandrac 2014 för 2008-2010 vid genomsnittlig koncentration (-0,0174). Dosen innehåller alla stängda banker, inte bara friska. Per 1 procent av affärsbankernas inlåning motsvarar talet ungefär 0,05 (0,01-0,08).",
+    "delar_kanal_med": [
+      "C",
+      "K",
+      "M",
+      "P+5"
+    ],
+    "dubbelrakningsregel": "Överskottsregeln mot C, samma dag: J räknas med max(0, 0,074 x dos_J - 1,7 x EBP över noll). Före C:s start 1973-04-15 visas J brutto, märkt 'överlapp ej prövat'; dosen är då högst 0,02.",
+    "nollans_betydelse": "Uppmätt: FDIC:s lista har ingen stängd bank de senaste 365 dagarna. Senast fram till 2023-03-10."
+  }
+]

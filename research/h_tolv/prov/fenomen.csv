@@ -1,0 +1,8 @@
+axel,fil,tecken,frekvens,form,fran,till,beskrivning,flytta_manader
+J,prov_J.csv,1,Q,niva,1984Q4,2026Q3,"andel banker med förlust, snitt av fyra kvartal (FDIC)",0
+H,prov_H_P.csv,1,Q,forandring,2011Q4,2026Q4,nettoandel storbanker som ser sämre likviditet i företagsobligationer (Feds enkät SCOOS),1
+VARD,,,,,,,Tobins q bygger på samma börsvärde som dosen. Inget fritt värderingsmått utan börskurs hittades.,0
+P3,prov_P3.csv,1,Q,niva,1969Q4,2025Q4,"fall i relativpriset på investeringsvaror, fyra kvartal (FRED PIRIC)",0
+P7,prov_P7.csv,1,Y,niva,1970,2025,"befolkning 15-64 år, tillväxt minus tioårssnitt (Världsbanken)",0
+P7N,prov_P7.csv,-1,Y,niva,1970,2025,"befolkning 15-64 år, tillväxt minus tioårssnitt (Världsbanken)",0
+M,prov_M_v2.csv,1,Q,forandring,2011Q3,2026Q3,"nettoandel handlare som skärper villkoren för lån mot säkerhet, haircuts och löptider (Feds enkät SCOOS)",1

@@ -1,0 +1,327 @@
+{
+ "h_lagst": {
+  "tal": 0.23,
+  "effekt_idag": -0.068,
+  "plats_idag": 5,
+  "dagar_med_rang": 473,
+  "dagar_etta": 0,
+  "dagar_topp2": 64,
+  "storsta": -0.5289,
+  "storsta_dag": "2020-03-25",
+  "T1": 0.30862570742819834,
+  "T2_utan_2020": 0.4802528503423697,
+  "T2_med_2020": 0.3338202426579164,
+  "T3": 1.0,
+  "T4": {
+   "2": {
+    "ratta": 8,
+    "av": 28,
+    "falska": 6,
+    "av_falska": 34
+   },
+   "3": {
+    "ratta": 9,
+    "av": 28,
+    "falska": 9,
+    "av_falska": 34
+   }
+  },
+  "tretton": {
+   "rader": 270556,
+   "olika_celler": 0,
+   "per_kolumn": {}
+  },
+  "kontroller_roda": [],
+  "kontroller_grona": 10,
+  "underlag_i_snitt": 14.92,
+  "ettan_byter": 0,
+  "tar_over": {},
+  "rang_id": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "O",
+   "P+1",
+   "P+4",
+   "P+6"
+  ],
+  "sista_dagen": [
+   {
+    "state_id": "B",
+    "assoc_12m_pp": -0.751,
+    "spread80_low_pp": -1.8774,
+    "spread80_high_pp": -0.3755,
+    "rank_abs_effect": 1.0
+   },
+   {
+    "state_id": "I",
+    "assoc_12m_pp": -0.2589,
+    "spread80_low_pp": -0.6903,
+    "spread80_high_pp": -0.1035,
+    "rank_abs_effect": 2.0
+   },
+   {
+    "state_id": "D",
+    "assoc_12m_pp": -0.1899,
+    "spread80_low_pp": -0.3798,
+    "spread80_high_pp": -0.0633,
+    "rank_abs_effect": 3.0
+   },
+   {
+    "state_id": "E",
+    "assoc_12m_pp": -0.0738,
+    "spread80_low_pp": -0.1136,
+    "spread80_high_pp": -0.0341,
+    "rank_abs_effect": 4.0
+   },
+   {
+    "state_id": "H",
+    "assoc_12m_pp": -0.068,
+    "spread80_low_pp": -0.44,
+    "spread80_high_pp": -0.068,
+    "rank_abs_effect": 5.0
+   },
+   {
+    "state_id": "J",
+    "assoc_12m_pp": -0.001,
+    "spread80_low_pp": -0.0029,
+    "spread80_high_pp": -0.0001,
+    "rank_abs_effect": 6.0
+   }
+  ]
+ },
+ "h_mitt": {
+  "tal": 0.72,
+  "effekt_idag": -0.215,
+  "plats_idag": 3,
+  "dagar_med_rang": 824,
+  "dagar_etta": 78,
+  "dagar_topp2": 287,
+  "storsta": -2.2069,
+  "storsta_dag": "2020-04-29",
+  "T1": 0.30862570742819834,
+  "T2_utan_2020": 0.47186972240452135,
+  "T2_med_2020": 0.32619809890149354,
+  "T3": 1.0,
+  "T4": {
+   "2": {
+    "ratta": 8,
+    "av": 28,
+    "falska": 6,
+    "av_falska": 34
+   },
+   "3": {
+    "ratta": 9,
+    "av": 28,
+    "falska": 8,
+    "av_falska": 34
+   }
+  },
+  "tretton": {
+   "rader": 270556,
+   "olika_celler": 0,
+   "per_kolumn": {}
+  },
+  "kontroller_roda": [],
+  "kontroller_grona": 10,
+  "underlag_i_snitt": 14.92,
+  "ettan_byter": 78,
+  "tar_over": {
+   "H": 78
+  },
+  "rang_id": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "O",
+   "P+1",
+   "P+4",
+   "P+6"
+  ],
+  "sista_dagen": [
+   {
+    "state_id": "B",
+    "assoc_12m_pp": -0.751,
+    "spread80_low_pp": -1.8774,
+    "spread80_high_pp": -0.3755,
+    "rank_abs_effect": 1.0
+   },
+   {
+    "state_id": "I",
+    "assoc_12m_pp": -0.2589,
+    "spread80_low_pp": -0.6903,
+    "spread80_high_pp": -0.1035,
+    "rank_abs_effect": 2.0
+   },
+   {
+    "state_id": "H",
+    "assoc_12m_pp": -0.215,
+    "spread80_low_pp": -0.44,
+    "spread80_high_pp": -0.068,
+    "rank_abs_effect": 3.0
+   },
+   {
+    "state_id": "D",
+    "assoc_12m_pp": -0.1899,
+    "spread80_low_pp": -0.3798,
+    "spread80_high_pp": -0.0633,
+    "rank_abs_effect": 4.0
+   },
+   {
+    "state_id": "E",
+    "assoc_12m_pp": -0.0738,
+    "spread80_low_pp": -0.1136,
+    "spread80_high_pp": -0.0341,
+    "rank_abs_effect": 5.0
+   },
+   {
+    "state_id": "J",
+    "assoc_12m_pp": -0.001,
+    "spread80_low_pp": -0.0029,
+    "spread80_high_pp": -0.0001,
+    "rank_abs_effect": 6.0
+   }
+  ],
+  "skillnad_mot_h_tolv_1_utanfor_p7": {
+   "rank_abs_effect": 26168,
+   "rank_among_rated": 26168,
+   "p_largest": 16503
+  },
+  "p7": {
+   "status": {
+    "UNKNOWN": 20812
+   },
+   "orsaker": {
+    "DIRECTION_NOT_KNOWABLE_FROM_DATA_PUBLISHED_THEN": 13300,
+    "PHENOMENON_MEASURE_NOT_INDEPENDENT": 7512
+   },
+   "rang": 0,
+   "kandidattal_lika_med_tidigare_effekt": true,
+   "kandidat_idag": -0.2146
+  },
+  "mot_v14": {
+   "dagar_ny_etta": 78
+  }
+ },
+ "h_hogst": {
+  "tal": 1.47,
+  "effekt_idag": -0.44,
+  "plats_idag": 2,
+  "dagar_med_rang": 1452,
+  "dagar_etta": 514,
+  "dagar_topp2": 1055,
+  "storsta": -4.9819,
+  "storsta_dag": "2020-04-29",
+  "T1": 0.30862570742819834,
+  "T2_utan_2020": 0.44053472962712686,
+  "T2_med_2020": 0.30082756276700245,
+  "T3": 1.0,
+  "T4": {
+   "2": {
+    "ratta": 8,
+    "av": 28,
+    "falska": 5,
+    "av_falska": 34
+   },
+   "3": {
+    "ratta": 9,
+    "av": 28,
+    "falska": 8,
+    "av_falska": 34
+   }
+  },
+  "tretton": {
+   "rader": 270556,
+   "olika_celler": 0,
+   "per_kolumn": {}
+  },
+  "kontroller_roda": [],
+  "kontroller_grona": 10,
+  "underlag_i_snitt": 14.92,
+  "ettan_byter": 514,
+  "tar_over": {
+   "H": 514
+  },
+  "rang_id": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "O",
+   "P+1",
+   "P+4",
+   "P+6"
+  ],
+  "sista_dagen": [
+   {
+    "state_id": "B",
+    "assoc_12m_pp": -0.751,
+    "spread80_low_pp": -1.8774,
+    "spread80_high_pp": -0.3755,
+    "rank_abs_effect": 1.0
+   },
+   {
+    "state_id": "H",
+    "assoc_12m_pp": -0.44,
+    "spread80_low_pp": -0.44,
+    "spread80_high_pp": -0.068,
+    "rank_abs_effect": 2.0
+   },
+   {
+    "state_id": "I",
+    "assoc_12m_pp": -0.2589,
+    "spread80_low_pp": -0.6903,
+    "spread80_high_pp": -0.1035,
+    "rank_abs_effect": 3.0
+   },
+   {
+    "state_id": "D",
+    "assoc_12m_pp": -0.1899,
+    "spread80_low_pp": -0.3798,
+    "spread80_high_pp": -0.0633,
+    "rank_abs_effect": 4.0
+   },
+   {
+    "state_id": "E",
+    "assoc_12m_pp": -0.0738,
+    "spread80_low_pp": -0.1136,
+    "spread80_high_pp": -0.0341,
+    "rank_abs_effect": 5.0
+   },
+   {
+    "state_id": "J",
+    "assoc_12m_pp": -0.001,
+    "spread80_low_pp": -0.0029,
+    "spread80_high_pp": -0.0001,
+    "rank_abs_effect": 6.0
+   }
+  ]
+ },
+ "brytpunkter_idag": {
+  "plats_2": 0.866,
+  "plats_1": 2.507
+ }
+}

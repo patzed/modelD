@@ -1,0 +1,123 @@
+{
+ "dagar": 20812,
+ "avvikelser": {
+  "dos": 0,
+  "effekt": 0,
+  "avdrag": 0,
+  "status": 0,
+  "plats": 0
+ },
+ "storsta_skillnad": 5e-05,
+ "dagar_med_lika_tal": 19,
+ "celler_med_avrundningsbrus": 0,
+ "dagar_med_okant_avdrag": {
+  "C": 1201,
+  "K": 0
+ },
+ "varden_fore_sin_klocka": 0,
+ "varianter_utan_agarregeln": {
+  "h_lagst": {
+   "H": {
+    "dagar_med_rang": 439,
+    "dagar_etta": 0,
+    "dagar_topp2": 67,
+    "storsta": -0.5289
+   },
+   "J": {
+    "dagar_med_rang": 4971,
+    "dagar_etta": 14,
+    "dagar_topp2": 27,
+    "storsta": -0.0626
+   }
+  },
+  "h_mitt": {
+   "H": {
+    "dagar_med_rang": 802,
+    "dagar_etta": 62,
+    "dagar_topp2": 348,
+    "storsta": -2.2069
+   },
+   "J": {
+    "dagar_med_rang": 4971,
+    "dagar_etta": 14,
+    "dagar_topp2": 27,
+    "storsta": -0.0626
+   }
+  },
+  "h_hogst": {
+   "H": {
+    "dagar_med_rang": 1226,
+    "dagar_etta": 367,
+    "dagar_topp2": 859,
+    "storsta": -4.9819
+   },
+   "J": {
+    "dagar_med_rang": 4971,
+    "dagar_etta": 14,
+    "dagar_topp2": 27,
+    "storsta": -0.0626
+   }
+  },
+  "h_mitt_k_lagst": {
+   "H": {
+    "dagar_med_rang": 953,
+    "dagar_etta": 124,
+    "dagar_topp2": 367,
+    "storsta": -2.2069
+   },
+   "J": {
+    "dagar_med_rang": 5018,
+    "dagar_etta": 14,
+    "dagar_topp2": 27,
+    "storsta": -0.0687
+   }
+  },
+  "h_mitt_k_hogst": {
+   "H": {
+    "dagar_med_rang": 774,
+    "dagar_etta": 62,
+    "dagar_topp2": 320,
+    "storsta": -2.2069
+   },
+   "J": {
+    "dagar_med_rang": 4971,
+    "dagar_etta": 14,
+    "dagar_topp2": 27,
+    "storsta": -0.0596
+   }
+  },
+  "h_mitt_k_utan_2008_14": {
+   "H": {
+    "dagar_med_rang": 967,
+    "dagar_etta": 125,
+    "dagar_topp2": 418,
+    "storsta": -2.2069
+   },
+   "J": {
+    "dagar_med_rang": 5018,
+    "dagar_etta": 14,
+    "dagar_topp2": 27,
+    "storsta": -0.0696
+   }
+  },
+  "h_mitt_storsta_av_c_och_k": {
+   "H": {
+    "dagar_med_rang": 966,
+    "dagar_etta": 97,
+    "dagar_topp2": 348,
+    "storsta": -2.2069
+   },
+   "J": {
+    "dagar_med_rang": 4971,
+    "dagar_etta": 14,
+    "dagar_topp2": 27,
+    "storsta": -0.063
+   }
+  }
+ },
+ "dagar_med_K_avdrag": {
+  "H": 1076,
+  "J": 12014,
+  "H_med_rang": 183
+ }
+}

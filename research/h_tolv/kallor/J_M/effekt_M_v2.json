@@ -1,0 +1,27 @@
+[
+  {
+    "axel": "M",
+    "state_id": "M",
+    "tecken": -1,
+    "median": 0.2,
+    "p10": 0.04,
+    "p90": 0.6,
+    "enhet": "procentenheter BNP på fyra kvartal per procentenhet räntegap (företagscertifikat minus statsskuldväxlar) över gapets tioårsmedian",
+    "hogsta_alder_dagar": 45,
+    "matomrade": "USA. Bara priset på kort marknadsfinansiering utan säkerhet. Belåning, haircuts, marginalsäkerheter och tvångsavveckling mäts inte. Företagscertifikat med högsta betyg från icke-finansiella bolag, sex månader till och med augusti 1997, därefter tre månader. Effekten är skattad på januari 1973 till juni 2015. Dagar utanför den perioden är en framskrivning.",
+    "datastatus": "MARKET_UNREVISED",
+    "etikett": "GROV",
+    "kalla_url": "https://sites.rutgers.edu/darius-palia/wp-content/uploads/sites/218/2021/06/Article_AER_June_2021.pdf",
+    "kalla_sida": "Talen: figur 5, s. 1865 (pdf-sida 21), ES-stöten, raderna ES (första månaden) och IP (månad 12), avlästa ur vektorgrafiken. Citatet: s. 1864 (pdf-sida 20).",
+    "citat": "The ES shock, in contrast, begins with a shock to the interbank lending rate of comparable magnitude to the impulse following a monetary policy shock, a significant long-term contraction in household credit, and a modestly significant short-term output contraction.",
+    "omrakning": "1) En ES-stöt höjer räntegapet eurodollar minus statsskuldväxel med 0,176 procentenheter och sänker industriproduktionen 0,147 % efter tolv månader (68 %: 0,051 till 0,252. 90 %: -0,004 till 0,319), alltså 0,83 % per procentenhet. 2) Dosen är en nivå och inte en ny stöt. Enligt källans impulssvar kommer 38 % av gapets rörelser från ES-stötar och 50 % från penningpolitiken (B). Bara ES-stötarnas del räknas: 0,35 % industriproduktion per procentenhet gap (0,22 till 0,65 i källans perioder 1973-2010, 0,03 för 2011-2015). Egen räkning på figur 1-4 och tabell 4. 3) Industriproduktion till BNP: 0,39 (0,21 till 0,53). Lutningen i diagram 3, s. 7, New York Fed, Current Issues 15:7 (2009), 244 kvartal. Lägst: New York Fed, Staff Report 615, figur 5 och 6, s. 35-36. Högst: Stock och Watson 2012, tabell 4, s. 101. 4) En procentenhet dos motsvarar 1,80 procentenheter i samma dosregel på källans räntegap (0,61 till 2,94 mellan perioder), FRED 1979-2016. 0,35 x 0,39 x 1,80 = 0,25. Med alla spann ihopräknade 0,24 (0,04 till 0,58), avrundat till 0,2 (0,04 till 0,6). Fördelningens form i steg 2-4 är eget antagande. Vore hela dosen en ny ES-stöt blir talet 0,5 (0,09 till 1,2). Det används inte, för då räknas B två gånger.",
+    "delar_kanal_med": [
+      "C",
+      "J",
+      "K",
+      "P+5"
+    ],
+    "dubbelrakningsregel": "Överskottsregeln, samma dag: M räknas med max(0, 0,2 x dos_M minus det största av C:s, K:s och J:s effekt). P+5 har motsatt tecken och dras inte av. Styrräntan (B) dras inte av en gång till, eftersom bara ES-stötarnas del av gapet är med i talet. Före 1973-04-15, då C saknas, visas M brutto och märks 'överlapp ej prövat'.",
+    "nollans_betydelse": "Uppmätt: räntegapet är inte större än sin egen median för de senaste tio åren, räknad på värden som var kända då."
+  }
+]

@@ -1,0 +1,48 @@
+     axel state_id  tecken  median     p10     p90  etikett   avdrag  villkorad  noll_galler                                                        orsak
+0       J        J      -1  0.0410  0.0050  0.1200     GROV      C;K          0            0                                                             
+1       H        H      -1  0.7200  0.2300  1.4700  HARLEDD    C;K;J          0            0                                                             
+2    VARD        G      -1  0.0005 -0.0013  0.0022     GROV        L          1            1                               SIGN_OF_EFFECT_NOT_ESTABLISHED
+3      P3      P+3       1  0.3000 -0.1000  0.7000     GROV                   0            0                                                             
+4      P5      P+5       1     NaN     NaN     NaN   SAKNAS                   0            0  NET_EFFECT_OF_LOW_DEBT_SERVICE_AND_WEAK_BORROWING_NEAR_ZERO
+5      P7      P+7       1  0.6000  0.2000  1.0000     GROV                   0            0                                                             
+6     P7N      P+7      -1  0.6000  0.2000  1.0000     GROV                   0            0                                                             
+7       M        M      -1  0.3000  0.0000  1.0000     GROV  C;K;J;H          0            0                                                             
+8   PSTOP        P      -1     NaN     NaN     NaN   SAKNAS                   0            1            DIRECT_LOSS_BELOW_0.01_PP_NOT_SEPARABLE_FROM_ZERO
+9      P2      P+2       1     NaN     NaN     NaN   SAKNAS                   0            0             NO_DEFENSIBLE_EFFECT_SIZE_FOR_SMALL_IMPROVEMENTS
+10    P2N      P+2      -1     NaN     NaN     NaN   SAKNAS                   0            0               NO_DEFENSIBLE_EFFECT_SIZE_WITHIN_FOUR_QUARTERS
+11     P8      P+8       1     NaN     NaN     NaN   SAKNAS                   0            0                               SIGN_OF_EFFECT_NOT_ESTABLISHED
+   axel            fil tecken frekvens        form    fran    till
+0     J     prov_J.csv      1        Q        niva  1984Q4  2026Q3
+1     H   prov_H_P.csv      1        Q  forandring  2011Q4  2026Q4
+2  VARD                                                           
+3    P3    prov_P3.csv      1        Q        niva  1969Q4  2025Q4
+4    P7    prov_P7.csv      1        Y        niva    1970    2025
+5   P7N    prov_P7.csv     -1        Y        niva    1970    2025
+6     M  prov_M_v2.csv      1        Q  forandring  2011Q3  2026Q3
+dd4d835f44d1204d7026bee8a9848fc002ed4dd2f930148d94eeb6b36166f020 J_M/effekt_J.json
+c6c0c282d05405180153a2ffae451967682d4af3ce1e53270dea9b5facdd1299 RATTAT/dos_J.csv
+10e8c4840bce24d8a41442d70e1f62e7745ba49821dd4017dd126074d483c676 J_M/prov_J.csv
+450e34ed32df77d97c9eea1398c1a7cd41f2b533d0a514eb9c51ed40b31d7b77 H_P/effekt_H_P.json
+3c85f5ed5e6a20bb6fb67a7de67ff8f2d0c7ea3533931141f40e05384f3a6341 RATTAT/dos_H.csv
+5c010cee02a9ebc8a9a4a4555a6934bdcef3279cecc6fc7c74682a57a438d746 H_P/prov_H_P.csv
+29d8452ad2168d34a02a20db8b50859ca14af2efaaa2b989de8c7f882374404b G_GFIN/effekt_VARD.json
+beacfe7b039853465c34150d4d104e46be1f3da70a58c48dcfdd87dcbc28d6f5 RATTAT/dos_VARD.csv
+09b7c6168e1902dfecf467e87436ed657f84c04b5d41f41c2c43127f8a84e2f1 P3_P8/effekt_P3.json
+876484ffed13d87d09e7857c78135cc6cb656620ce71ad027b05247f644b2398 RATTAT/dos_P3.csv
+30bb3e112ad0bbd79a68a480b2f751ec9825276012f8a66413e6603d61bc2aa3 P3_P8/prov_P3.csv
+550b445f71002a89142aad19c52137b9f82407515abc1a69a610c5354764ae47 P5_P7/effekt_P5.json
+012a695f176dc854ac3ea7484df66568e2eedcb8faa3afc0c1c5a32ad812d99d RATTAT/dos_P5.csv
+1c2af20c6b6247920aafc9045757c8fb0b33a78654a97f20daa71725e86c086e P5_P7/effekt_P7.json
+7f175de2a2d38bd09fd262486d4edfb48f570d4a85cc0f9f7b92086420ed1186 RATTAT/dos_P7.csv
+944467f8840eb8bc13f971c972bc9e03676a6847767291c5d4b80b913ce1b7f5 P5_P7/prov_P7.csv
+8e24ba8b86237be93c3d19b79700104de031b217f8c3a852b852fca2ba15b016 J_M/effekt_M_v2.json
+bf9a9b5a1608c57f556d3ce49c0fab8f96413b8a6d4a53d5164cc62ad85cdfd9 RATTAT/dos_M.csv
+3dc9445b6ed29f4859e5be7b60d483e0f714b1410fe2f75cac86652994b91dd0 J_M/prov_M_v2.csv
+9a2099cbd6120da42535f01dfa34528e8ba622a3774ea7e4576717031731aa36 H_P/dos_H_P.csv
+02dc9357625e43ba00ffbceee9e7e386d094abfb5b2bb557f9b1f865680bd340 N_P2/effekt_P2.json
+20c0f7bce3e38644f403ce10edef064783de23c6dc8c2687e6dff25203014c42 RATTAT/dos_P2.csv
+9b1313acfc6e6161bca933927e00d81ce95bb4a82543bbdd2cfb46c92eda48dd P3_P8/effekt_P8.json
+3f8451fd81938e7283732fa43879b26e686b472ea0a0124228721629382e3b49 RATTAT/dos_P8.csv
+8e657fdd7cb8088a1bb1c34b46178b9e02913085c9677f3b917eef5bc24ed694 ut/nya_axlar.csv
+646fbd98249db8969cad0dca486784b9180f6314fe980c89a15008dd4a4befd4 ut/doser_nya.csv
+0ee2721866356598e7c81e5fb6e244101ebf669c1269f47df3e57f1ac5e71aa2 ut/fenomen.csv

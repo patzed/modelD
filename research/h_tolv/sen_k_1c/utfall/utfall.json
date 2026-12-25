@@ -1,0 +1,99 @@
+{
+ "regler": {
+  "1. Motorn utan H, J och de andra nya ger väljaren v1.5 tecken för tecken": true,
+  "2. Motorns egna kontroller är gröna för H:s alla tre tal": true,
+  "3. De tretton är lika med V063 i alla fält och platsregeln ger V063:s egna platser": true,
+  "4. Pandemin ligger först alla 325 dagar": true,
+  "5. H och J har samma dos, bruttoeffekt och klocka som i 1b": true,
+  "6. Ingen annan ny får plats": true,
+  "7. Den fristående omräkningen ger samma H och J": true,
+  "8. T2 utan pandemin är minst 0.456": true
+ },
+ "valjarprov": {
+  "v1.5/V063": {
+   "T1": 0.3086,
+   "T2": 0.5058,
+   "T2_med_pandemin": 0.348,
+   "T3": 1.0,
+   "T4": {
+    "2": [
+     8,
+     28,
+     6,
+     34
+    ],
+    "3": [
+     9,
+     28,
+     9,
+     34
+    ]
+   }
+  },
+  "h_lagst": {
+   "T1": 0.3086,
+   "T2": 0.5058,
+   "T2_med_pandemin": 0.348,
+   "T3": 1.0,
+   "T4": {
+    "2": [
+     8,
+     28,
+     6,
+     34
+    ],
+    "3": [
+     9,
+     28,
+     9,
+     34
+    ]
+   }
+  },
+  "h_mitt": {
+   "T1": 0.3086,
+   "T2": 0.4949,
+   "T2_med_pandemin": 0.3384,
+   "T3": 1.0,
+   "T4": {
+    "2": [
+     8,
+     28,
+     6,
+     34
+    ],
+    "3": [
+     9,
+     28,
+     8,
+     34
+    ]
+   }
+  },
+  "h_hogst": {
+   "T1": 0.3086,
+   "T2": 0.4686,
+   "T2_med_pandemin": 0.317,
+   "T3": 1.0,
+   "T4": {
+    "2": [
+     8,
+     28,
+     5,
+     34
+    ],
+    "3": [
+     9,
+     28,
+     8,
+     34
+    ]
+   }
+  }
+ },
+ "serie_sha256": {
+  "h_lagst": "ac89c45dd7d9e8df9186cf5a1b403e0ddc829797633bf832afed726d38d56d91",
+  "h_mitt": "7428acb6fdcac44cd3d5ccc2b772e8716f42b93c8dd5b8b2f8868f8fd535d063",
+  "h_hogst": "9e77a448b46f9d485ffd59f6948c14a1f2aaefa8ce6b4f7cd4d5e5a4339879f6"
+ }
+}

@@ -1,0 +1,90 @@
+rad|källa|rekonstruerat|sidans_datum|max_textdatum|titel
+OK | urlname_dmy | 2015-05-17 | 2015-05-17 | - | 17-may-2015-mers-saudi-arabia-en | Middle East respiratory syndrome coronavirus – Sau
+OK | urlname_ymd | 2003-08-14 | 2003-08-14 | 2003-08-14 | 2003_08_14a-en | Legionellosis in France
+OK | urlname_ymd | 2000-02-16 | 2000-02-16 | 2000-02-16 | 2000_02_16-en | 2000 - Meningococcal meningitis in Central African
+OK | urlname_dmy | 2015-11-26 | 2015-11-26 | - | 26-november-2015-iraq-cholera-en | Cholera – Iraq
+OK | urlname_ymd | 2004-06-22 | 2004-06-22 | 2004-06-22 | 2004_06_22-en | Ebola haemorrhagic fever in south Sudan - update 7
+OK | urlname_ymd | 2014-09-06 | 2014-09-06 | 2014-09-06 | 2014_09_06_polio-en | Poliovirus in Cameroon – update
+OK | urlname_dmy | 2015-12-15 | 2015-12-15 | 2015-12-08 | 15-december-2015-microcephaly-brazil-en | Microcephaly – Brazil
+OK | urlname_dmy | 2016-06-14 | 2016-06-14 | 2016-06-02 | 14-june-2016-chikungunya-usa-en | Chikungunya – United States of America
+OK | urlname_ymd | 2002-09-03 | 2002-09-03 | 2002-09-03 | 2002_09_03a-en | 2002 - West Nile virus in the United States Update
+OK | urlname_ymd | 2011-05-18 | 2011-05-18 | 2011-05-18 | 2011_05_18-en | Ebola  in Uganda
+OK | urlname_ymd | 2000-04-27 | 2000-04-27 | 2000-04-27 | 2000_04_27a-en | 2000 - Tularemia in Kosovo - Update
+OK | urlname_ymd | 2003-03-18 | 2003-03-18 | 2003-03-18 | 2003_03_18-en | Severe Acute Respiratory Syndrome (SARS) multi-cou
+OK | urlname_ymd | 2009-05-15 | 2009-05-15 | 2009-05-15 | 2009_05_15a-en | Avian influenza - situation in Egypt - update 15
+OK | urlname_ymd | 2003-02-27 | 2003-02-27 | 2003-02-27 | 2003_02_27a-en | Influenza A(H5N1) in Hong Kong Special Administrat
+OK | urlname_dmy | 2014-10-29 | 2014-10-29 | 2014-10-29 | 29-october-2014-avian-influenza-en | Human infection with avian influenza A(H7N9) virus
+OK | urlname_ymd | 2005-03-24 | 2005-03-24 | 2005-03-24 | 2005_03_24-en | Meningococcal disease in Chad
+OK | urlname_ymd | 2000-03-21 | 2000-03-21 | 2000-03-21 | 2000_03_21-en | 2000 - Viral haemorrhaigc fever/Marburg in Democra
+OK | urlname_ymd | 1997-11-14 | 1997-11-14 | - | 1997_11_14b-en | 1997 - Monkeypox in the Democratic Republic of the
+OK | urlname_ymd | 2013-08-28 | 2013-08-28 | 2013-08-28 | 2013_08_28-en | Middle East respiratory syndrome coronavirus (MERS
+OK | urlname_ymd | 2000-07-26 | 2000-07-26 | 2000-07-26 | 2000_07_26-en | 2000 - Imported case of Lassa fever in The Netherl
+OK | who_web_timestamp | 2014-03-11 | 2014-03-11 | 2014-02-20 | 2014DON011 | Middle East respiratory syndrome coronavirus - Sau
+OK | who_web_timestamp | 2024-08-22 | 2024-08-22 | 2024-08-17 | 2024-DON528 | Mpox – African Region
+OK | who_web_timestamp | 2008-09-29 | 2008-09-29 | 2008-09-28 | 2008DON068 | Cholera - Iraq
+OK | who_web_timestamp | 2005-05-30 | 2005-05-30 | - | 2005DON117 | Poliomyelitis - Yemen
+OK | who_web_timestamp | 2007-03-15 | 2007-03-15 | 2007-03-15 | 2007_3_15a-en | Meningococcal disease in Sudan - update
+OK | who_web_timestamp | 2025-05-28 | 2025-05-28 | 2025-05-18 | 2025-DON572 | COVID-19 - Global Situation
+OK | who_web_timestamp | 2025-04-17 | 2025-04-17 | 2025-04-02 | 2025-DON564 | Avian Influenza A(H5N1) - Mexico
+OK | who_web_timestamp | 2022-05-16 | 2022-05-16 | 2022-05-07 | 2022-DON381 | Monkeypox - United Kingdom of Great Britain and No
+OK | who_web_timestamp | 2019-11-07 | 2019-11-07 | 2019-11-05 | 2019-DON204 | Ebola virus disease – Democratic Republic of the C
+OK | who_web_timestamp | 2019-03-14 | 2019-03-14 | 2019-03-12 | 2019-DON137 | Ebola virus disease – Democratic Republic of the C
+
+Poster med datum i text senare än publiceringsdatum: 71 av 3217
+ varav >2 dagar senare: 49
+   ('2007-02-20', '2008-02-20', 365, '2007_02_20b-en', 'End of Ebola outbreak in Uganda')
+   ('2012-12-03', '2013-12-03', 365, '2012_12_03-en', 'Yellow fever in Sudan - update')
+   ('1997-01-02', '1997-12-30', 362, '1997_01_02-en', '1997 - Ebola haemorrhagic fever in Gabon (new outb')
+   ('1997-01-31', '1997-12-13', 316, '1997_01_31b-en', '1997 - Bubonic Plague in Zambia')
+   ('1997-01-08', '1997-11-13', 309, '1997_01_08-en', '1997 - Ebola haemorrhagic fever in Gabon (new outb')
+   ('1997-04-15', '1997-11-30', 229, '1997_04_15a-en', '1997 - Cholera in Somalia')
+   ('1997-03-21', '1997-10-25', 218, '1997_03_21c-en', '1997 - Monkeypox in the Democratic Republic of the')
+   ('1997-03-28', '1997-10-17', 203, '1997_03_28-en', '1997 - Medical Impact of Use of Antimicrobial drug')
+   ('2003-02-02', '2003-04-02', 59, '2003_02_02a-en', 'Severe Acute Respiratory Syndrome (SARS) -  multi-')
+   ('2005-08-25', '2005-09-27', 33, '2005_08_25a-en', 'Poliomyelitis in Indonesia - update 13')
+   ('2014-07-02', '2014-07-27', 25, '2014_07_02_mers-en', 'Middle East respiratory syndrome coronavirus (MERS')
+   ('2017-06-07', '2017-07-02', 25, '07-june-2017-hepatitis-a-en', 'Hepatitis A outbreaks mostly affecting men who hav')
+   ('2017-11-15', '2017-12-07', 22, '15-november-2017-marburg-uganda-kenya-en', 'Marburg virus disease – Uganda and Kenya')
+   ('2009-01-11', '2009-01-31', 20, '2009_01_11-en', 'Avian influenza – situation in Viet Nam - update')
+   ('2007-02-07', '2007-02-26', 19, '2007_02_07a-en', 'Poliomyelitis in Chad')
+   ('1996-11-12', '1996-11-30', 18, '1996_11_12b-en', '1996 - Dengue haemorrhagic fever in India')
+   ('2014-11-14', '2014-12-02', 18, '14-november-2014-polio-en', 'Poliovirus in South Sudan and Madagascar')
+   ('2014-04-17', '2014-05-01', 14, '2014_4_17polio-en', 'Update on polio in central Africa - polio confirme')
+   ('2024-04-10', '2024-04-24', 14, '2024-DON513', 'Rabies')
+   ('2011-11-24', '2011-12-07', 13, '2011_11_24-en', 'Influenza like illness in the United States of Ame')
+   ('2009-01-14', '2009-01-26', 12, '2009DON046', 'Yellow fever - Guinea')
+   ('2019-11-28', '2019-12-10', 12, '2019-DON213', 'Lassa Fever – The Netherlands (ex –Sierra Leone)')
+   ('2020-05-07', '2020-05-19', 12, '2020-DON272', 'Ebola virus disease – Democratic Republic of the C')
+   ('2014-03-21', '2014-04-01', 11, '2014_3_21polio-en', 'Polio outbreak in the Middle East - update')
+   ('2008-11-03', '2008-11-13', 10, '2008_11_03-en', 'Yellow fever in Burkina Faso')
+
+web_timestamp-rader per år: [('1998', 4), ('1999', 6), ('2000', 15), ('2001', 15), ('2002', 16), ('2003', 37), ('2004', 15), ('2005', 26), ('2006', 21), ('2007', 18), ('2008', 7), ('2009', 17), ('2010', 12), ('2011', 3), ('2012', 6), ('2013', 10), ('2014', 19), ('2015', 3), ('2017', 2), ('2018', 6), ('2019', 91), ('2020', 75), ('2021', 37), ('2022', 74), ('2023', 68), ('2024', 46), ('2025', 40), ('2026', 47)]
+web-datum == API-datum i 2021/2024 (möjlig migrering kvar): 74
+   2021-03-17 2021-DON314 2021-DON314 min/max text: ('2021-02-02', '2021-02-02') Middle East respiratory syndrome coronavirus 
+   2021-03-26 circulating-vaccine-derived-poliovirus-type-2-global-update 2021-DON315 min/max text: ('2020-11-22', '2021-03-08') Circulating vaccine-derived poliovirus type 2
+   2021-04-14 2021-DON317 2021-DON317 min/max text: ('2021-01-01', '2021-03-11') Middle East respiratory syndrome coronavirus 
+   2021-05-04 2021-DON325 2021-DON325 min/max text: ('2021-02-07', '2021-05-03') Ebola virus disease- Democratic Republic of t
+   2021-06-10 human-infection-with-avian-influenza-a(h10n3)-china 2021-DON326 min/max text: ('2021-04-23', '2021-05-31') Human infection with avian influenza A(H10N3)
+   2021-06-11 monkeypox---united-kingdom-of-great-britain-and-northern-ireland-ex-nigeria 2021-DON327 min/max text: ('2021-05-08', '2021-05-25') Monkeypox - United Kingdom of Great Britain a
+   2021-06-19 2021-DON328 2021-DON328 min/max text: ('2021-01-15', '2021-06-19') Ebola virus disease – Guinea
+   2021-07-08 monkeypox---united-kingdom-of-great-britain-and-northern-ireland 2021-DON329 min/max text: ('2021-06-11', '2021-06-15') Monkeypox - United Kingdom of Great Britain a
+   2021-07-27 monkeypox---the-united-states-of-america 2021-DON330 min/max text: ('2021-07-17', '2021-07-17') Monkeypox - the United States of America
+   2021-08-09 2021-DON331 2021-DON331 min/max text: ('2021-08-02', '2021-08-06') Marburg virus disease - Guinea
+   2021-08-17 2021-DON333 2021-DON333 min/max text: ('2021-07-31', '2021-07-31') Middle East respiratory syndrome coronavirus 
+   2021-09-17 marburg-virus-disease---guinea 2021-DON335 min/max text: ('2021-08-03', '2021-09-16') Marburg virus disease - Guinea
+   2021-09-20 2021-DON334 2021-DON334 min/max text: ('2021-09-18', '2021-09-18') Meningitis - Democratic Republic of the Congo
+   2021-09-24 nipah-virus-disease---india 2021-DON337 min/max text: ('2021-09-04', '2021-09-04') Nipah virus disease - India
+   2021-10-01 plague---madagascar 2021-DON338 min/max text: ('2021-08-29', '2021-09-15') Plague - Madagascar
+
+DonId-år != datum-år: 11
+   ('2006-02-13', '2007DON086', '2007DON086')
+   ('2010-01-08', '1997DON00012', '2010_01_08a-en')
+   ('2016-01-21', '2013DON314', '21-january-2016-gbs-el-salvador-en')
+   ('2016-03-14', '2017DON279', '14-march-2016-chikungunya-argentina-en')
+   ('2017-12-19', '2012-DON9', '19-december-2017-mers-saudi-arabia-en')
+   ('2017-12-22', '2013-DON11', '22-december-2017-mers-cov-united-arab-emirates-en')
+   ('2018-01-12', '2015-DON8', '12-january-2018-cholera-tanzania-en')
+   ('2018-01-22', '2017-DON14', '22-january-2018-yellow-fever-brazil-en')
+   ('2022-01-14', '2021-DON354', 'influenza-a-(h5)---united-kingdom-of-great-britain-and-northern-ireland')
+   ('2023-01-03', '2022-DON431', '2022-DON431')
+   ('2023-02-09', '2022-DON435', '2022-DON435')

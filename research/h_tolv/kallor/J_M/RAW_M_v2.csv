@@ -1,0 +1,40 @@
+fil,webbadress,hämtad,sha256
+raw/fed/cp_about.htm,https://www.federalreserve.gov/releases/cp/about.htm,2026-12-24,f00cd6f8b199ee5ffdc9bb266be2f35d771538350215688871264b03a6e61429
+raw/fed/feds_note_20200717_goldberg.html,https://www.federalreserve.gov/econres/notes/feds-notes/dealer-inventory-constraints-during-covid-19-pandemic-evidence-from-treasury-market-broader-implications-20200717.html,2026-12-24,27c17caeae861f8898b6f906a644c805251691409f295511050f094b0d138b7a
+raw/fred/CP3M.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CP3M,2026-12-24,60dce9d34d7bced8b7179d92acda676dd245e682bb697e142379cf17376b68ac
+raw/fred/CP6M.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CP6M,2026-12-24,aeea81d30379b606b2c604ebf34a392810a066573d906af12d7cbd7a69b1a71b
+raw/fred/CPF3M.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPF3M,2026-12-24,a1e56fc63f8eae3c9eb5369666611f5ba28b145eeca63fc4f6368195ca38927c
+raw/fred/CPN3M.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPN3M,2026-12-24,6c856c3d65445ff42d57a7572c21dac198503268e4a8d1cda4c8f3a76bfba82f
+raw/fred/CTQ05ECNR.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CTQ05ECNR,2026-12-24,067b45e611fcd9e6b269838d4bffd101df12d996342864f1f15f6ccc7a6362d2
+raw/fred/CTQ05ECNR_sida.html,https://fred.stlouisfed.org/series/CTQ05ECNR,2026-12-24,2accfb15df4d7f28ac31418043e7e240028c33fa3a41e34451b64101d80ba5da
+raw/fred/CTQ05ESNR.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CTQ05ESNR,2026-12-24,516616e8d367101caf844cfa8bdc3778089f2eb11337f7c9e52f6a8e21104bc7
+raw/fred/CTQ05ESNR_sida.html,https://fred.stlouisfed.org/series/CTQ05ESNR,2026-12-24,00b50864dbc755411f6b5f20fcd1c23b40e5b5270657c12f9cb9e51de12db9e7
+raw/fred/CTQ05RBUNR.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CTQ05RBUNR,2026-12-24,3ed2fa8ceeccd2c1d4d22467843ac770c89d580265b51543f0c8c434e72e4504
+raw/fred/CTQ05RBUNR_sida.html,https://fred.stlouisfed.org/series/CTQ05RBUNR,2026-12-24,03bba959c2a6ba05b28ec8780e04a0e0be9d1305df087b4c5f7afc9c570a8b4a
+raw/fred/CTQ05TCNR.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CTQ05TCNR,2026-12-24,827159bf14450a63a488a2f0073d5d56a94fb6ac71920979283195e56ff7bd94
+raw/fred/CTQ05TCNR_sida.html,https://fred.stlouisfed.org/series/CTQ05TCNR,2026-12-24,b94a585e33e9562a126fb52519e8d6a8d4d8248b1a40094442930027ef98e1eb
+raw/fred/CTQ05TSNR.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CTQ05TSNR,2026-12-24,e503d934578219f09224561b69af39c8939de6b10db7f181293937de9b331bff
+raw/fred/CTQ05TSNR_sida.html,https://fred.stlouisfed.org/series/CTQ05TSNR,2026-12-24,b0e38cbb74d99dc2a23d8addb29931918a2073da2c9b3b9901fd2513e125bd17
+raw/fred/DCPF1M.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCPF1M,2026-12-24,974151e5dc96e03ecf9c42fd6c2f16be861988ac2e1ffbecb45ddd34b4360be6
+raw/fred/DCPF3M.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCPF3M,2026-12-24,87ae5a299f63361df2370468b0f3694fc1293160dff0c6102c826dd30af51b00
+raw/fred/DCPN2M.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCPN2M,2026-12-24,e9bd330b7d64fa97b25aa82e771550d1068f8c24cbe2774dddb5bf24bee34961
+raw/fred/DCPN30.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCPN30,2026-12-24,3668814f8556e052187247784c106f863682cc5a5bccd5302c4eabd2723a0408
+raw/fred/DCPN3M.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCPN3M,2026-12-24,34147a92689911ee0ee01a0ccda71a9e78a8cd677d791f386a51d03046b2bfac
+raw/fred/DED3.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DED3,2026-12-24,728e60617d412698befe676093669e95a7eb7de4c843dc8dd4ed2e32c3a14227
+raw/fred/DTB3.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3,2026-12-24,f7152541c16f76ff208c74ab162e93c6492c698dba2582a4aa54433df23b2fb5
+raw/fred/DTB4WK.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB4WK,2026-12-24,ea75a3915342953afeadc5bbf2b313f65cb3afe46f93039824c84a839a924205
+raw/fred/H15H0RIFSPPCM03NB.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=H15H0RIFSPPCM03NB,2026-12-24,0eae087d38c4053068198b3baf6e19f6f57482f5027602727739be0373282ee4
+raw/fred/H15H0RIFSPPFM03NB.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=H15H0RIFSPPFM03NB,2026-12-24,ad92605b79d58f626234302a123c97140b66f4920fa36b0c471a0f4ab8798002
+raw/fred/MED3.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=MED3,2026-12-24,d6c5e8f8d97cb824762537cc24f946aa4588c42a7f3c2789e100e2cb0b124433
+raw/fred/RIFSPPAAAD30NB.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=RIFSPPAAAD30NB,2026-12-24,a989122b2b288908e000522572ef7dc2d18b769b0bc4534132689319c8f1ea44
+raw/fred/RIFSPPAAAD90NB.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=RIFSPPAAAD90NB,2026-12-24,6dc1c451eeab8dd1b12be9e5c1f030c98344dcc466257145a34fc952155abc60
+raw/fred/RIFSPPNA2P2D30NB.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=RIFSPPNA2P2D30NB,2026-12-24,c947156e677285003871b0c138a4ccda1652879256ed752bb92e49ad5bd99e20
+raw/fred/RIFSPPNA2P2D90NB.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=RIFSPPNA2P2D90NB,2026-12-24,849c077e6f3091ebc036efd7e2871c540b2638fc8624e4b539bb55fa206335da
+raw/fred/RIFSPPNAAD07NB.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=RIFSPPNAAD07NB,2026-12-24,a7dbd849bb93595aaa8b2f2321cdeeadad34c0448ca7dffa4c9feee21c76daa9
+raw/fred/TB3MS.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=TB3MS,2026-12-24,276cea746442ecdea400333337901c0c566676a3b8e1626db2f6700ab2932f91
+raw/fred/TB6MS.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=TB6MS,2026-12-24,7218bdc78d25030c0c488502204940f5ea50145dcfcc53f6544b1608b2124f9c
+raw/nyfed/ci15-7.pdf,https://www.newyorkfed.org/medialibrary/media/research/current_issues/ci15-7.pdf,2026-12-24,fd58555e25dc36975526c6cf07e69e4e5ca716003fefee56960ed6bbdf269c09
+raw/nyfed/ci15-7.txt,ur ci15-7.pdf med pdftotext -layout,2026-12-24,ac2bae759171f219dd3834963432c37439d63b70f7d4d8da942dcb0cdfcba512
+raw/sw2012/2012a_Stock.pdf,https://www.brookings.edu/wp-content/uploads/2012/03/2012a_Stock.pdf,2026-12-24,11fc9a9e07df6c784400b0539dce7a45b15b90b79deb3849d28ebdfa71309e5b
+raw/sw2012/2012a_Stock.txt,ur 2012a_Stock.pdf med pdftotext -layout,2026-12-24,b9490b7e7fb2dfd953b1b69df754ebf3906132680818f788c0bb82a45aaf34b4
+../../extra/feedbacks/feedbacks_aer2021.pdf,"https://sites.rutgers.edu/darius-palia/wp-content/uploads/sites/218/2021/06/Article_AER_June_2021.pdf (hämtad av koordinatorn, adressen ur min tidigare sökning)",2026-12-24,c3e683ba8bf63cfeb93b7f060c4e2baadd30d1899d7196324d4f27f0e824520d

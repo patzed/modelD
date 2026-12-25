@@ -1,0 +1,321 @@
+{
+ "avforda": [
+  "N"
+ ],
+ "aktiva": 24,
+ "tretton_skillnader": {
+  "rader": 270556,
+  "olika_celler": 0,
+  "per_kolumn": {}
+ },
+ "underlag": {
+  "dagar": 20812,
+  "celler": 499488,
+  "med_underlag_fore": 256460,
+  "med_underlag_efter": 317964,
+  "i_snitt_per_dag_fore": 12.32,
+  "i_snitt_per_dag_efter": 15.28,
+  "sista_dagen_fore": 13,
+  "sista_dagen_efter": 17,
+  "per_decennium": {
+   "1970-tal": [
+    11.46,
+    15.09
+   ],
+   "1980-tal": [
+    12.0,
+    15.72
+   ],
+   "1990-tal": [
+    12.0,
+    14.01
+   ],
+   "2000-tal": [
+    12.68,
+    15.02
+   ],
+   "2010-tal": [
+    13.0,
+    16.0
+   ],
+   "2020-tal": [
+    13.0,
+    16.07
+   ]
+  }
+ },
+ "per_tillstand": {
+  "G": {
+   "dagar_med_underlag": 5112,
+   "dagar_med_rang": 0,
+   "forsta": "1970-06-01",
+   "sista": "2009-05-31",
+   "storsta_effekt": null,
+   "dagar_etta": 0,
+   "kandidatdagar": 15275,
+   "orsaker_unknown": {
+    "SIGN_OF_EFFECT_NOT_ESTABLISHED": 15700
+   }
+  },
+  "G-FIN": {
+   "dagar_med_underlag": 0,
+   "dagar_med_rang": 0,
+   "forsta": null,
+   "sista": null,
+   "storsta_effekt": null,
+   "dagar_etta": 0,
+   "kandidatdagar": 6818,
+   "orsaker_unknown": {
+    "CONDITIONAL_CANDIDATE_NOT_RANKED": 20812
+   }
+  },
+  "H": {
+   "dagar_med_underlag": 7268,
+   "dagar_med_rang": 824,
+   "forsta": "2007-01-31",
+   "sista": "2026-12-24",
+   "storsta_effekt": 2.207,
+   "dagar_etta": 78,
+   "kandidatdagar": 0,
+   "orsaker_unknown": {
+    "NO_DATA_YET_OR_TOO_OLD": 13544
+   }
+  },
+  "J": {
+   "dagar_med_underlag": 20812,
+   "dagar_med_rang": 5063,
+   "forsta": "1970-01-01",
+   "sista": "2026-12-24",
+   "storsta_effekt": 0.078,
+   "dagar_etta": 0,
+   "kandidatdagar": 0,
+   "orsaker_unknown": {}
+  },
+  "M": {
+   "dagar_med_underlag": 0,
+   "dagar_med_rang": 0,
+   "forsta": null,
+   "sista": null,
+   "storsta_effekt": null,
+   "dagar_etta": 0,
+   "kandidatdagar": 2513,
+   "orsaker_unknown": {
+    "CONDITIONAL_CANDIDATE_NOT_RANKED": 20751,
+    "NO_DATA_YET_OR_TOO_OLD": 61
+   }
+  },
+  "P": {
+   "dagar_med_underlag": 20800,
+   "dagar_med_rang": 0,
+   "forsta": "1970-01-01",
+   "sista": "2026-12-24",
+   "storsta_effekt": null,
+   "dagar_etta": 0,
+   "kandidatdagar": 0,
+   "orsaker_unknown": {
+    "DIRECT_LOSS_BELOW_0.01_PP_NOT_SEPARABLE_FROM_ZERO": 12
+   }
+  },
+  "P+2": {
+   "dagar_med_underlag": 0,
+   "dagar_med_rang": 0,
+   "forsta": null,
+   "sista": null,
+   "storsta_effekt": null,
+   "dagar_etta": 0,
+   "kandidatdagar": 0,
+   "orsaker_unknown": {
+    "NO_DEFENSIBLE_EFFECT_SIZE_WITHIN_FOUR_QUARTERS": 16795,
+    "NO_DEFENSIBLE_EFFECT_SIZE_FOR_SMALL_IMPROVEMENTS": 4017
+   }
+  },
+  "P+3": {
+   "dagar_med_underlag": 0,
+   "dagar_med_rang": 0,
+   "forsta": null,
+   "sista": null,
+   "storsta_effekt": null,
+   "dagar_etta": 0,
+   "kandidatdagar": 10961,
+   "orsaker_unknown": {
+    "CONDITIONAL_CANDIDATE_NOT_RANKED": 20812
+   }
+  },
+  "P+5": {
+   "dagar_med_underlag": 0,
+   "dagar_med_rang": 0,
+   "forsta": null,
+   "sista": null,
+   "storsta_effekt": null,
+   "dagar_etta": 0,
+   "kandidatdagar": 0,
+   "orsaker_unknown": {
+    "NET_EFFECT_OF_LOW_DEBT_SERVICE_AND_WEAK_BORROWING_NEAR_ZERO": 20812
+   }
+  },
+  "P+7": {
+   "dagar_med_underlag": 7512,
+   "dagar_med_rang": 7512,
+   "forsta": "1970-01-12",
+   "sista": "2026-12-24",
+   "storsta_effekt": 0.464,
+   "dagar_etta": 261,
+   "kandidatdagar": 0,
+   "orsaker_unknown": {
+    "DIRECTION_NOT_KNOWABLE_FROM_DATA_PUBLISHED_THEN": 13300
+   }
+  },
+  "P+8": {
+   "dagar_med_underlag": 0,
+   "dagar_med_rang": 0,
+   "forsta": null,
+   "sista": null,
+   "storsta_effekt": null,
+   "dagar_etta": 0,
+   "kandidatdagar": 0,
+   "orsaker_unknown": {
+    "SIGN_OF_EFFECT_NOT_ESTABLISHED": 20812
+   }
+  }
+ },
+ "saker_etta": {
+  "fore": {
+   "dagar": 4925,
+   "utan_underlag": {
+    "minst": 11,
+    "median": 12,
+    "mest": 14
+   },
+   "orankad_kandidat_storre": 249
+  },
+  "efter": {
+   "dagar": 4374,
+   "utan_underlag": {
+    "minst": 7,
+    "median": 9,
+    "mest": 12
+   },
+   "orankad_kandidat_storre": 288
+  },
+  "samma_dagar_efter": {
+   "dagar": 4925,
+   "utan_underlag": {
+    "minst": 7,
+    "median": 9,
+    "mest": 12
+   },
+   "orankad_kandidat_storre": 394
+  }
+ },
+ "ettan": {
+  "dagar_byter": 339,
+  "tar_over": {
+   "P+7": 261,
+   "H": 78
+  },
+  "fran": {
+   "E -> P+7": 154,
+   "I -> P+7": 72,
+   "I -> H": 50,
+   "E -> H": 28,
+   "D -> P+7": 23,
+   "P+1 -> P+7": 10,
+   "P+6 -> P+7": 2
+  },
+  "perioder": [
+   {
+    "fran": "1970-04-06",
+    "till": "1970-04-29",
+    "dagar": 24,
+    "varde": "P+7"
+   },
+   {
+    "fran": "1971-07-30",
+    "till": "1971-11-29",
+    "dagar": 123,
+    "varde": "P+7"
+   },
+   {
+    "fran": "1972-10-02",
+    "till": "1972-10-11",
+    "dagar": 10,
+    "varde": "P+7"
+   },
+   {
+    "fran": "1972-11-06",
+    "till": "1972-11-12",
+    "dagar": 7,
+    "varde": "P+7"
+   },
+   {
+    "fran": "1973-01-30",
+    "till": "1973-01-31",
+    "dagar": 2,
+    "varde": "P+7"
+   },
+   {
+    "fran": "1974-01-07",
+    "till": "1974-04-11",
+    "dagar": 95,
+    "varde": "P+7"
+   },
+   {
+    "fran": "2011-10-26",
+    "till": "2011-12-14",
+    "dagar": 50,
+    "varde": "H"
+   },
+   {
+    "fran": "2014-12-31",
+    "till": "2015-01-27",
+    "dagar": 28,
+    "varde": "H"
+   }
+  ],
+  "minst_en_halv_procentenhet_fore": 12258,
+  "minst_en_halv_procentenhet_efter": 12286
+ },
+ "klocka_tolv": {
+  "rader": 202027,
+  "kant_efter_dagen": 0,
+  "kant_senast_periodens_sista_dag": 20812,
+  "per_tillstand": {
+   "G": {
+    "rader": 20812,
+    "minst_dagar_efter": 1
+   },
+   "G-FIN": {
+    "rader": 20812,
+    "minst_dagar_efter": 25
+   },
+   "H": {
+    "rader": 7268,
+    "minst_dagar_efter": 5
+   },
+   "J": {
+    "rader": 20812,
+    "minst_dagar_efter": 1
+   },
+   "M": {
+    "rader": 20751,
+    "minst_dagar_efter": 1
+   },
+   "P": {
+    "rader": 20812,
+    "minst_dagar_efter": 0
+   },
+   "P+2": {
+    "rader": 20812,
+    "minst_dagar_efter": 90
+   },
+   "P+3": {
+    "rader": 20812,
+    "minst_dagar_efter": 37
+   },
+   "P+5": {
+    "rader": 20812,
+    "minst_dagar_efter": 64
+   },
+   "P+7": {
+    "rader": 7512,
+    "minst_dagar_e

@@ -1,0 +1,5 @@
+fil,webbadress,hamtad,sha256
+raw_P8_v2/WPUFD41312.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=WPUFD41312,2026-12-24T21:56Z,23a2e8c093942b6ee0d77edd6f1a4b31fba2b57b2766474db4cb9a0529966094
+raw_P8_v2/fred_kalender_m3.html,https://fred.stlouisfed.org/releases/calendar?rid=95&vs=2010-01-01&ve=2010-12-31,2026-12-24T21:56Z,c81cab3d77a76701c394c0f2b480aab82dbba244f342ef582581a45b19fa4605
+raw_P8_v2/economicsynopses_stls_20220209.pdf,https://fraser.stlouisfed.org/files/docs/publications/frbsl_econosynops/economicsynopses_stls_20220209.pdf,2026-12-24T21:57Z,9c5ff08cdd2288242179240e53691e63ea264258d9ffee481c0880e240ea506b
+../extra/meier/meier_crctr224_160.pdf,https://www.wiwi.uni-bonn.de/bgsepapers/boncrc/CRCTR224_2020_160.pdf,hamtad av samordnaren 2026-12-24,0548887a56687d1999c2e2590380283bc8d22958ffb9c9a7f074a4535ea760cc

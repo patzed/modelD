@@ -1,0 +1,27 @@
+[
+  {
+    "axel": "M",
+    "state_id": "M",
+    "tecken": -1,
+    "median": null,
+    "p10": null,
+    "p90": null,
+    "enhet": "procentenheter BNP på fyra kvartal per procentenhet räntegap (företagscertifikat minus statsskuldväxlar) över gapets tioårsmedian",
+    "hogsta_alder_dagar": 45,
+    "matomrade": "USA. Företagscertifikat med högsta betyg från icke-finansiella bolag, sex månader till och med augusti 1997, därefter tre månader.",
+    "datastatus": "MARKET_UNREVISED",
+    "etikett": "SAKNAS",
+    "kalla_url": "https://fraser.stlouisfed.org/files/docs/historical/frbchi/workingpapers/frbchi_workingpaper_1993-17.pdf",
+    "kalla_sida": "s. 50 (pdf-sida 52) och figur 9 (pdf-sida 88)",
+    "citat": "the predictive power of the paper-bill spread with respect to real output disappears when, as here, shocks to that spread are orthogonalized with respect to both monetary policy and default risk",
+    "omrakning": "Inget tal används. Närmaste kandidat, ej godkänd: Lown, Morgan och Rohatgi (2000), NY Feds Economic Policy Review, tabell 3 s. 8. En procentenhet större gap följs av -2,029 (medelfel 1,351) i BNP-tillväxt i årstakt nästa kvartal 1967-1984, men +0,874 (3,719) 1990-1998. Inget av talen är skilt från noll. Delat med fyra och summerat över fyra kvartal med gapets egen tröghet (0,7 per kvartal) blir det ungefär -1,3 och +0,5. Friedman och Kuttner (1993), figur 6, ger ungefär -1,2 per procentenhet efter fyra kvartal utan kontroller, och figur 9 ger noll när styrränta (B) och kreditrisk (C) är borträknade.",
+    "delar_kanal_med": [
+      "C",
+      "J",
+      "K",
+      "P+5"
+    ],
+    "dubbelrakningsregel": "Inget tal, alltså inget att lägga ihop. Får M ett tal senare gäller överskottsregeln mot C samma dag, och källan måste dessutom ha räknat bort styrräntan (B).",
+    "nollans_betydelse": "Uppmätt: räntegapet är inte större än sin egen median för de senaste tio åren, räknad på värden som var kända då."
+  }
+]

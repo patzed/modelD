@@ -1,0 +1,51 @@
+[
+ {
+  "axel": "H",
+  "state_id": "H",
+  "tecken": -1,
+  "median": 0.69,
+  "p10": 0.22,
+  "p90": 1.15,
+  "enhet": "procentenheter USA:s reala BNP på fyra kvartal per 0,1 enhet CMDI över indexets egen dittills kända median",
+  "hogsta_alder_dagar": 45,
+  "matomrade": "USA:s marknad för företagsobligationer, 2007-01-31 och framåt; dos 0-4,3 (CMDI 0,05-0,81). Täcker inte aktier, statspapper eller avvecklingsfel (H-OPS), som saknar effekt.",
+  "datastatus": "RECONSTRUCTED_EXPOST",
+  "etikett": "HARLEDD",
+  "kalla_url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr957.pdf",
+  "kalla_sida": "Tabell 3 (c), kolumn 2, s. 36 (pdf-sida 38); text s. 19-20 (pdf-sida 21-22). Okun: https://www.federalreserve.gov/newsevents/speech/bernanke20120326a.htm, avsnittet The Change in Unemployment and Economic Growth: A Puzzle?",
+  "citat": "Tabell 3 (c) Unemployment rate: \"Market CMDI 4.82 3.44 6.87 (1.98)∗∗ (1.82)∗ (2.41)∗∗∗\". S. 20: \"corporate bond market functioning, over and above the information contained in credit spreads alone, has predictive information about future real outcomes\"",
+  "omrakning": "1) Källan: 1,0 högre CMDI följs av 3,44 procentenheter större ökning av arbetslösheten på 12 månader (medelfel 1,82), med kreditriskpremien EBP, förutsedd kreditgap, real styrränta och räntekurva konstanta. Månadsdata från 2005, 2020 uteslutet, 157 månader. 2) Per 0,1 enhet: 0,344. 3) Okun, Bernanke 2012: \"to achieve a 1 percentage point decline in the unemployment rate in the course of a year, real GDP must grow approximately 2 percentage points faster than the rate of growth of potential GDP\". 0,344 x 2 = 0,69 procentenheter lägre BNP-tillväxt på fyra kvartal, alltså lika mycket lägre nivå efter fyra kvartal från samma start. 4) Spann: 3,44 +/- 1,28 x 1,82 ger 1,11-5,77, gånger 0,2 = 0,22-1,15. Osäkerheten i Okun ingår inte. Utan EBP i regressionen (kolumn 1: 4,82, medelfel 1,98) blir talet 0,96 (0,46-1,47). Sambandet är prognoskraft, inte bevisad orsak.",
+  "delar_kanal_med": [
+   "C",
+   "J",
+   "M",
+   "A"
+  ],
+  "dubbelrakningsregel": "effekt_H = -max(0; 0,69 x dos_H - 0,56 x dos_C), där dos_C är EBP över noll. Skäl: 0,69 är redan mätt med EBP konstant. Källans gemensamma modell ger EBP 2 x 0,57 = 1,14 per enhet, men C får redan 1,7. Skillnaden 0,56 dras därför från H. Då blir summan av C och H precis den gemensamma modellens summa när H är över noll. Samma avdrag används för p10 och p90 (0,22 och 1,15 i stället för 0,69). Den förvalda överskottsregeln på 0,69 skulle dra av krediten två gånger; ska den ändå användas måste den gå på totaltalet: max(0; 0,96 x dos_H - 1,7 x dos_C). Får J eller M en effekt dras även den av. 2020 är inte med i skattningen, så under pandemin (A) är talet en extrapolering.",
+  "nollans_betydelse": "Uppmätt: marknaden för företagsobligationer fungerar som eller bättre än sitt eget normalläge, medianen av alla veckovärden kända den dagen (New York Feds egen p50). Tomt före 2007-01-31 betyder inte mätt."
+ },
+ {
+  "axel": "PSTOP",
+  "state_id": "P",
+  "tecken": -1,
+  "median": 0.0012,
+  "p10": 0.0,
+  "p90": 0.006,
+  "enhet": "procentenheter USA:s reala BNP på fyra kvartal per stängd handelsdag i ett pågående oplanerat stopp på New York-börsen",
+  "hogsta_alder_dagar": 4,
+  "matomrade": "0-4 stängda handelsdagar i följd (det längsta stoppet sedan 1970 var 4). Längre stopp och stopp i betalningssystemet: effekt okänd.",
+  "datastatus": "MARKET_UNREVISED",
+  "etikett": "GROV",
+  "kalla_url": "https://www.sec.gov/comments/s7-01-13/s70113-24.pdf",
+  "kalla_sida": "s. 16 (Angel, remissvar till SEC 3 juni 2013). Tak: Greenbook del 1, 27 september 2001, pdf-sida 8, https://www.federalreserve.gov/monetarypolicy/files/fomc20011002gbpt120010927.pdf; FOMC-protokoll 2 oktober 2001 s. 16; BEA, Survey of Current Business november 2001 s. 26, tabell 2.",
+  "citat": "\"That comes to approximately $187 million per trading day. As the industry cost structure is one of fixed cost in the short run, the lost revenue from the two days of approximately $374 million is indicative of losses\"",
+  "omrakning": "Mitt: förlorat courtage 187 miljoner dollar per stängd dag / BNP 2012 på 16 254 miljarder = 0,0012 procent av ett års BNP, om inget tas igen. Botten 0: affärerna görs i stället när börsen öppnar. Tak 0,006: hela värdepappersbranschen (1,5 procent av BNP år 2000 enligt BEA) står still en av 252 handelsdagar och inget tas igen. Kontroll: Greenbook skattade ALLA störningar efter den 11 september till \"about 1/2 percentage point from the change in real GDP in the third quarter\" i årstakt = 0,125 procent av ett kvartals BNP = 0,031 procent av ett års BNP = 0,008 per stängd dag, och de väntades mest vara tillbaka kvartalet efter. Spannet är eget antagande mellan publicerade gränser. Nivån på BNP efter fyra kvartal väntas vara oförändrad; talet är bortfallet i årets summa.",
+  "delar_kanal_med": [
+   "H",
+   "O",
+   "D"
+  ],
+  "dubbelrakningsregel": "Inget avdrag: talet omfattar bara uteblivet courtage, som inte ingår i dosen för O (katastrofförluster) eller D (geopolitisk risk). Kostnaden för attacken eller stormen får aldrig läggas på P. Vill man ändå använda den förvalda överskottsregeln mot O och D blir P noll.",
+  "nollans_betydelse": "Uppmätt: New York-börsen hade handel den dagen, eller var stängd för helg eller en sorgdag som aviserats i förväg. Varje vardag sedan 1970-01-01 är kontrollerad mot handelsdata."
+ }
+]

@@ -1,0 +1,40 @@
+poster med inledande datumrad: 1756 avvikande: 10
+avvikelse per källa: Counter({'urlname_ymd': 9, 'urlname_dmy': 1})
+|diff| fördelning: Counter({'1': 4, '2-7': 3, '>60': 2, '8-60': 1})
+   (365, '2007-02-20', '2008-02-20', 'urlname_ymd', '2007_02_20b-en', 'End of Ebola outbreak in Uganda')
+   (-230, '2003-07-04', '2002-11-16', 'urlname_ymd', '2003_07_04-en', 'Update 95 - SARS: Chronology of a serial killer')
+   (59, '2003-02-02', '2003-04-02', 'urlname_ymd', '2003_02_02a-en', 'Severe Acute Respiratory Syndrome (SARS) -  multi-count')
+   (-6, '2018-09-07', '2018-09-01', 'urlname_dmy', '7-september-2018-ebola-drc-en', 'Ebola virus disease – Democratic Republic of the Congo')
+   (2, '2003-06-17', '2003-06-19', 'urlname_ymd', '2003_06_17A-en', 'Cholera in Iraq - Update 3')
+   (-2, '2008-02-07', '2008-02-05', 'urlname_ymd', '2008_02_07-en', 'Yellow fever in Brazil')
+
+SARS-poster med avvikande datum: 2
+
+SARS-DON (titel) per rekonstruerat datum 2003-02..04:
+   2003-02-02 2003_02_02a-en Severe Acute Respiratory Syndrome (SARS) -  multi-country outbreak - U
+   2003-02-11 2003_02_11-en Acute respiratory syndrome in China
+   2003-02-12 2003_02_12a-en Acute respiratory syndrome in China - Update
+   2003-02-14 2003DON152 Acute respiratory syndrome - China
+   2003-02-20 2003_2_20-en Acute respiratory syndrome in China - Update 3
+   2003-03-12 2003_03_12-en Acute respiratory syndrome in Hong Kong Special Administrative Region 
+   2003-03-16 2003_03_16-en Severe Acute Respiratory Syndrome (SARS) - multi-country outbreak - Up
+   2003-03-17 2003_03_17-en Severe Acute Respiratory Syndrome (SARS) - multi-country outbreak - Up
+   2003-03-18 2003_03_18-en Severe Acute Respiratory Syndrome (SARS) multi-country outbreak - Upda
+   2003-03-19 2003_03_19-en Severe Acute Respiratory Syndrome (SARS) multi-country outbreak - Upda
+   2003-03-20 2003_03_20-en Severe Acute Respiratory Syndrome (SARS) multi-country outbreak - Upda
+   2003-03-21 2003_03_21-en Severe Acute Respiratory Syndrome (SARS) multi-country outbreak - Upda
+   2003-03-22 2003_03_22-en Severe Acute Respiratory Syndrome (SARS) multi-country outbreak - Upda
+   2003-03-24 2003_03_24B-en Severe Acute Respiratory Syndrome (SARS) multi-country outbreak - Upda
+   2003-03-25 2003_03_25-en Severe Acute Respiratory Syndrome (SARS) multi-country outbreak - Upda
+   2003-03-26 2003_03_26-en Severe Acute Respiratory Syndrome (SARS) multi-country outbreak - Upda
+   2003-03-27 2003_03_27b-en Severe Acute Respiratory Syndrome (SARS) - multi-country outbreak - Up
+   2003-03-27 2003DON156 Severe acute respiratory syndrome - Multi-country
+   2003-03-28 2003_03_28-en Severe Acute Respiratory Syndrome (SARS) - multi-country outbreak - Up
+   2003-03-29 2003_03_29-en Severe Acute Respiratory Syndrome (SARS) - multi-country outbreak - Up
+   2003-03-31 2003_03_31-en Severe Acute Respiratory Syndrome (SARS) - multi-country outbreak - Up
+   2003-04-01 2003_04_01-en Severe Acute Respiratory Syndrome (SARS) - multi-country outbreak - Up
+   2003-04-02 2003_04_02b-en Severe Acute Respiratory Syndrome (SARS) - multi-country outbreak - Up
+   2003-04-02 2003DON157 Severe acute respiratory syndrome - Multi-country
+   2003-04-03 2003_04_03a-en Severe Acute Respiratory Syndrome (SARS) - multi-country outbreak - Up
+   2003-04-04 2003_04_04-en Severe Acute Respiratory Syndrome (SARS) - multi-country outbreak - Up
+   2003-04-05 2003_04_05-en Severe Acute Respiratory Syndrome (SARS) - multi-country outbreak - Up

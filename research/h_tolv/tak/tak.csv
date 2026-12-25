@@ -1,0 +1,7 @@
+axel,state_id,lag,hog,alder,kalla
+VARD,G,-0.0022,0.0013,45,"granskare A: källans egen mätning av hela kedjan, 10-90 procent"
+G,G-FIN,-1.5,-1.0,184,"v1.4:s kandidat och dos, 10-90 procent"
+PSTOP,P,-0.008,0.0,4,"källagenten: Feds skattning av alla störningar efter 11 september 2001, per stängd dag"
+P2N,P+2,-0.08,0.0,430,"källagentens övre gräns. Granskare B: det stöds inte på fyra kvartal; rimliga val ger 0 till 0,34 för hela fallet 2025"
+P5S,P+5,-0.2,0.3,184,"granskare C: skuldtjänst och nya lån tillsammans. Dosen är låg skuldtjänst, inte v1.4:s dos"
+P8,P+8,-0.34,0.76,75,källans två metoder: fria regressionens undre gräns och modellens övre
