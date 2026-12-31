@@ -1,0 +1,88 @@
+H-LAR-1: koden är den låsta
+== paket och kurser 19:17:37
+Yahoo: 69 av 69 serier och 20 av 20 extra
+== tick och övrigt 19:17:48
+SPY 84398 SPY SPDR S & P 500 E T F TRUST rader 7712 första 84398 19960102 0.1402 sista 84398 20261009 0.0518
+XLK 86457 XLK SELECT SECTOR SPDR TRUST rader 6921 första 86457 19981222 0.3138 sista 86457 20261009 0.1270
+EWM 83224 EWM ISHARES INC rader 6908 första 83224 19960425 0 0 0  sista 83224 20261009 0.0390
+Risk Lab: 36 av 36 fonder
+curl: (22) The requested URL returned error: 404
+Exitlagrets dagsserie är den låsta
+== panel 19:18:04
+== motor-C 19:18:08
+motor-C 264 träningar 66 s
+== motor-H 19:19:14
+motor-H 264 träningar 82 s
+== motor-T 19:20:37
+motor-T 264 träningar 101 s
+== motor-HV 19:22:18
+motor-HV 264 träningar 92 s
+== motor-TV 19:23:51
+== containern startades om här, fortsättning ==
+H-LAR-1: koden är den låsta
+== paket och kurser 19:24:55
+Yahoo: 69 av 69 serier och 20 av 20 extra
+== tick och övrigt 19:24:55
+Risk Lab: 36 av 36 fonder
+Exitlagrets dagsserie är den låsta
+== panel 19:24:55
+== motor-TV 19:24:55
+motor-TV 264 träningar 153 s
+== fall-HV 19:27:31
+fall-HV 88 träningar 21 s
+== fall-TV 19:27:53
+fall-TV 88 träningar 28 s
+rivaler 32 marknader 3 s
+== domar i H-LAR-1 19:28:25
+P1 Tick mot högsta/lägsta, 36 börsfonder | effekt 0.0193 [0.0086, 0.0306] p 0.0007 Holm 0.0028 sista 0.0075 → STÖD
+P2 Högsta/lägsta mot bara stängning, börsindex | effekt 0.0573 [0.0444, 0.0713] p 0.0001 Holm 0.0006 sista 0.0627 → STÖD
+P3 Tränad motor mot bästa enkla standard (logHAR) | effekt 0.0992 [0.0722, 0.1281] p 0.0001 Holm 0.0006 sista 0.0884 → STÖD
+P4 Omtränad varje år mot fryst 2004 | effekt 0.0029 [-0.0141, 0.0211] p 0.3589 Holm 0.7177 sista 0.0180 → OAVGJORT
+P5 Varning före fall ≥10 % inom 21 dagar, nära toppen | effekt 0.0323 [-0.0049, 0.0670] p 0.0332 Holm 0.0996 sista 0.0719 → OAVGJORT
+P6 Motorns extra andel mot fast extra andel | effekt -0.0088 [-0.0218, 0.0068] p 0.9165 Holm 0.9165 sista -0.0202 → EJ STÖD
+dagsvärden: {'P1': 5451, 'P2': 5709, 'P3': 5709, 'P4': 5709, 'P5': 5093, 'P6': 5717}
+== H-LAR-2 19:28:46
+ny-motor 204 träningar, 46 nya tal 295 s
+ny-fall 34 träningar, 46 nya tal 31 s
+ny-kontroll-motor 204 träningar, 0 nya tal 114 s
+ny-kontroll-fall 34 träningar, 0 nya tal 16 s
+ny-grupper 306 träningar, 46 nya tal 57 s
+N1 Ny information mot samma motor utan | effekt -0.0036 [-0.0102, 0.0023] p 0.9168 Holm 1.0000 sista -0.0022 → EJ STÖD
+N2 Varning före fall med ny information mot utan | effekt -0.0151 [-0.0319, -0.0008] p 0.9808 Holm 1.0000 sista -0.0079 → EJ STÖD
+OK  raderna ligger lika i båda tabellerna, antal som skiljer omräknat 0.00000 domen 0.00000
+OK  antal nya tal omräknat 46.00000 domen 46.00000
+OK  alla nya tal ur råfilerna, största avvikelse på 800 rader omräknat 0.00000 domen 0.00000
+OK  blandningsvikterna för utmanaren, 1 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  blandningsvikterna för utmanaren, 21 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  blandningsvikterna för kontrollen, 1 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  blandningsvikterna för kontrollen, 21 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  linjär träning 2018, 21 dagar, med scikit-learn, största avvikelse omräknat 0.00000 domen 0.00000
+OK  fallmodellen 2021 med scikit-learn, största avvikelse omräknat 0.00000 domen 0.00000
+OK  N1 effekt omräknat -0.00358 domen -0.00358
+OK  N1 lo omräknat -0.01021 domen -0.01021
+OK  N1 hi omräknat 0.00227 domen 0.00227
+OK  N1 p omräknat 0.91681 domen 0.91681
+OK  N1 p_holm omräknat 1.00000 domen 1.00000
+OK  N1 sista omräknat -0.00221 domen -0.00221
+OK  N1 dom: EJ STÖD, enligt domfilen EJ STÖD omräknat 0.00000 domen 0.00000
+OK  N2 effekt omräknat -0.01507 domen -0.01507
+OK  N2 lo omräknat -0.03191 domen -0.03191
+OK  N2 hi omräknat -0.00080 domen -0.00080
+OK  N2 p omräknat 0.98080 domen 0.98080
+OK  N2 p_holm omräknat 1.00000 domen 1.00000
+OK  N2 sista omräknat -0.00794 domen -0.00794
+OK  N2 dom: EJ STÖD, enligt domfilen EJ STÖD omräknat 0.00000 domen 0.00000
+fel: 0
+KLART
+== jämförelse 19:37:59
+     låst                                         ny                                           samma dom
+P1   STÖD      +1.84 % [+0.74, +2.97] Holm 0.0048 STÖD      +1.93 % [+0.86, +3.06] Holm 0.0028 ja
+P2   STÖD      +5.64 % [+4.35, +7.05] Holm 0.0006 STÖD      +5.73 % [+4.44, +7.13] Holm 0.0006 ja
+P3   STÖD      +9.97 % [+7.32, +12.85] Holm 0.0006 STÖD      +9.92 % [+7.22, +12.81] Holm 0.0006 ja
+P4   OAVGJORT  +0.36 % [-1.39, +2.26] Holm 0.6725 OAVGJORT  +0.29 % [-1.41, +2.11] Holm 0.7177 ja
+P5   OAVGJORT  +3.23 % [-0.35, +6.62] Holm 0.0897 OAVGJORT  +3.23 % [-0.49, +6.70] Holm 0.0996 ja
+P6   EJ STÖD   -0.84 % [-2.12, +0.69] Holm 0.9107 EJ STÖD   -0.88 % [-2.18, +0.68] Holm 0.9165 ja
+N1   EJ STÖD   -0.31 % [-0.98, +0.29] Holm 1.0000 EJ STÖD   -0.36 % [-1.02, +0.23] Holm 1.0000 ja
+N2   EJ STÖD   -1.39 % [-3.08, -0.00] Holm 1.0000 EJ STÖD   -1.51 % [-3.19, -0.08] Holm 1.0000 ja
+ändrade domar: 0, största skillnad i effekt: 0.11 procentenheter
+slutkod 0

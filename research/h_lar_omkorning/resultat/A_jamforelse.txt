@@ -1,0 +1,10 @@
+     låst                                         ny                                           samma dom
+P1   STÖD      +1.84 % [+0.74, +2.97] Holm 0.0048 STÖD      +1.85 % [+0.74, +3.01] Holm 0.0036 ja
+P2   STÖD      +5.64 % [+4.35, +7.05] Holm 0.0006 STÖD      +5.59 % [+4.31, +6.95] Holm 0.0006 ja
+P3   STÖD      +9.97 % [+7.32, +12.85] Holm 0.0006 STÖD      +9.97 % [+7.30, +12.85] Holm 0.0006 ja
+P4   OAVGJORT  +0.36 % [-1.39, +2.26] Holm 0.6725 OAVGJORT  +0.35 % [-1.37, +2.23] Holm 0.6747 ja
+P5   OAVGJORT  +3.23 % [-0.35, +6.62] Holm 0.0897 OAVGJORT  +3.15 % [-0.60, +6.59] Holm 0.1101 ja
+P6   EJ STÖD   -0.84 % [-2.12, +0.69] Holm 0.9107 EJ STÖD   -0.86 % [-2.15, +0.68] Holm 0.9168 ja
+N1   EJ STÖD   -0.31 % [-0.98, +0.29] Holm 1.0000 EJ STÖD   -0.41 % [-1.10, +0.21] Holm 1.0000 ja
+N2   EJ STÖD   -1.39 % [-3.08, -0.00] Holm 1.0000 EJ STÖD   -1.23 % [-2.96, +0.21] Holm 1.0000 ja
+ändrade domar: 0, största skillnad i effekt: 0.16 procentenheter

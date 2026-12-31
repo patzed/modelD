@@ -1,0 +1,60 @@
+H-LAR-1: koden är den låsta
+== panel 18:54:27
+== motor-C 18:54:30
+motor-C 264 träningar 84 s
+== motor-H 18:55:55
+motor-H 264 träningar 117 s
+== motor-T 18:57:52
+motor-T 264 träningar 147 s
+== motor-HV 19:00:19
+motor-HV 264 träningar 142 s
+== motor-TV 19:02:42
+motor-TV 264 träningar 153 s
+== fall-HV 19:05:15
+fall-HV 88 träningar 23 s
+== fall-TV 19:05:38
+fall-TV 88 träningar 25 s
+== rivaler 19:06:04
+rivaler 32 marknader 3 s
+== domar 19:06:08
+P1 Tick mot högsta/lägsta, 36 börsfonder | effekt 0.0185 [0.0074, 0.0301] p 0.0009 Holm 0.0036 sista 0.0074 → STÖD
+P2 Högsta/lägsta mot bara stängning, börsindex | effekt 0.0559 [0.0431, 0.0695] p 0.0001 Holm 0.0006 sista 0.0606 → STÖD
+P3 Tränad motor mot bästa enkla standard (logHAR) | effekt 0.0997 [0.0730, 0.1285] p 0.0001 Holm 0.0006 sista 0.0903 → STÖD
+P4 Omtränad varje år mot fryst 2004 | effekt 0.0035 [-0.0137, 0.0223] p 0.3374 Holm 0.6747 sista 0.0198 → OAVGJORT
+P5 Varning före fall ≥10 % inom 21 dagar, nära toppen | effekt 0.0315 [-0.0060, 0.0659] p 0.0367 Holm 0.1101 sista 0.0739 → OAVGJORT
+P6 Motorns extra andel mot fast extra andel | effekt -0.0086 [-0.0215, 0.0068] p 0.9168 Holm 0.9168 sista -0.0193 → EJ STÖD
+== H-LAR-2 19:06:25
+ny-motor 204 träningar, 46 nya tal 251 s
+ny-fall 34 träningar, 46 nya tal 29 s
+ny-kontroll-motor 204 träningar, 0 nya tal 101 s
+ny-kontroll-fall 34 träningar, 0 nya tal 16 s
+ny-grupper 306 träningar, 46 nya tal 54 s
+N1 Ny information mot samma motor utan | effekt -0.0041 [-0.0110, 0.0021] p 0.9440 Holm 1.0000 sista -0.0021 → EJ STÖD
+N2 Varning före fall med ny information mot utan | effekt -0.0123 [-0.0296, 0.0021] p 0.9415 Holm 1.0000 sista -0.0058 → EJ STÖD
+OK  raderna ligger lika i båda tabellerna, antal som skiljer omräknat 0.00000 domen 0.00000
+OK  antal nya tal omräknat 46.00000 domen 46.00000
+OK  alla nya tal ur råfilerna, största avvikelse på 800 rader omräknat 0.00000 domen 0.00000
+OK  blandningsvikterna för utmanaren, 1 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  blandningsvikterna för utmanaren, 21 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  blandningsvikterna för kontrollen, 1 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  blandningsvikterna för kontrollen, 21 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  linjär träning 2018, 21 dagar, med scikit-learn, största avvikelse omräknat 0.00000 domen 0.00000
+OK  fallmodellen 2021 med scikit-learn, största avvikelse omräknat 0.00000 domen 0.00000
+OK  N1 effekt omräknat -0.00406 domen -0.00406
+OK  N1 lo omräknat -0.01097 domen -0.01097
+OK  N1 hi omräknat 0.00214 domen 0.00214
+OK  N1 p omräknat 0.94401 domen 0.94401
+OK  N1 p_holm omräknat 1.00000 domen 1.00000
+OK  N1 sista omräknat -0.00206 domen -0.00206
+OK  N1 dom: EJ STÖD, enligt domfilen EJ STÖD omräknat 0.00000 domen 0.00000
+OK  N2 effekt omräknat -0.01232 domen -0.01232
+OK  N2 lo omräknat -0.02958 domen -0.02958
+OK  N2 hi omräknat 0.00207 domen 0.00207
+OK  N2 p omräknat 0.94151 domen 0.94151
+OK  N2 p_holm omräknat 1.00000 domen 1.00000
+OK  N2 sista omräknat -0.00576 domen -0.00576
+OK  N2 dom: EJ STÖD, enligt domfilen EJ STÖD omräknat 0.00000 domen 0.00000
+fel: 0
+KLART
+== KLART 19:14:34
+slutkod 0
