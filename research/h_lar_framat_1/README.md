@@ -1,0 +1,11 @@
+# H-LAR-FRAMAT-1: riskmotorn tränas om varje månad
+
+Motorn gissar hur stora rörelser och fall som väntar nästa dag, vecka och månad på 32 börsindex. Från 1 januari 2027 tränas den om varje månad och prövas bara på nya dagar. Den säljer inget och ändrar inget i QUORUM 8.3.
+
+- Regler: `FORREG_H_LAR_FRAMAT_1.md`. Hashar för regler och kod: `MANIFEST_SHA256.txt`.
+- Månadskörning: `bash manad.sh <tom arbetsmapp>`. Den kontrollerar hasharna, hämtar kurser från Yahoo, tränar, gissar och packar två filer. Kör den i bakgrunden: några minuter 2027, ungefär en halvtimme i slutet av 2028.
+- Domar: februari 2028 (tar utmanaren över?) och februari 2029 (alla frågor).
+- Koden för motorn ligger i `../h_lar_1/`.
+- Månadsfilerna sparas i Drive, inte här.
+
+Filerna är låsta. Rättelser görs i en ny version.
