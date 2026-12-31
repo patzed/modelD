@@ -1,0 +1,386 @@
+{
+ "korning": "2026-12-31 18:53 UTC",
+ "kvittot_skrivet": "2026-12-31 20:44:18 UTC",
+ "sista_dag": "2026-12-30",
+ "hamtat": [
+  "2026-12-31 18:51:12 UTC",
+  "2026-12-31 18:51:17 UTC"
+ ],
+ "saknade_serier": [],
+ "antal_serier": 69,
+ "gissningar": {
+  "rader": 0,
+  "forsta": null,
+  "sista": null
+ },
+ "kod": {
+  "commit": "01b0458cf6bf5f65f1d30172ac11255adc0087a4",
+  "manifest_sha256": "15cd4761717dc2ec474951c6d8cb5a38df16b9606bc45728b8a2cb86a52eeb5c"
+ },
+ "paket": {
+  "20261231_1853_UTC_CLAUDE-CODE_h_lar_framat_1_femminuter.tar.gz": {
+   "byte": 939236,
+   "sha256": "8dd68d2aa5c406695f166ced4e33ae269fa91bf0fe5e80f0cef8575fba3d086c"
+  },
+  "20261231_1853_UTC_CLAUDE-CODE_h_lar_framat_1_kurser.tar.xz": {
+   "byte": 8112028,
+   "sha256": "85b260d58be00ef54727f2cc6305b63f34abcaaf39f88a018d2edcd2a05fa835"
+  },
+  "20261231_1853_UTC_CLAUDE-CODE_h_lar_framat_1_manad.tar.gz": {
+   "byte": 3400,
+   "sha256": "4f128556e225a5a5d57e54e851ef09fdb0fc20809c12261ff2a84396156a388f"
+  }
+ },
+ "innehall_sha256": {
+  "gissningar.csv.gz": "33b5b7c1a375ecde6830338db4d7e6cd250a8c4b59c830a40bae57ba1a0fcebf",
+  "nu.csv": "e61df0d17f1a8cd55b39da731cc85f8139fcab8dc96bdbf938fd1a2be9256f5a",
+  "poang.json": "d8a1f0d8a21d19040011a87171d28c0c0a9cd3f593e320a91c3283ef4574d77c"
+ },
+ "serier": {
+  "000001.SS": {
+   "dagar": 7320,
+   "sista": "2026-12-31",
+   "sha256": "1b2351afe39f7a17b1928a425a220b4f360af8a29f61a80b0b20beb64bfaf2a6"
+  },
+  "DIA": {
+   "dagar": 7283,
+   "sista": "2026-12-31",
+   "sha256": "733e9614ad9103f534f60c31780e5a07100aeb799c7c6d1baa2a403932185896"
+  },
+  "EEM": {
+   "dagar": 5968,
+   "sista": "2026-12-31",
+   "sha256": "ec2c4c44f93d3c1e86fd9f8d9d5d7eeb6576756606a35846224b1ca251a130bf"
+  },
+  "EFA": {
+   "dagar": 6374,
+   "sista": "2026-12-31",
+   "sha256": "6ddca226996c116b742a8b617f55ba18f78a338dfc9c069bd8ff2fb67071fc57"
+  },
+  "EWA": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "b47790b3fcc80f2c373b2ac5942326a0dbc2a4cfc0aa6d097d9a3831d9757f24"
+  },
+  "EWC": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "d159f0fa56ce297bbf0d34621aa7d357159f0e67ed1e61da14a472f5a83c2edd"
+  },
+  "EWD": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "34487c42ea03ddbea3c8db27e645b7ab9e875f756bbd81e4d8dedb7575163dc8"
+  },
+  "EWG": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "f9e691a152be0f6bd63d77c14c3c91c280127c83244128b8dced188600403341"
+  },
+  "EWH": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "266621738eac4e0fde2d2cf38dcbd7a890d9623970aa02d66f9db641e8bd0457"
+  },
+  "EWI": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "9bf8a098885c0c1045c63e11db02cd1e83702958fef9d0312197d940783d75f9"
+  },
+  "EWJ": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "5f7befc1264585f5d45d80fc72435fd0a23a3def749afe9521e39ff87205cb5a"
+  },
+  "EWK": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "5b80b276cf48c6f8ffaa38b77837651ea81c6f283ae93abbd8c6b9258ba454d0"
+  },
+  "EWL": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "9f09a5c56670d2fc46ca9454e56246a2e92580b737c9f06efa5b14035beb85cd"
+  },
+  "EWM": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "2f9aeed2fee98d590a8319e8cd54c47e7022239a4734254dfbbab93961402c82"
+  },
+  "EWN": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "434b41cc218956175dee3bb321887aff1b3c5db711ed74d9c45372491bb90be0"
+  },
+  "EWO": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "c45464b3a4664dcaf28400babade26fe3e51a2c71a358a16f972647e3a62a8d8"
+  },
+  "EWP": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "8093924082f85c05acf48a7a62645de23dbe21b02e7d58ab59ca6dba0fb225a8"
+  },
+  "EWQ": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "68d12852e29979e1838268261a6b41d5f4bc93f8d1585ad37c57237589940849"
+  },
+  "EWS": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "b05f63b1d6e0b9f2f755375cfe1a53bd0edb65769688a73e7740cf9b0ba4b5e4"
+  },
+  "EWT": {
+   "dagar": 6670,
+   "sista": "2026-12-31",
+   "sha256": "569338b6727191a3faef9c025591ece9ce31d6624cf603e95da9829c740a15b9"
+  },
+  "EWU": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "674e27e0fafc6eef1d34807b3fc9f8428854266bfd4f55ded73886a3f1a39906"
+  },
+  "EWW": {
+   "dagar": 7748,
+   "sista": "2026-12-31",
+   "sha256": "2ae23db30cb111b93d53b0b912e5c848f879a17c2ebdb02774fbadd2d313944d"
+  },
+  "EWY": {
+   "dagar": 6699,
+   "sista": "2026-12-31",
+   "sha256": "e71497e16fc46656767d1a83b3f89cd54222e6ef40e35fb4d0a9988c610d0c60"
+  },
+  "EWZ": {
+   "dagar": 6656,
+   "sista": "2026-12-31",
+   "sha256": "747b396c07f48658d63ed3e5b799858eb307ae75c1cf53062efd6365abb0c268"
+  },
+  "FTSEMIB.MI": {
+   "dagar": 7419,
+   "sista": "2026-12-30",
+   "sha256": "67b1201303f5b9d70c3df1696c8efd6b7dcffc0cca267e0f6e378b0614d230a0"
+  },
+  "IWM": {
+   "dagar": 6689,
+   "sista": "2026-12-31",
+   "sha256": "0161d93fd6dbb2a9a03b3823ef64d978cece113ef44b5c429c37ed5c93451005"
+  },
+  "MDY": {
+   "dagar": 7968,
+   "sista": "2026-12-31",
+   "sha256": "9416bca81fba8264143be2e3593aa7660a2ec4ae4bcdeb5e71cea064ceebc1ca"
+  },
+  "QQQ": {
+   "dagar": 6997,
+   "sista": "2026-12-31",
+   "sha256": "255cfc66598e9ea66271cc1ee18599388dbc6f81b9823d997bfb4634adc9e3dd"
+  },
+  "SPY": {
+   "dagar": 8539,
+   "sista": "2026-12-31",
+   "sha256": "33f40ab241ac701df226e44b178ce926428bb02fb9f84989f0c48b372ca91213"
+  },
+  "XLB": {
+   "dagar": 7049,
+   "sista": "2026-12-31",
+   "sha256": "6041162e561833e983f4d5be379a591b9cbfcec7beafc000e4dcaeb2f9e86d41"
+  },
+  "XLE": {
+   "dagar": 7049,
+   "sista": "2026-12-31",
+   "sha256": "4ba0bdb048401ac968dd46f63d0430e1b9cd4da1ddc2d40b20d4558b0dc049b0"
+  },
+  "XLF": {
+   "dagar": 7049,
+   "sista": "2026-12-31",
+   "sha256": "7b273ccd5c6cf93375c6ca63f85f147cad5bf8c942465734eb010fae536c8878"
+  },
+  "XLI": {
+   "dagar": 7049,
+   "sista": "2026-12-31",
+   "sha256": "87249abfd7242142da5ccc93360f4c6a7d1b2374bc97aca55b3cfe924dfaacda"
+  },
+  "XLK": {
+   "dagar": 7049,
+   "sista": "2026-12-31",
+   "sha256": "08ed37af4d9fd45317ab01f8016f951d24c076c29de041da7f57c84fb53aa32f"
+  },
+  "XLP": {
+   "dagar": 7049,
+   "sista": "2026-12-31",
+   "sha256": "ef3d7a22a71616209227617fd2e6ba795b70eacab25b99a36a617231d6350e93"
+  },
+  "XLU": {
+   "dagar": 7049,
+   "sista": "2026-12-31",
+   "sha256": "1f6c1c94edc3212a20c4841b7680aceb3313d3f0a9db5975f74711746efbcca1"
+  },
+  "XLV": {
+   "dagar": 7049,
+   "sista": "2026-12-31",
+   "sha256": "7483a20d2abed70b8a70328760dcc24127e5afd171ef6d37310d09745d172537"
+  },
+  "XLY": {
+   "dagar": 7049,
+   "sista": "2026-12-31",
+   "sha256": "13e6c2213d18d1fb4dcb5bb7da0b1724f11b40972c834dbbcccd65787c1b5588"
+  },
+  "_AEX": {
+   "dagar": 8827,
+   "sista": "2026-12-31",
+   "sha256": "75e8d2c672408d2160c0e1d8db8b4798e60296d8ff7b33e9efcd9a0433856a49"
+  },
+  "_AORD": {
+   "dagar": 10891,
+   "sista": "2026-12-31",
+   "sha256": "a95767baf341d95739f97d88e362b02d8467d6880f38c80a4084578ee65bf08f"
+  },
+  "_ATX": {
+   "dagar": 8689,
+   "sista": "2026-12-30",
+   "sha256": "e18c0312c4032906b69780d42ce5b47b38d0798d3a42502440ab02e672a6161f"
+  },
+  "_AXJO": {
+   "dagar": 8725,
+   "sista": "2026-12-31",
+   "sha256": "d970c755e34f254d83dcce3f80c0b33a5a564a578c780310de013c8e15df8f25"
+  },
+  "_BFX": {
+   "dagar": 9218,
+   "sista": "2026-12-31",
+   "sha256": "754cd08ca10e9f9d5fd58ef176411047d41ada40294aa3b915899ec5a874719a"
+  },
+  "_BSESN": {
+   "dagar": 7395,
+   "sista": "2026-12-31",
+   "sha256": "14320709a5dd6172bac81f9645dc761002941764f4259a9fdb84fbf101a372da"
+  },
+  "_BVSP": {
+   "dagar": 8519,
+   "sista": "2026-12-30",
+   "sha256": "f04d836f800b9001e6e21d2a4eb39246f40d6ebdda7c69efb9e19f898bb6c83c"
+  },
+  "_DJI": {
+   "dagar": 8812,
+   "sista": "2026-12-31",
+   "sha256": "19671f2ed6cb93979cbea071f6cc374749aab27ec6bbbbeadb5b4e8f8b40a805"
+  },
+  "_FCHI": {
+   "dagar": 9504,
+   "sista": "2026-12-31",
+   "sha256": "0d93f87fd92662a34405ba4f0d53ef49d4f15070d92677c71cf00a069f5c0a6d"
+  },
+  "_FTSE": {
+   "dagar": 11045,
+   "sista": "2026-12-31",
+   "sha256": "269bbf7f187b822e2cc73cc68cd59539f70a11edc18e054d07fe4681abed2de5"
+  },
+  "_GDAXI": {
+   "dagar": 10031,
+   "sista": "2026-12-30",
+   "sha256": "f5de74a6d2cbdb6fecca4e8f911c7761a3baa6ee928ea3ad6c4d3be0da410804"
+  },
+  "_GSPC": {
+   "dagar": 24868,
+   "sista": "2026-12-31",
+   "sha256": "304587fb32c2d227c045fc78b7aea7053a1ca310dba43047ba881961dccc4bb3"
+  },
+  "_GSPTSE": {
+   "dagar": 12178,
+   "sista": "2026-12-31",
+   "sha256": "214219858d857e7215dc8d6019040b7ecefe801d8c82ed552a4b8c69feec4c60"
+  },
+  "_HSI": {
+   "dagar": 10125,
+   "sista": "2026-12-31",
+   "sha256": "6b09f76f7081d7b5614a1e6b5d416899eb4ad33aedd1a5cc789645a02048a2e7"
+  },
+  "_IBEX": {
+   "dagar": 8623,
+   "sista": "2026-12-31",
+   "sha256": "04178b54cc029e04eddebff5bf28fe76b0d8bc81b666d07ecdeca901359b688d"
+  },
+  "_IXIC": {
+   "dagar": 14094,
+   "sista": "2026-12-31",
+   "sha256": "204dca6b7384cf3ad5c81dccc4871d8c1edefeaa9b892ef858679ed3a7818155"
+  },
+  "_KS11": {
+   "dagar": 7546,
+   "sista": "2026-12-30",
+   "sha256": "48aed583b90ce3ee93cb13a484affee4f13eb452f8e27464b53592a6e47146ec"
+  },
+  "_MXX": {
+   "dagar": 8975,
+   "sista": "2026-12-31",
+   "sha256": "18e059f2cadcfc304830dfae662995d21ea09a0786f373b7d2a18656d3d8613d"
+  },
+  "_N225": {
+   "dagar": 15863,
+   "sista": "2026-12-30",
+   "sha256": "a60f08931a495742dd4d3c84a4c370a375e853d296f12fccacc39b2442796b95"
+  },
+  "_NDX": {
+   "dagar": 10393,
+   "sista": "2026-12-31",
+   "sha256": "7dd5feec3406a9361816d2f7d395ea462bc06137ef60809599e65fde359b1caf"
+  },
+  "_NSEI": {
+   "dagar": 4763,
+   "sista": "2026-12-31",
+   "sha256": "740ff67b555a25d5c7b920a1ef2151fa1dbbd0a5f5a7761ab6bf43d878467f12"
+  },
+  "_OMX": {
+   "dagar": 4548,
+   "sista": "2026-12-30",
+   "sha256": "0a626c8480869254d6a3d7c362e73a188de25d24a4e6e9381c87b918cdc54005"
+  },
+  "_OMXC25": {
+   "dagar": 2522,
+   "sista": "2026-12-31",
+   "sha256": "b855ed58d6f859947bd430613e7abd643f2801a8041f1af74cf5b3b1755fd328"
+  },
+  "_OMXH25": {
+   "dagar": 3471,
+   "sista": "2026-12-30",
+   "sha256": "3dfa2abcc4c79927827d5cf2a12aaae646749fd60a22508d19b868dd5b9994c0"
+  },
+  "_OMXSPI": {
+   "dagar": 3471,
+   "sista": "2026-12-30",
+   "sha256": "36cf4acf7dec10c2cfc6cbd52fba144cddb5fe200734e3ad47862c58d12944fc"
+  },
+  "_RUT": {
+   "dagar": 9902,
+   "sista": "2026-12-31",
+   "sha256": "68b880245cdc3be304f9b96374686597b4ae0dca625736a003d4d50159fae912"
+  },
+  "_SSMI": {
+   "dagar": 9237,
+   "sista": "2026-12-30",
+   "sha256": "1e78a4a00cdbae4d9f64d0258c24652bafcbc2b48193ef153089c961f8c16931"
+  },
+  "_STI": {
+   "dagar": 9971,
+   "sista": "2026-12-31",
+   "sha256": "c84ba9d267a48301fcaa8ad7cbca6b98c50cca18cbafd284676b0f61e302e1aa"
+  },
+  "_STOXX50E": {
+   "dagar": 4967,
+   "sista": "2026-12-31",
+   "sha256": "644a5f79e23bdaccb023ea5a8a49ecfba3ef5002f35c066f1fdaf66c2837b2ee"
+  },
+  "_TWII": {
+   "dagar": 7371,
+   "sista": "2026-12-31",
+   "sha256": "eb6a7e33f0d1f0ddc094e2852e777e01fe068a59ecb87c22b60ff4c409f66a3c"
+  },
+  "_VIX": {
+   "dagar": 9653,
+   "sista": "2026-12-31",
+   "sha256": "f7180f0d56730328dc891bddcf94bcde79dad243fef4cc67a5a197d2dd058ae9"
+  }
+ }
+}

@@ -4,6 +4,7 @@ Motorn gissar hur stora rörelser och fall som väntar nästa dag, vecka och må
 
 - Regler: `FORREG_H_LAR_FRAMAT_1.md`. Hashar för regler och kod: `MANIFEST_SHA256.txt`.
 - Månadskörning: `bash manad.sh <tom arbetsmapp>`. Den kontrollerar hasharna, hämtar kurser från Yahoo, tränar, gissar och packar två filer. Kör den i bakgrunden: några minuter 2027, ungefär en halvtimme i slutet av 2028.
+- Direkt efter varje körning: `python3 -I ../h_lar_framat_liggare/kvitto.py <samma arbetsmapp>`. Spara månadspaketet, femminuterspaketet och kvittot i Drive samma dag, och kvittot även i `../h_lar_framat_liggare/kvitton/`. Reglerna står i `../h_lar_framat_liggare/REGLER.md`.
 - Domar: februari 2028 (tar utmanaren över?) och februari 2029 (alla frågor).
 - Koden för motorn ligger i `../h_lar_1/`.
 - Månadsfilerna sparas i Drive, inte här.
