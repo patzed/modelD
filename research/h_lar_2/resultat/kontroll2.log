@@ -1,0 +1,33 @@
+ny-motor 204 träningar, 46 nya tal 269 s
+ny-fall 34 träningar, 46 nya tal 30 s
+ny-kontroll-motor 204 träningar, 0 nya tal 111 s
+ny-kontroll-fall 34 träningar, 0 nya tal 18 s
+ny-grupper 306 träningar, 46 nya tal 73 s
+N1 Ny information mot samma motor utan | effekt -0.0031 [-0.0098, 0.0029] p 0.8810 Holm 1.0000 sista -0.0018 → EJ STÖD
+N2 Varning före fall med ny information mot utan | effekt -0.0139 [-0.0308, -0.0000] p 0.9710 Holm 1.0000 sista -0.0121 → EJ STÖD
+OK  raderna ligger lika i båda tabellerna, antal som skiljer omräknat 0.00000 domen 0.00000
+OK  antal nya tal omräknat 46.00000 domen 46.00000
+OK  alla nya tal ur råfilerna, största avvikelse på 800 rader omräknat 0.00000 domen 0.00000
+OK  blandningsvikterna för utmanaren, 1 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  blandningsvikterna för utmanaren, 21 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  blandningsvikterna för kontrollen, 1 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  blandningsvikterna för kontrollen, 21 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  linjär träning 2018, 21 dagar, med scikit-learn, största avvikelse omräknat 0.00000 domen 0.00000
+OK  fallmodellen 2021 med scikit-learn, största avvikelse omräknat 0.00000 domen 0.00000
+OK  N1 effekt omräknat -0.00310 domen -0.00310
+OK  N1 lo omräknat -0.00985 domen -0.00985
+OK  N1 hi omräknat 0.00293 domen 0.00293
+OK  N1 p omräknat 0.88101 domen 0.88101
+OK  N1 p_holm omräknat 1.00000 domen 1.00000
+OK  N1 sista omräknat -0.00176 domen -0.00176
+OK  N1 dom: EJ STÖD, enligt domfilen EJ STÖD omräknat 0.00000 domen 0.00000
+OK  N2 effekt omräknat -0.01393 domen -0.01393
+OK  N2 lo omräknat -0.03080 domen -0.03080
+OK  N2 hi omräknat -0.00002 domen -0.00002
+OK  N2 p omräknat 0.97100 domen 0.97100
+OK  N2 p_holm omräknat 1.00000 domen 1.00000
+OK  N2 sista omräknat -0.01213 domen -0.01213
+OK  N2 dom: EJ STÖD, enligt domfilen EJ STÖD omräknat 0.00000 domen 0.00000
+fel: 0
+KLART
+slutkod 0
