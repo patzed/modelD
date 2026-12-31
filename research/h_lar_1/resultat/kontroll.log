@@ -1,0 +1,23 @@
+OK  målet 21 dagar för SPY ur råfiler, största avvikelse (129 dagar) omräknat 0.00000 domen 0.00000
+FEL falldagar för SPY, antal omräknat 360.00000 domen 355.00000
+OK  blandningsvikterna för motorn, 1 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  blandningsvikterna för motorn, 21 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  blandningsvikterna för den frysta, 1 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  blandningsvikterna för den frysta, 21 dagar, största avvikelse omräknat 0.00000 domen 0.00000
+OK  P1 omräknat 0.01837 domen 0.01837
+OK  P2 omräknat 0.05642 domen 0.05642
+OK  P3 omräknat 0.09975 domen 0.09975
+OK  P4 omräknat 0.00362 domen 0.00362
+OK  P5 omräknat 0.03233 domen 0.03233
+OK  pengar S&P 500 med utdelning, motorn per år omräknat 0.11872 domen 0.11872
+OK  pengar S&P 500 med utdelning, motorn största fall omräknat -0.56990 domen -0.56990
+OK  pengar S&P 500 med utdelning, fast andel per år omräknat 0.12404 domen 0.12404
+OK  pengar Sverige, motorn per år omräknat 0.10522 domen 0.10522
+OK  pengar Sverige, motorn största fall omräknat -0.61189 domen -0.61189
+OK  pengar Sverige, fast andel per år omräknat 0.11641 domen 0.11641
+OK  pengar Japan, motorn per år omräknat 0.08113 domen 0.08113
+OK  pengar Japan, motorn största fall omräknat -0.65698 domen -0.65698
+OK  pengar Japan, fast andel per år omräknat 0.08528 domen 0.08528
+OK  P6 omräknat -0.00838 domen -0.00838
+OK  P6 djupaste fall, skillnad omräknat 0.05406 domen 0.05406
+fel: 1
